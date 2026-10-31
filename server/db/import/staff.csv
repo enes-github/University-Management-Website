@@ -1,0 +1,338 @@
+title,first_name,last_name,email,role,department_code,faculty_code
+Prof. Dr.,Orhan,Gemikonaklı,orhan.gemikonakli@final.edu.tr,faculty,ELEE,ENGR
+Prof. Dr.,Erden,Başar,erden.basar@final.edu.tr,dean,,ENGR
+Assoc. Prof. Dr.,Fooad,Karimi Ghaleh Jough,fooad.karimi@final.edu.tr,faculty,CVLE,ENGR
+Prof. Dr.,Hikmet,Solak,hikmet.solak@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Aman,Ghasemzadeh,aman.ghasemzadeh@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Ceren,Ustaoğlu,ceren.ustaoglu@final.edu.tr,faculty,,ENGR
+Assoc. Prof. Dr.,Ebrahim,Soujeri,ebrahim.soujeri@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Hasan,Özdal,hasan.ozdal@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Ghazaal,Sheikhi,ghazaal.sheikhi@final.edu.tr,faculty,AINE,ENGR
+Assist. Prof. Dr.,Cemaliye,Kürt,cemaliye.kurt@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Ibrahim,Adeshola,ibrahim.adeshola@final.edu.tr,faculty,CMPE,ENGR
+Assist. Prof. Dr.,Felix,Babalola,felix.babalola@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Mohammad Reza,Golhashem,mohammad.golhashem@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Zaniar,Babaei,zaniar.babaei@final.edu.tr,faculty,CVLE,ENGR
+Assist. Prof. Dr.,Shahin,Mehdipour Ataee,shahin.mehdipour@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,S. Danial,Forghani,danial.forghani@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Aya,Ahmad,aya.ahmad@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Mostafa,Ayoubi Mobarhan,mostafa.mobarhan@final.edu.tr,faculty,SFWE,ENGR
+Assist. Prof. Dr.,Mete,Ramazan,mete.ramazan@final.edu.tr,faculty,ELEE,ENGR
+Assist. Prof. Dr.,Mehrdad,Nategh,mehrdad.nategh@final.edu.tr,faculty,CVLE,ENGR
+Assist. Prof. Dr.,Sara,Kanzi,sara.kanzi@final.edu.tr,faculty,ELEE,ENGR
+Dr.,Daniel,Yazdani,danial.yazdani@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Atefeh,Khajekini,atefeh.khajekini@final.edu.tr,faculty,ELEE,ENGR
+Dr.,Mehmet Burak,Yılmaz,mehmet.yilmaz@final.edu.tr,faculty,,ENGR
+Assist. Prof. Dr.,Amina,Abubakar,amina.abubakar@final.edu.tr,faculty,,ENGR
+Dr.,Naim,Alper,naim.alper@final.edu.tr,faculty,,ENGR
+Lecturer,Alper,Taşel,alper.tasel@final.edu.tr,faculty,CVLE,ENGR
+Lecturer,Borhan,Ghasemzadeh,borhan.ghasemzadeh@final.edu.tr,faculty,,ENGR
+Lecturer,Sanaz,Farhangi,sanaz.farhangi@final.edu.tr,faculty,,ENGR
+Lecturer,Sasan,Babaei,sasan.babaei@final.edu.tr,faculty,,ENGR
+Lecturer,Ali,Moayedi Azarpour,ali.azarpour@final.edu.tr,faculty,AINE,ENGR
+Lecturer,Leila,Mohammadian Vaighan,leila.vaighan@final.edu.tr,faculty,CMPE,ENGR
+Lecturer,Zeinab,Jabbar,zeinab.jabbar@final.edu.tr,faculty,CMPE,ENGR
+Lecturer,Mohammadreza,Gholami,mohammadreza.gholami@final.edu.tr,faculty,ELEE,ENGR
+Lecturer,Şevket,Ertem,sevket.ertem@final.edu.tr,faculty,,ENGR
+Lecturer,Roza,Dastres,roza.dastres@final.edu.tr,faculty,,ENGR
+Lecturer,Zülfü,Taşel,zulfu.tasel@final.edu.tr,faculty,CVLE,ENGR
+Research Assistant,Muhammet Furkan,Taşel,muhammet.tasel@final.edu.tr,faculty,,ENGR
+Research Assistant,Ozan Bekir,Bulum,ozan.bulum@final.edu.tr,faculty,,ENGR
+Prof. Dr.,Mustafa Şenol,Tüzüm,mustafa.tuzum@final.edu.tr,dean,,DENTF
+Prof. Dr.,Kani,Bilginaylar,kani.bilginaylar@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Hayriye,Tümer,hayriye.tumer@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Umut,Tunga,umut.tunga@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Yıldız Öztürk,Ortan,yildiz.ortan@final.edu.tr,faculty,,DENTF
+Prof. Dr.,İpek,Ergür,ipek.ergur@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Ahmet Turan,Bişkin,ahmet.biskin@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Ulaş,Öz,ulas.oz@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Ayşegül,Köklü,aysegul.koklu@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Muharrem,Bitiren,muharrem.bitiren@final.edu.tr,faculty,,DENTF
+Prof. Dr.,Şükriye Yıldız,Batırbaygil,sukriye.batirbaygil@final.edu.tr,faculty,,DENTF
+Assoc. Prof. Dr.,Salim,Olgun,salim.ongun@final.edu.tr,faculty,,DENTF
+Assoc. Prof. Dr.,Damla Akşit,Bıçak,damla.bicak@final.edu.tr,faculty,,DENTF
+Assoc. Prof. Dr.,Mustafa Murat,Uncu,mustafa.uncu@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Suzan,Özduran,suzan.ozduran@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Özgü,Karadağlıoğlu,ozgu.karadaglioglu@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Laden Güleç,Alagöz,laden.alagoz@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Melis Mısırlı,Gülbeş,melis.gulbes@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Ayşe Akıncıoğlu,Ağa,ayse.aga@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Bülent,Taşel,taselbulent@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Şifa,Atabek,sifa.atabek@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Kaan,Kıraç,kaan.kirac@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,İçim Çağıner,Kavuklu,icim.kavuklu@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Duygu Hazal,Acar,duygu.acar@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Çağrı,Bardak,cagri.bardak@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Ali,Yabul,ali.yabul@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Sema Ayşe,Mercan,sema.mercan@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Jülide,Atukeren,julide.atukeren@final.edu.tr,faculty,,DENTF
+Assist. Prof. Dr.,Reha,Masatlı,reha.masatli@final.edu.tr,faculty,,DENTF
+Dr.,Buğçe,Sakallı,bugce.sakalli@final.edu.tr,faculty,,DENTF
+Dr.,Cemil,Birand,cemil.birand@final.edu.tr,faculty,,DENTF
+Dr.,Hüseyin,Aslantürk,huseyin.aslanturk@final.edu.tr,faculty,,DENTF
+Dr.,Özlem,Bilgili,ozlem.bilgili@final.edu.tr,faculty,,DENTF
+Dr.,Gamze,Ulay,gamze.ulay@final.edu.tr,faculty,,DENTF
+Dr.,Lütfi,Çetinkaya,lutfi.cetinkaya@final.edu.tr,faculty,,DENTF
+Dr.,Mehmet Mert,Özcan,mehmet.ozcan@final.edu.tr,faculty,,DENTF
+Dr.,Mustafa,Baş,mustafa.bas@final.edu.tr,faculty,,DENTF
+Dr.,Pınar,Türkoğlu,pinar.turkoglu@final.edu.tr,faculty,,DENTF
+Dr.,Recayi,İsenkul,recayi.isenkul@final.edu.tr,faculty,,DENTF
+Dr.,Rıza,Çam,riza.cam@final.edu.tr,faculty,,DENTF
+Dr.,Ruhi,Balcı,ruhi.balci@final.edu.tr,faculty,,DENTF
+Dr.,Melis Arda,Sözüöz,melis.sozuoz@final.edu.tr,faculty,,DENTF
+Dr.,Esengül Üngüder,Sadıkoğlu,esengul.sadikoglu@final.edu.tr,faculty,,DENTF
+Dr.,Semra Ergeneli,Erakbaş,semra.erakbas@final.edu.tr,faculty,,DENTF
+Lecturer,Berk,Kırant,berk.kirant@final.edu.tr,faculty,,DENTF
+Lecturer,Ece,Bozok,ece.bozok@final.edu.tr,faculty,,DENTF
+Lecturer,Maharram,Mustafazade,maharram.mustafazade@final.edu.tr,faculty,,DENTF
+Research Assistant,Meliz,Kneebone,meliz.kneebone@final.edu.tr,faculty,,DENTF
+Research Assistant,Serpil,Çiftçioğlu,serpil.ciftcioglu@final.edu.tr,faculty,,DENTF
+Prof. Dr.,İbrahim,Benter,ibrahim.benter@final.edu.tr,dean,,PHARF
+Prof. Dr.,Şerife,Gündüz,serife.gunduz@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Saghir,Akhtar,saghir.akhtar@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Fatma Gül,Dülger,fatma.dulger@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Syed Atif,Raza,syed.raza@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Güler,Yalçın,guler.yalcin@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Ümran Soyoğul,Gürer,umran.guler@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Ülker,Öğütveren,ulker.ogutveren@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Tuğçe,Arkan,tugce.arkan@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Muzaffer,Öğütveren,muzaffer.ogutveren@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Mehmet Uygur,Galip,mehmet.galip@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Demet Genç,Karadeniz,demet.karadeniz@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Fezile,Özdemir,fezile.ozdemir@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Ezgi Ak,Sakallı,ezgi.aksakalli@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Refika,Budakoğlu,refika.budakoglu@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Pınar,Ertuğruloğlu,pinar.ertugruloglu@final.edu.tr,faculty,,PHARF
+Assist. Prof. Dr.,Deran,Erdengiz,deran.erdengiz@final.edu.tr,faculty,,PHARF
+Dr.,Nalan Özmenteşe,Tütüncüoğlu,nalan.tutuncuoglu@final.edu.tr,faculty,,PHARF
+Dr.,Fawaz Nasser,Shekh Al-Heibshy,fawaz.heibshy@final.edu.tr,faculty,,PHARF
+Dr.,Beste,Öymen,beste.oymen@final.edu.tr,faculty,,PHARF
+Dr.,Duygu,Yazıcıoğlu,duygu.yazicioglu@final.edu.tr,faculty,,PHARF
+Dr.,Muhammad Khalid,Tippu,muhammad.tippu@final.edu.tr,faculty,,PHARF
+Dr.,Onur,Gültekin,onur.gultekin@final.edu.tr,faculty,,PHARF
+Dr.,Hülya,Demir,hulya.demir@final.edu.tr,faculty,,PHARF
+Dr.,Weiam Raheem,Qader Hussein,weiam.hussein@final.edu.tr,faculty,,PHARF
+Lecturer,Sheida,Moradi,sheida.moradi@final.edu.tr,faculty,,PHARF
+Lecturer,Seyed Armin,Houshmand Kia,seyed.kia@final.edu.tr,faculty,,PHARF
+Lecturer,Rewan,Ramadan,rewan.ramadan@final.edu.tr,faculty,,PHARF
+Lecturer,Nardin,Sedghizadeh,nardin.sedghizadeh@final.edu.tr,faculty,,PHARF
+Research Assistant,Mahmoud,Abdelfatah,mahmoud.abdelfatah@final.edu.tr,faculty,,PHARF
+Research Assistant,Amir,Shourideh,amir.shourideh@final.edu.tr,faculty,,PHARF
+Prof. Dr.,Elif Yeşim,Üstün,elif.ustun@final.edu.tr,dean,,EDU
+Assoc. Prof. Dr.,Özgür,Batur,ozgur.batur@final.edu.tr,faculty,,EDU
+Prof. Dr.,Nazife,Aydınoğlu,nazife.aydinoglu@final.edu.tr,faculty,,EDU
+Prof. Dr.,Osman,Cankoy,osman.cankoy@final.edu.tr,faculty,,EDU
+Prof. Dr.,Belma,Tuğrul,belma.tugrul@final.edu.tr,faculty,,EDU
+Prof. Dr.,Metin,Karadağ,metin.karadag@final.edu.tr,faculty,,EDU
+Prof. Dr.,Sema,Kaner,sema.kaner@final.edu.tr,faculty,,EDU
+Prof. Dr.,Serdar,Erkan,serdar.erkan@final.edu.tr,faculty,,EDU
+Prof. Dr.,Sinan,Olkun,sinan.olkun@final.edu.tr,faculty,,EDU
+Assoc. Prof. Dr.,Aytaç,Tokel,aytac.tokel@final.edu.tr,faculty,,EDU
+Assoc. Prof. Dr.,Müge,Beidoğlu,muge.beidoglu@final.edu.tr,faculty,,EDU
+Assoc. Prof. Dr.,Aylin,Köyalan,aylin.koyalan@final.edu.tr,faculty,,EDU
+Assoc. Prof. Dr.,Özgür,Bolat,ozgur.bolat@final.edu.tr,faculty,,EDU
+Assoc. Prof. Dr.,Özge Metin,Aslan,ozge.aslan@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Ali,Akdoğan,ali.akdogan@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Arzu Ergişi,Birgül,arzu.birgul@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Birikim,Özgür,birikim.ozgur@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Aşkın,Yücekayalar,askin.yucekayalar@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Güley Bilgi,Abatay,guley.abatay@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Vacide,Köse,vacide.kose@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Razge Sıla,Zorba,razge.zorba@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Nesibe,Akıntuğ,nesibe.akintug@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Nigar,Nagiyeva,nigar.nagiyeva@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,İpek,Alkan,ipek.alkan@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Anıl,Görkem,anil.gorkem@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Aylin Kaplan,Özdal,aylin.kaplan@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Egemen Kemal,Algan,egemen.algan@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Türkay,Öyken,turkay.oyken@final.edu.tr,faculty,,EDU
+Assist. Prof. Dr.,Ceren,Öztabay,ceren.oztabay@final.edu.tr,faculty,,EDU
+Dr.,Kadriye,Yıldız,kadriye.yildiz@final.edu.tr,faculty,,EDU
+Dr.,Afet,Güney,afet.guney@final.edu.tr,faculty,,EDU
+Dr.,Narjes,Azimi,narjes.azimi@final.edu.tr,faculty,,EDU
+Dr.,Ebru,Tenekeci,ebru.tenekeci1@final.edu.tr,faculty,,EDU
+Dr.,Esma Nilgün,Kaynaroğlu,esma.kaynaroglu1@final.edu.tr,faculty,,EDU
+Lecturer,Hafiza,Tahira,hafiza.tahira@final.edu.tr,faculty,,EDU
+Lecturer,Esra Kantar,Muslu,esra.muslu@final.edu.tr,faculty,,EDU
+Lecturer,Şermin,Kuşet,sermin.kuset@final.edu.tr,faculty,,EDU
+Lecturer,Heran,Mirillo,heran.mirillo@final.edu.tr,faculty,,EDU
+Lecturer,Hakan,Özer,hakan.ozer@final.edu.tr,faculty,,EDU
+Lecturer,Osman,Akkuş,osman.akkus@final.edu.tr,faculty,,EDU
+Lecturer,Niyal,Büyükeğilmez,niyal.buyukegilmez@final.edu.tr,faculty,,EDU
+Lecturer,Huri Sena,Aksoy,huri.aksoy@final.edu.tr,faculty,,EDU
+Lecturer,Berfu,Çelebi,berfu.celebi@final.edu.tr,faculty,,EDU
+Lecturer,Uğurcan,Taşdelen,ugurcan.tasdelen@final.edu.tr,faculty,,EDU
+Lecturer,Aybüke,Keçebaş,aybuke.kecebas@final.edu.tr,faculty,,EDU
+Lecturer,Ali Bahadır,Yılmaz,bahadir.yilmaz@final.edu.tr,faculty,,EDU
+Lecturer,Deniz Öykü,Özdoğan,deniz.ozdogan@final.edu.tr,faculty,,EDU
+Research Assistant,Selda,Altıntaş,selda.altintas@final.edu.tr,faculty,,EDU
+Research Assistant,Songül,Tarı,songul.tari@final.edu.tr,faculty,,EDU
+Research Assistant,Duygu,Arıoğlu,duygu.arioglu@final.edu.tr,faculty,,EDU
+Prof. Dr.,Ece Emre,Müezzin,ece.muezzin@final.edu.tr,dean,,ARTS
+Assist. Prof. Dr.,Özge Sarıca,Acaröz,ozge.acaroz@final.edu.tr,faculty,,ARTS
+Prof. Dr.,Abdulkadir,Özer,abdulkadir.ozer@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Faruk,Tüfekçi,faruk.tufekci@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Damla,Alkan,damla.alkan@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Kuzeymen,Balıkçı,kuzeymen.balikci@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Alireza,Maghsoudlou,alireza.maghsoudlou@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Meliha Gizem,Reyal,gizem.reyal@final.edu.tr,faculty,,ARTS
+Assist. Prof. Dr.,Ozanser,Uğurlu,ozanser.ugurlu@final.edu.tr,faculty,,ARTS
+Dr.,Selim,Akyulaf,selim.akyulaf@final.edu.tr,faculty,,ARTS
+Dr.,Bülent,Eryüksel,bulent.eryuksel@final.edu.tr,faculty,,ARTS
+Lecturer,Zeycan Dilhan,Bayram,zeycan.bayram@final.edu.tr,faculty,,ARTS
+Lecturer,Daren,Doğasal,daren.dogasal@final.edu.tr,faculty,,ARTS
+Lecturer,Dize,Irkad,dize.irkad@final.edu.tr,faculty,,ARTS
+Lecturer,Tahmina Chalabi,Kurt,tahmina.chalabi@final.edu.tr,faculty,,ARTS
+Lecturer,Mahnoush,Teymouri,mahnoush.teymouri@final.edu.tr,faculty,,ARTS
+Lecturer,İlknur Zeynep,Taşel,ilknur.tasel@final.edu.tr,faculty,,ARTS
+Prof. Dr.,Ali Necip,Ortan,ali.ortan@final.edu.tr,dean,,LAWF
+Assoc. Prof. Dr.,Hüsnü,Turanlı,husnu.turanli@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Gözde,Erkin,gozde.erkin@final.edu.tr,faculty,,LAWF
+Prof. Dr.,Mehmet Merdan,Hekimoğlu,mehmet.hekimoglu@final.edu.tr,faculty,,LAWF
+Prof. Dr.,Ali Mehmet,Kocaoğlu,ali.kocaoglu@final.edu.tr,faculty,,LAWF
+Assoc. Prof. Dr.,Gülşah,Yılmaz,gulsah.yilmaz@final.edu.tr,faculty,,LAWF
+Assoc. Prof. Dr.,Meltem,Öztürk,meltem.ozturk@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Osman Remzi,Günver,osman.gunver@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Cenan,Eskimuhtaroğlu,cenan.eskimuhtaroglu@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Emine Pınar,Özcan,pinar.ozcan@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Ayşe,Erol,ayse.erol@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Light,Nyeche,light.nyeche@final.edu.tr,faculty,,LAWF
+Lecturer,Duygu,Güven,duygu.guven@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Sevinç Arslan,Hızal,sevinc.hizal@final.edu.tr,faculty,,LAWF
+Assist. Prof. Dr.,Tuğba,Bayzit,tugba.bayzit@final.edu.tr,faculty,,LAWF
+Dr.,Setenay Şekerci,Yağmur,setenay.yagmur@final.edu.tr,faculty,,LAWF
+Dr.,Seyithan,Güneş,seyithan.gunes@final.edu.tr,faculty,,LAWF
+Dr.,Zeynep Sümeyra,Deveci,zeynep.deveci@final.edu.tr,faculty,,LAWF
+Dr.,Batuhan,Beyatlı,batuhan.beyatli@final.edu.tr,faculty,,LAWF
+Dr.,Doğan Can,Aydın,dogan.aydin@final.edu.tr,faculty,,LAWF
+Lecturer,Abdullah,Hızal,abdullah.hizal@final.edu.tr,faculty,,LAWF
+Lecturer,Pınar,Taşpınar,pinar.taspinar@final.edu.tr,faculty,,LAWF
+Lecturer,Gabriel,Pofi,gabriel.pofi@final.edu.tr,faculty,,LAWF
+Lecturer,Xena Dominique,Tsimi,xena.tsimi@final.edu.tr,faculty,,LAWF
+Research Assistant,Duygu,Turanlı,duygu.turanli@final.edu.tr,faculty,,LAWF
+Research Assistant,Aybala,Taşel,aybala.tasel@final.edu.tr,faculty,,LAWF
+Research Assistant,Elif,Omaç,elif.omac@final.edu.tr,faculty,,LAWF
+Prof. Dr.,Gizem,Öksüzoğlu,gizem.oksuzoglu@final.edu.tr,dean,,FEAS
+Assist. Prof. Dr.,Mehmet,Karay,mehmet.karay@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Şule,Aker,sule.aker@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Ercan,Uygur,ercan.uygur@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Hasan Ali,Bıçak,hasan.bicak@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Yener,Girişken,yener.girisken@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Ulvi,Keser,ulvi.keser@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Ahmet,Aker,ahmet.aker@final.edu.tr,faculty,,FEAS
+Assoc. Prof. Dr.,Arzu,Girişken,arzu.girisken@final.edu.tr,faculty,,FEAS
+Assoc. Prof. Dr.,Joshua Chibuike,Sopuru,joshua.sopuru@final.edu.tr,faculty,,FEAS
+Assoc. Prof. Dr.,Sualp,Davut,sualp.davut@final.edu.tr,faculty,,FEAS
+Assoc. Prof. Dr.,Ahmet Emin,Serin,ahmet.serin@final.edu.tr,faculty,,FEAS
+Assoc. Prof. Dr.,Alla,Mostepaniuk,alla.mostepaniuk@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Burak,Kır,burak.kir@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Isma,Rosyida,isma.rosyida@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Eser,Altınay,eser.altinay@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Fırat,Emir,firat.emir@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,İmren,Alakuş,imren.alakus@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Kevser Taşel,Jurkovic,kevser.jurkovic@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Özge,Temizsüt,ozge.temizsut@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Seniha,Besim,seniha.besim@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Cemaliye Beysoylu,Tahiroğlu,cemaliye.beysoylu@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Aleksandr,Zabolotnov,aleksandr.zabolotnov@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Zhila,Abshari,zhila.abshari@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Farid,Irani,farid.irani@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Arian,Seyedimany,arian.seyedimany@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Seyed Arash,Sahranavard,arash.sahranavard@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Hamidreza,Monibi,hamidreza.monibi@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Amirreza,Attarzadeh,amirreza.attarzadeh@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Engin,Şirvan,engin.sirvan@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Fidelis Ejeh,Abba,fidelis.abba@final.edu.tr,faculty,,FEAS
+Dr.,Burcu Miraç Diraor,Aydın,burcu.aydin@final.edu.tr,faculty,,FEAS
+Dr.,Ahu Acar,Güven,ahu.guven@final.edu.tr,faculty,,FEAS
+Dr.,Ebru Jeni,Zinneha,jeni.zinneha@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Oluwaleke Micheal,Awonaike,oluwaleke.awonaike@final.edu.tr,faculty,,FEAS
+Dr.,Yasin,Galata,yasin.galata@final.edu.tr,faculty,,FEAS
+Assist. Prof. Dr.,Çağlar,Öztürk,caglar.ozturk@final.edu.tr,faculty,,FEAS
+Lecturer,Fikri Oğuzhan,Ertem,fikri.ertem@final.edu.tr,faculty,,FEAS
+Lecturer,Seyed Vahid,Sajjad,vahid.sajjad@final.edu.tr,faculty,,FEAS
+Lecturer,Kemal,Yücekayalar,kemal.yucekayalar@final.edu.tr,faculty,,FEAS
+Lecturer,Linart,Janbout,linart.janbout@final.edu.tr,faculty,,FEAS
+Lecturer,Ardan,Kavuklu,ardan.kavuklu@final.edu.tr,faculty,,FEAS
+Lecturer,Emine,Arı,emine.ari@final.edu.tr,faculty,,FEAS
+Research Assistant,Lucia Lya-Tıtı Bokoe,Bokwe,lucia.bokwe@final.edu.tr,faculty,,FEAS
+Prof. Dr.,Zeynep Üstün,Onur,zeynep.onur@final.edu.tr,dean,,ARCHF
+Assoc. Prof. Dr.,Aminreza,Iranmanesh,aminreza.iranmanesh@final.edu.tr,faculty,,ARCHF
+Assoc. Prof. Dr.,Pooya,Lotfabadi,pooya.lotfabadi@final.edu.tr,faculty,,ARCHF
+Assist. Prof. Dr.,Fevzi,Özersay,fevzi.ozersay@final.edu.tr,faculty,,ARCHF
+Assist. Prof. Dr.,Rasiha,Kayalar,rasiha.kayalar@final.edu.tr,faculty,,ARCHF
+Assist. Prof. Dr.,Shrouq,Al Tamimi,shrouq.altamimi@final.edu.tr,faculty,,ARCHF
+Assist. Prof. Dr.,Kasra,Talebian,kasra.talebian@final.edu.tr,faculty,,ARCHF
+Assist. Prof. Dr.,Ejeng,Ukabi,ejeng.ukabi@final.edu.tr,faculty,,ARCHF
+Dr.,Ayşe Ece,Onur,ayse.onur@final.edu.tr,faculty,,ARCHF
+Lecturer,Aizhan,Syidanova,aizhan.syidanova@final.edu.tr,faculty,,ARCHF
+Lecturer,Seyed Mohammad,Haghighi Fard,seyed.fard@final.edu.tr,faculty,,ARCHF
+Lecturer,Kamiar,Yazdani,kamiar.yazdani@final.edu.tr,faculty,,ARCHF
+Lecturer,Orçun,Köken,orcun.koken@final.edu.tr,faculty,,ARCHF
+Lecturer,Mustafa Ahmed,Gaber,mustafa.gaber@final.edu.tr,faculty,,ARCHF
+Lecturer,Fatemeh,Monzavi,fatemeh.monzavi@final.edu.tr,faculty,,ARCHF
+Research Assistant,Dimitrii,Sokolov,dimitrii.sokolov@final.edu.tr,faculty,,ARCHF
+Assoc. Prof. Dr.,Farzad,Safaeimanesh,farzad.safaeimanesh@final.edu.tr,faculty,,TOUR
+Prof. Dr.,Mehmet,Yeşiltaş,mehmet.yesiltas@final.edu.tr,faculty,,TOUR
+Prof. Dr.,Sonia,Khan,sonia.khan@final.edu.tr,faculty,,TOUR
+Assoc. Prof. Dr.,Nafiya,Güden,nafiya.guden@final.edu.tr,faculty,,TOUR
+Assoc. Prof. Dr.,Yusuf,Günaydın,yusuf.gunaydin@final.edu.tr,faculty,,TOUR
+Assoc. Prof. Dr.,Serdar,Oktay,serdar.oktay@final.edu.tr,faculty,,TOUR
+Assoc. Prof. Dr.,Seden,Özerden,seden.ozerden@final.edu.tr,faculty,,TOUR
+Assist. Prof. Dr.,Homayoun Pasha,Safavi,pasha.safavi@final.edu.tr,faculty,,TOUR
+Assist. Prof. Dr.,Foad,Irani,foad.irani@final.edu.tr,faculty,,TOUR
+Assist. Prof. Dr.,Mürüde,Ertaç,murude.ertac@final.edu.tr,faculty,,TOUR
+Assist. Prof. Dr.,Muhammet,Yaşarata,muhammet.yasarata@final.edu.tr,faculty,,TOUR
+Dr.,Gözde,Türktarhan,gozde.turktarhan@final.edu.tr,faculty,,TOUR
+Dr.,Shyam Sunder,Patiar,shyam.patiar@final.edu.tr,faculty,,TOUR
+Lecturer,Caterina,Rondoni,caterina.rondoni@final.edu.tr,faculty,,TOUR
+Lecturer,Neriman,Ansal,neriman.ansal@final.edu.tr,faculty,,TOUR
+Lecturer,Uğur,Kıroğlu,ugur.kiroglu@final.edu.tr,faculty,,TOUR
+Lecturer,Gabriel,Aydın,gabriel.aydin@final.edu.tr,faculty,,TOUR
+Specialist,Selim,Yeşilpınar,selim.yesilpinar@final.edu.tr,faculty,,TOUR
+Lecturer,Dervişe,Demir,dervise.demir@final.edu.tr,faculty,,TOUR
+Lecturer,Sümer,Deveci,sumer.deveci@final.edu.tr,faculty,,TOUR
+Lecturer,Latife Lodge,Kammiri,latife.kammiri@final.edu.tr,faculty,,TOUR
+Lecturer,İlkcan,Cilasın,ilkcan.cilasin@final.edu.tr,faculty,,TOUR
+Lecturer,Cem,Tilki,cem.tilki@final.edu.tr,faculty,,TOUR
+Lecturer,Syed Wajahat Ali,Shah,syed.alishah@final.edu.tr,faculty,,TOUR
+Lecturer,Faheema,Shah,faheema.shah@final.edu.tr,faculty,,TOUR
+Lecturer,Kemal,Ferit,kemal.ferit@final.edu.tr,faculty,,TOUR
+Lecturer,Aynur,İlyasov,aynur.ilyasov@final.edu.tr,faculty,,TOUR
+Assist. Prof. Dr.,Togay,Uluöz,togay.uluoz@final.edu.tr,faculty,,PESS
+Assist. Prof. Dr.,Hasan,Bekiroğulları,hasan.bekirogullari@final.edu.tr,faculty,,PESS
+Assoc. Prof. Dr.,Ayhan Taner,Erdoğan,taner.erdogan@final.edu.tr,faculty,,PESS
+Assist. Prof. Dr.,Ahmet Timur,Atalay,timur.atalay@final.edu.tr,faculty,,PESS
+Assist. Prof. Dr.,Mehmet,Yavaş,mehmet.yavas@final.edu.tr,faculty,,PESS
+Dr.,Atilla,İlhan,atilla.ilhan@final.edu.tr,faculty,,PESS
+Dr.,Ömür Serdal,Altunsöz,omur.altunsoz@final.edu.tr,faculty,,PESS
+Dr.,Fatma,Giritli,fatma.giritli@final.edu.tr,faculty,,PESS
+Assist. Prof. Dr.,Eda,Yenen,eda.yenen@final.edu.tr,faculty,,PESS
+Lecturer,Ali Fahir,Öksüzoğlu,ali.oksuzoglu@final.edu.tr,faculty,,PESS
+Lecturer,Kamil,Bayraklı,kamil.bayrakli@final.edu.tr,faculty,,PESS
+Lecturer,Mizgin,Bozkaya,mizgin.bozkaya@final.edu.tr,faculty,,PESS
+Research Assistant,Burak,Sofuoğulları,burak.sofuogullari@final.edu.tr,faculty,,PESS
+Lecturer,Çiğdem,Cantaş,cigdem.cantas@final.edu.tr,faculty,,SFL
+Lecturer,Mehmet,Kayruhan,mehmet.kayruhan@final.edu.tr,faculty,,SFL
+Lecturer,Ferda,Tutaman,ferda.tutaman@final.edu.tr,faculty,,SFL
+Lecturer,Özge Çakmak,İşitmez,ozge.isitmez@final.edu.tr,faculty,,SFL
+Lecturer,Birtun,Bener,birtun.bener@final.edu.tr,faculty,,SFL
+Lecturer,Batuhan,Öksüzal,batuhan.oksuzal@final.edu.tr,faculty,,SFL
+Lecturer,Nolive Miguel,Ake,nolive.ake@final.edu.tr,faculty,,SFL
+Lecturer,Meys,Özsezer,meys.h.ozsezer@final.edu.tr,faculty,,SFL
+Lecturer,Mustafa,Kasapoğlu,mustafa.kasapoglu1@final.edu.tr,faculty,,SFL
+Lecturer,Hossein,Banaeian,hossein.banaeian@final.edu.tr,faculty,,SFL
+Lecturer,Silvia,Seitan,silvia.boyra@final.edu.tr,faculty,,SFL
+Lecturer,Sonia,Shoar,sonia.shoar@final.edu.tr,faculty,,SFL
+Lecturer,Ata,Çalık,ata.calik@final.edu.tr,faculty,,SFL
+Lecturer,Arzu,Özpolat,arzu.ozpolat@final.edu.tr,faculty,,SFL
+Lecturer,Sharon,Tasong,sharon.tasong@final.edu.tr,faculty,,SFL
+Lecturer,Berk,Kale,berk.kale@final.edu.tr,faculty,,SFL
+Lecturer,Seren,Dival,seren.dival@final.edu.tr,faculty,,SFL
+Lecturer,Gaelle,Youbi,gaelle.youbi@final.edu.tr,faculty,,SFL
+Lecturer,Sinem,Konyalıoğlu,sinem.konyalioglu@final.edu.tr,faculty,,SFL
+Lecturer,Anıl,Doğan,anil.dogan@final.edu.tr,faculty,,SFL
+Lecturer,Nihat,Büyükoğlu,nihat.buyukoglu@final.edu.tr,faculty,,SFL
+Lecturer,Parmis,Uzun,parmis.uzun@final.edu.tr,faculty,,SFL
+Lecturer,Polina,Shumskaia,polina.shumskaia@final.edu.tr,faculty,,SFL
+Lecturer,Elina,Sutyagina,elina.sutyagina@final.edu.tr,faculty,,SFL

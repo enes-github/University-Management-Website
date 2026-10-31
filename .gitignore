@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+.vscode/
+
+# Not part of the project: a saved copy of the university's website and the report template
+Uluslararası Final Üniversitesi.html
+Uluslararası Final Üniversitesi_files/
+ENGR401_Engineering_Report_Template_With_Formatting_Guide.docx

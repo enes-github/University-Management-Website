@@ -1,0 +1,1453 @@
+code,title,credits,ects,type,department_code,prerequisites,description
+MATH121,Calculus-I,4,6,lecture,ENGB,,3 lecture + 2 tutorial hours per week
+MATH122,Calculus-II,4,6,lecture,ENGB,MATH121,3 lecture + 2 tutorial hours per week
+MATH123,Discrete Mathematics,3,5,lecture,ENGB,,3 lecture + 1 tutorial hours per week
+MATH124,Linear Algebra,3,5,lecture,ENGB,,3 lecture + 1 tutorial hours per week
+MATH225,Differential Equations,4,5,lecture,ENGB,MATH121;MATH124,4 lecture hours per week
+MATH228,Engineering Mathematics,3,6,lecture,ENGB,MATH122;MATH124,3 lecture + 1 tutorial hours per week
+MATH328,Numerical Analysis,3,6,lecture,ENGB,MATH124;MATH225,3 lecture + 1 tutorial hours per week
+PHYS121,Physics-I,4,5,hybrid,ENGB,,3 lecture + 1 tutorial + 1 lab hours per week
+PHYS122,Physics-II,4,5,hybrid,ENGB,PHYS121,3 lecture + 1 tutorial + 1 lab hours per week
+CHEM121,Chemistry,3,5,hybrid,ENGB,,2 lecture + 2 tutorial + 1 lab hours per week
+STAT226,Probability and Statistics,3,6,lecture,ENGB,MATH121,3 lecture + 1 tutorial hours per week
+ENGR101,Information Technology and Applications,2,2,hybrid,ENGB,,2 lecture + 1 lab hours per week
+ENGR103,Computer Programming-I,3,5,hybrid,ENGB,,2 lecture + 2 lab hours per week
+ENGR104,Computer Programming-II,3,4,hybrid,ENGB,ENGR103,2 lecture + 2 lab hours per week
+ENGR215,Research Methods for Engineering and Architecture,2,3,lecture,ENGB,,2 lecture hours per week
+ENGR401,Engineering Design-I,2,6,lecture,ENGB,,1 lecture + 2 tutorial hours per week
+ENGR402,Engineering Design-II,3,10,hybrid,ENGB,ENGR401,4 tutorial + 2 lab hours per week
+ENGR404,Engineering Attributes and Ethics,2,3,lecture,ENGB,,2 lecture hours per week
+OHSA206,Occupational Health and Safety,3,3,lecture,ENGB,,3 lecture hours per week
+MECE215,Basic Mechanics: Statics,3,5,lecture,ENGB,,3 lecture + 1 tutorial hours per week
+ENGL121,English-I,3,4,lecture,UNIC,,3 lecture hours per week
+ENGL122,English-II,3,4,lecture,UNIC,ENGL121,3 lecture hours per week
+TUOG101,Turkish Language-I / Turkish as a Foreign Language-I,2,3,lecture,UNIC,,Also listed as TURK131 · 2 lecture hours per week
+TUOG102,Turkish Language-II / Turkish as a Foreign Language-II,2,3,lecture,UNIC,TUOG101,Also listed as TURK132 · 2 lecture hours per week
+TARH101,Atatürk's Principles and History of Turkish Reforms-I,2,3,lecture,UNIC,,Also listed as HIST111 · 2 lecture hours per week
+TARH102,Atatürk's Principles and History of Turkish Reforms-II,2,3,lecture,UNIC,,Also listed as HIST112 · 2 lecture hours per week
+ELEE211,Digital Logic Design,4,6,hybrid,ELEE,,3 lecture + 2 lab hours per week
+ELEE231,Circuit Theory-I,4,6,hybrid,ELEE,MATH124;PHYS122,3 lecture + 2 lab hours per week
+ELEE232,Circuit Theory-II,4,6,hybrid,ELEE,ELEE231,3 lecture + 2 lab hours per week
+ELEE241,Semiconductor Devices,3,6,lecture,ELEE,CHEM121,3 lecture hours per week
+ELEE331,Signals and Systems,4,5,hybrid,ELEE,,3 lecture + 2 lab hours per week
+ELEE332,Control Systems,3,5,lecture,ELEE,ELEE331,3 lecture hours per week
+ELEE341,Electronics-I,4,5,hybrid,ELEE,ELEE231,3 lecture + 2 lab hours per week
+ELEE342,Electronics-II,4,5,hybrid,ELEE,ELEE341,3 lecture + 2 lab hours per week
+ELEE351,Electromagnetics-I,4,6,lecture,ELEE,MATH122;PHYS122,4 lecture hours per week
+ELEE352,Electromagnetics-II,3,6,lecture,ELEE,ELEE351,3 lecture hours per week
+ELEE362,Communication Systems,3,5,lecture,ELEE,ELEE331,3 lecture hours per week
+ELEE431,Digital Signal Processing,3,6,lecture,ELEE,ELEE331,3 lecture hours per week
+ELEE426,Embedded Systems,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE434,Digital Control Systems,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE435,Introduction to Robotics,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE442,Power Electronics,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE451,Microwave Theory,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE461,Communications Systems II,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE462,Wireless Communications,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE463,Information Theory,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE464,Wireless Sensor Networks,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE471,High Voltage Techniques,3,6,lecture,ELEE,,3 lecture hours per week
+ELEE474,Digital Image Processing,3,6,lecture,ELEE,,3 lecture hours per week
+CMPE215,Algorithms and Data Structures,3,6,hybrid,CMPE,ENGR104,3 lecture + 1 lab hours per week
+CMPE216,Object Oriented Programming,3,6,hybrid,CMPE,ENGR104,2 lecture + 2 lab hours per week
+CMPE232,Operating Systems,3,6,lecture,CMPE,ENGR104,3 lecture hours per week
+CMPE252,Analysis of Algorithms,4,6,hybrid,CMPE,CMPE215,3 lecture + 2 lab hours per week
+CMPE321,Microprocessors,4,6,hybrid,CMPE,ELEE211,3 lecture + 2 lab hours per week
+CMPE322,Data Communication and Computer Networks,4,5,hybrid,CMPE,CMPE215,3 lecture + 2 lab hours per week
+CMPE324,Computer Architecture,3,5,lecture,CMPE,ELEE211,3 lecture hours per week
+CMPE341,Database Systems,4,5,hybrid,CMPE,CMPE215,3 lecture + 2 lab hours per week
+CMPE421,Programming Languages,3,6,lecture,CMPE,CMPE216,3 lecture hours per week
+CMPE422,Real-Time Systems,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE431,Advanced Computer Networks,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE432,Wireless Communication Networks,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE433,Wireless Sensor Networks,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE434,Information and Network Security,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE455,Modern Programming Platforms,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE461,Computing Systems,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE462,Service-Oriented Computing,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE463,Cloud Computing,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE464,Artificial Intelligence,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE465,Neural Networks,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE466,Expert Systems,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE474,Introduction to Parallel Computing,3,6,lecture,CMPE,,3 lecture hours per week
+CMPE475,Artificial Intelligence Tools,3,6,lecture,CMPE,CMPE464,3 lecture hours per week
+CMPE476,Digital Forensics and Investigations,3,6,lecture,CMPE,,3 lecture hours per week
+SFWE315,Visual Programming,3,5,hybrid,SFWE,CMPE216,2 lecture + 2 lab hours per week
+SFWE316,Internet and Web Programming,3,6,lecture,SFWE,CMPE216,3 lecture hours per week
+SFWE343,Software Analysis and Design,3,5,hybrid,SFWE,CMPE216,2 lecture + 2 lab hours per week
+SFWE344,Software Project Management,2,4,hybrid,SFWE,SFWE343,2 lecture + 1 lab hours per week
+SFWE411,Software Validation and Testing,3,6,hybrid,SFWE,SFWE343,3 lecture + 1 lab hours per week
+SFWE412,Software Quality Assurance,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE415,Software Architecture,3,6,hybrid,SFWE,SFWE343,3 lecture + 1 lab hours per week
+SFWE422,Mobile Application Development,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE431,Human-Computer Interaction,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE434,Cryptography,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE441,Advanced Database,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE442,Object-Oriented Programming Language and Systems,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE444,Software Construction,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE445,Rapid Application Development,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE451,Information Retrieval,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE467,Data Mining,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE468,Process Mining,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE472,Computer Graphics,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE474,Introduction to Parallel Computing,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE475,Advanced Web Programming,3,6,lecture,SFWE,,3 lecture hours per week
+SFWE477,Backend Development and DevOps Fundamentals,3,6,lecture,SFWE,,2 lecture + 2 tutorial hours per week
+AINE201,Fundamentals of Artificial Intelligence,3,6,lecture,AINE,,3 lecture hours per week
+AINE204,Artificial Intelligence Tools,4,6,hybrid,AINE,AINE201,3 lecture + 2 lab hours per week
+AINE301,Basic Search Methods,3,5,lecture,AINE,MATH124;AINE201,3 lecture hours per week
+AINE312,Data Science,3,5,lecture,AINE,ENGR104,3 lecture hours per week
+AINE332,Deep Neural Networks,3,6,lecture,AINE,ENGR104;STAT226,3 lecture hours per week
+AINE334,Knowledge Representation and Reasoning,3,5,lecture,AINE,,3 lecture hours per week
+AINE413,Machine Learning,3,6,lecture,AINE,STAT226,3 lecture hours per week
+AINE421,Fundamentals of Computer Vision,3,6,lecture,AINE,,3 lecture hours per week
+AINE431,Expert Systems,3,6,lecture,AINE,,3 lecture hours per week
+AINE441,Neural Computation,3,6,lecture,AINE,,3 lecture hours per week
+AINE451,AI in Security,3,6,lecture,AINE,,3 lecture hours per week
+AINE461,Robotics and AI,3,6,lecture,AINE,,3 lecture hours per week
+AINE471,Introduction to Data Analysis,3,6,hybrid,AINE,,2 lecture + 2 lab hours per week
+AINE481,Ethics of Artificial Intelligence,3,6,hybrid,AINE,,2 lecture + 2 lab hours per week
+CVLE102,Engineering Drawing,3,5,hybrid,CVLE,,2 lecture + 2 lab hours per week
+CVLE104,Introduction to Civil Engineering,1,2,lecture,CVLE,,1 lecture hour per week
+CVLE215,Basic Mechanics: Statics,3,4,lecture,CVLE,PHYS121,3 lecture + 1 tutorial hours per week
+CVLE223,Material Science,3,4,lecture,CVLE,,3 lecture hours per week
+CVLE224,Materials of Construction,3,5,hybrid,CVLE,,3 lecture + 1 lab hours per week
+CVLE226,Strength of Materials,3,4,lecture,CVLE,CVLE215,3 lecture + 1 tutorial hours per week
+CVLE237,Surveying,3,4,hybrid,CVLE,,2 lecture + 2 lab hours per week
+CVLE311,Introduction to Structural Mechanics,3,4,lecture,CVLE,CVLE226,3 lecture + 1 tutorial hours per week
+CVLE312,Structural Analysis,3,4,lecture,CVLE,CVLE311,3 lecture hours per week
+CVLE314,Reinforced Concrete-I,3,4,lecture,CVLE,CVLE311,3 lecture + 1 tutorial hours per week
+CVLE316,Steel Structures-I,3,4,lecture,CVLE,CVLE311,3 lecture + 1 tutorial hours per week
+CVLE341,Soil Mechanics,3,5,hybrid,CVLE,,3 lecture + 1 lab hours per week
+CVLE344,Foundation Engineering,3,4,lecture,CVLE,CVLE341,3 lecture hours per week
+CVLE351,Fluid Mechanics,3,5,hybrid,CVLE,MATH124,3 lecture + 1 lab hours per week
+CVLE352,Hydromechanics,3,4,hybrid,CVLE,CVLE351,3 lecture + 1 lab hours per week
+CVLE415,Reinforced Concrete-II,3,6,lecture,CVLE,CVLE314,3 lecture + 1 tutorial hours per week
+CVLE417,Steel Structures-II,3,6,lecture,CVLE,CVLE316,3 lecture + 1 tutorial hours per week
+CVLE216,Basic Mechanics - Dynamics,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE241,Earth Science,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE331,Transportation Engineering,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE361,Engineering Economy,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE411,Earthquake Engineering,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE413,Advanced Structural Analysis,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE426,Strength of Materials-II,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE431,Public Transportation,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE433,Highway Materials,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE441,Deep Foundation,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE451,Hydraulic Engineering Design,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE453,Engineering Hydrology,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE455,Water Supply and Sewerage,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE457,Coastal and Harbor Engineering,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE461,Collaborative Working in Construction,3,7,lecture,CVLE,,3 lecture hours per week
+CVLE462,Construction Management,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE463,Life Cycle Cost Analysis and Methods,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE465,Project Management,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE471,Environmental Engineering,3,6,lecture,CVLE,,3 lecture hours per week
+CVLE473,Environmental Sustainability in Engineering,3,6,lecture,CVLE,,3 lecture hours per week
+ACCT201,Principles of Accounting-I,3,6,lecture,BFA,,3 lecture hours per week
+ACCT202,Principles of Accounting-II,3,6,lecture,BFA,ACCT201,3 lecture hours per week
+ACCT311,Cost Accounting,3,7,lecture,BFA,ACCT201,3 lecture hours per week
+ACCT402,Auditing,3,7,lecture,BFA,,3 lecture hours per week
+AHIZ101,Ameliyathane Teknolojileri,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ102,Ameliyathane Uygulamaları-I,5,5,lab,ORS,,10 laboratuvar saat/hafta
+AHIZ103,Ameliyathane Uygulamalarına Giriş,2,4,lab,ORS,,4 laboratuvar saat/hafta
+AHIZ104,Cerrahi Hastalıklar Bilgisi-I,2,3,lecture,ORS,,2 teori saat/hafta
+AHIZ106,Sterilizasyon ve Sanitasyon,2,3,lecture,ORS,,2 teori saat/hafta
+AHIZ201,Ameliyathane Uygulamaları-II,5,5,lab,ORS,,10 laboratuvar saat/hafta
+AHIZ202,Ameliyathane Uygulamaları-III,6,6,lab,ORS,,12 laboratuvar saat/hafta
+AHIZ203,Cerrahi Hastalıklar Bilgisi-II,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ204,Cerrahi Hastalıklar Bilgisi-III,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ250,Temel Anestezi,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ251,Biyomedikal Cihaz Teknolojisi,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ252,Ameliyathanede Güvenlik,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ253,Cerrahi Farmakoloji,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ254,Ameliyathanede Yaşam,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ255,Hasta Güvenliği,2,4,lecture,ORS,,2 teori saat/hafta
+AHIZ256,Tıbbi Atık Yönetimi,2,4,lecture,ORS,,2 teori saat/hafta
+ANES101,Anestezi-I,2,3,lecture,ANES,,2 teori saat/hafta
+ANES102,Anestezi-II,2,3,lecture,ANES,,2 teori saat/hafta
+ANES103,Anestezi Uygulamaları-I,2,3,lab,ANES,,4 laboratuvar saat/hafta
+ANES104,Anestezi Uygulamaları-II,3,4,lab,ANES,,6 laboratuvar saat/hafta
+ANES201,Reanimasyon,4,5,hybrid,ANES,,3 teori + 2 laboratuvar saat/hafta
+ANES202,Mesleki Uygulama,10,14,lab,ANES,,20 laboratuvar saat/hafta
+ANES205,Klinik Anestezi,3,4,lecture,ANES,,3 teori saat/hafta
+ANES207,Klinik Anestezi Uygulaması,4,4,lab,ANES,,8 laboratuvar saat/hafta
+ANES220,Anestezik Farmakoloji,2,4,lecture,ANES,,2 teori saat/hafta
+ANES221,Ameliyathanede Yaşam,2,4,lecture,ANES,,2 teori saat/hafta
+ANES222,Reanimasyonda Yaşam,2,4,lecture,ANES,,2 teori saat/hafta
+ANES223,Anestezi Cihaz ve Ekipmanları,2,4,lecture,ANES,,2 teori saat/hafta
+ANES224,Temel Cerrahi Bilgisi,2,4,lecture,ANES,,2 teori saat/hafta
+ANES225,Monitörizasyon,2,4,lecture,ANES,,2 teori saat/hafta
+ANES226,Post Operatif Bakım,2,4,lecture,ANES,,2 teori saat/hafta
+ANES227,Anestezide Vaka Çözümleme,2,4,lecture,ANES,,2 teori saat/hafta
+ANES228,Anestezide İleri Yaşam Desteği,2,4,lecture,ANES,,2 teori saat/hafta
+ANTM101,Anatomi-I,3,5,hybrid,ANES,,2 teori + 2 laboratuvar saat/hafta
+ANTM102,Anatomi-II,3,5,hybrid,ANES,,2 teori + 2 laboratuvar saat/hafta
+ANTM104,İnsan Anatomisi,3,4,lecture,ANES,,3 teori saat/hafta
+ANTM111,Temel Anatomi,2,4,lecture,ANES,,2 teori saat/hafta
+ANTY101,Anatomy-I,3,5,hybrid,DENT,,2 lecture + 2 lab hours per week
+ANTY102,Anatomy-II,3,5,hybrid,DENT,,2 lecture + 2 lab hours per week
+ANTY111,Basic Anatomy,2,4,lecture,DENT,,2 lecture hours per week
+ARCH121,Graphic Communication-I,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH122,Graphic Communication-II,3,4,lecture,ARCH,ARCH121,3 lecture hours per week
+ARCH123,Introductory Design Studio-I,4,8,hybrid,ARCH,,2 lecture + 4 lab hours per week
+ARCH124,Introductory Design Studio-II,4,8,hybrid,ARCH,ARCH123,2 lecture + 4 lab hours per week
+ARCH126,Architectural Presentation Techniques,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH127,Introduction to Art and Design,3,3,lecture,ARCH,,3 lecture hours per week
+ARCH128,Introduction to Design and Technology,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH220,Vernacular Architecture,2,3,lecture,ARCH,,2 lecture hours per week
+ARCH221,Architectural Design Studio-I,4,8,hybrid,ARCH,ARCH121;ARCH124,2 lecture + 4 lab hours per week
+ARCH222,Architectural Design Studio-II,4,8,hybrid,ARCH,ARCH122;ARCH221,2 lecture + 4 lab hours per week
+ARCH223,Interior Design for Architects,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH224,Tectonics of Structure System,3,5,lecture,ARCH,,3 lecture hours per week
+ARCH225,Building Materials and Construction-I,3,3,lecture,ARCH,,3 lecture hours per week
+ARCH226,Building Materials and Construction-II,3,3,lecture,ARCH,ARCH225,3 lecture hours per week
+ARCH227,History of Architecture,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH229,Art and Ideas in Landscape Architecture,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH231,Computer Aided Design,2,4,hybrid,ARCH,,2 lecture + 1 lab hours per week
+ARCH321,Architectural Design Studio-III,4,8,hybrid,ARCH,ARCH222,2 lecture + 4 lab hours per week
+ARCH322,Architectural Design Studio-IV,4,8,hybrid,ARCH,ARCH321,2 lecture + 4 lab hours per week
+ARCH323,Principles and Approaches to Conservation and Restoration,3,3,lecture,ARCH,,3 lecture hours per week
+ARCH324,Introduction to Urban Design,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH325,Environment Conscious Building Design,3,3,lecture,ARCH,,3 lecture hours per week
+ARCH326,The Architectural Imagination,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH327,Building Materials and Construction-III,3,3,lecture,ARCH,ARCH226,3 lecture hours per week
+ARCH328,Advanced Computer Applications,2,3,hybrid,ARCH,ARCH231,2 lecture + 1 lab hours per week
+ARCH332,Tectonic Translations,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH359,Tectonics of Form-Resistant Structures,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH421,Architectural Design Studio-V,4,8,hybrid,ARCH,ARCH322,2 lecture + 4 lab hours per week
+ARCH422,Architecture Graduation Project,4,14,hybrid,ARCH,ARCH421,2 lecture + 4 lab hours per week
+ARCH423,Professional Issues in Architecture,3,3,lecture,ARCH,,3 lecture hours per week
+ARCH424,Construction Management and Economical Issues,3,4,lecture,ARCH,,3 lecture hours per week
+ARCH425,History of Urban Image,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH426,Emerging Architecture,3,6,lecture,ARCH,,3 lecture hours per week
+ARCH427,Working Drawings,2,3,hybrid,ARCH,,2 lecture + 1 lab hours per week
+ARCH429,Introduction to Smart Cities,3,6,lecture,ARCH,,3 lecture hours per week
+ARFA209,Ecological Issues and Building Design,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA212,Reading Architectural Texts,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA215,Experimental Architecture Lab,3,5,hybrid,ARCH,,2 lecture + 2 lab hours per week
+ARFA306,Sensory Architecture: Light and Sound,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA309,Evolutionary Thinking and the Potentials of Environment,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA311,Cinematographic Perception and Architecture,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA354,Architecture Using Diagrams,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA356,Application of Artificial Intelligence in Architecture,3,5,lecture,ARCH,,3 lecture hours per week
+ARFA413,3ds Max for Architects: Modelling and Visualization,3,5,lecture,ARCH,,3 lecture hours per week
+ASCI104,Ürün Bilgileri,2,4,hybrid,CULA,,1 teori + 2 laboratuvar saat/hafta
+ASCI106,Dünya Mutfak Kültürleri,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI208,Soğuk Gıdalar Mutfağı,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+ASCI221,Yiyecek ve İcecek Yonetımi,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI222,Satın Alma ve Malıyet Kontrolu,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI223,Ekmek Yapımı ve Pastacılık-I,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+ASCI224,Ekmek Yapımı ve Pastacılık-II,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+ASCI225,Akdeniz Mutfakları,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+ASCI226,Mutfak Yönetimi-III,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+ASCI322,Sarapcilik,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI323,Yıyecek Hızmetlerı Teknolojılerı,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI324,Amerıkan Mutfagı,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+ASCI325,Fuzyon Mutfagı,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI326,Vejetaryen Mutfagi,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+ASCI327,Pasta Sanatları,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+ASCI328,Mutfak Tasarımı ve Planlaması,3,4,lecture,CULA,,3 teori saat/hafta
+ASCI329,Gırısımcılık,3,4,lecture,CULA,,3 teori saat/hafta
+BANK302,Money and Banking,3,7,lecture,BFA,,3 lecture hours per week
+BANK311,Commercial Bank Management,3,6,lecture,BFA,,3 lecture hours per week
+BANK401,International Banking,3,6,lecture,BFA,,3 lecture hours per week
+BCHM231,Biochemistry,2,4,lecture,DENT,,2 lecture hours per week
+BESP367,Beden Eğitimi ve Vücut Geliştirme-I,2,4,hybrid,FAID,,1 teori + 3 laboratuvar saat/hafta
+BESP368,Beden Eğitimi ve Vücut Geliştirme-II,2,4,hybrid,FAID,,1 teori + 3 laboratuvar saat/hafta
+BILT100,Bilişim Teknolojileri,3,5,hybrid,UNIC,,2 teori + 2 laboratuvar saat/hafta
+BILT102,Mesleki Bilgisayar,2,3,hybrid,UNIC,,2 teori + 1 laboratuvar saat/hafta
+BIOL101,Medical Biology and Genetics,3,4,lecture,DENT,,3 lecture hours per week
+BIOL350,Biology and Genetics,2,4,lecture,DENT,,2 lecture hours per week
+BIYO101,Tıbbi Biyoloji ve Genetik,3,4,lecture,ANES,,3 teori saat/hafta
+BIYO350,Biyoloji ve Genetik,2,4,lecture,ANES,,2 teori saat/hafta
+BPYS101,Biophysics,2,2,lecture,DENT,,2 lecture hours per week
+BUSN101,Principles of Management-I,3,5,lecture,BFA,,3 lecture hours per week
+BUSN102,Principles of Management-II,3,5,lecture,BFA,BUSN101,3 lecture hours per week
+BUSN104,Business Communication,3,5,lecture,BFA,,3 lecture hours per week
+BUSN202,Organizational Theory,3,6,lecture,BFA,,3 lecture hours per week
+BUSN203,E-Commerce,3,6,lecture,BFA,,3 lecture hours per week
+BUSN206,Human Resource Management,3,6,lecture,BFA,,3 lecture hours per week
+BUSN301,Production and Operation Management,3,6,lecture,BFA,,3 lecture hours per week
+BUSN302,Quantitative Analysis for Management,3,7,hybrid,BFA,STAT212,3 lecture + 1 lab hours per week
+BUSN303,International Business,3,6,lecture,BFA,,3 lecture hours per week
+BUSN304,Organizational Behavior,3,6,lecture,BFA,,3 lecture hours per week
+BUSN401,Strategic Management,3,6,lecture,BFA,,3 lecture hours per week
+BUSN403,Supply Chain Management,3,6,lecture,BFA,,3 lecture hours per week
+BYKM207,Biyokimyaya Giriş,3,4,lecture,ANES,,3 teori saat/hafta
+BYKM213,Biyokimya-I,3,4,lecture,ANES,,3 teori saat/hafta
+BYKM214,Biyokimya-II,3,4,lecture,ANES,,3 teori saat/hafta
+BYKM231,Biyokimya,2,4,lecture,ANES,,2 teori saat/hafta
+BYKM317,Klinik Biyokimya,2,3,lecture,ANES,BYKM213;BYKM214,2 teori saat/hafta
+BYKM319,Klinik Biyokimya Laboratuvarı,1,2,lab,ANES,,2 laboratuvar saat/hafta
+CHEM112,Organic Chemistry,3,4,lecture,ENGB,,3 lecture hours per week
+COMM103,Introduction to Digital Media and Communication,3,6,lecture,MKTD,,3 lecture hours per week
+COMM205,Digital Cultures and Communication,3,6,lecture,MKTD,,3 lecture hours per week
+CPRG102,Introduction to Databases,4,6,hybrid,CPRG,,3 lecture + 2 lab hours per week
+CPRG104,Introduction to Internet Programming,4,6,hybrid,CPRG,,3 lecture + 2 lab hours per week
+CPRG106,Introduction to Mobile Apps Development,4,6,hybrid,CPRG,,3 lecture + 2 lab hours per week
+CPRG201,"Further Topics in Internet Programming, Databases, and Sql",3,6,hybrid,CPRG,CPRG104,2 lecture + 2 lab hours per week
+CPRG202,C#,4,4,hybrid,CPRG,ENGR104,2 lecture + 4 lab hours per week
+CPRG209,Advanced Topics in Python,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG210,Programming for Android,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG211,Programming for Ios,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG212,Java for Handheld Terminals,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG214,Visual Programming,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG215,Software Testing,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG216,Software Development,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG217,Computer Graphics Applications,3,6,lecture,CPRG,,3 lecture hours per week
+CPRG218,Cloud Computing Applications,3,6,lecture,CPRG,,3 lecture hours per week
+DENT101,Prosthetic Dentistry-I,1,1,lecture,DENT,,1 lecture hours per week
+DENT102,Prosthetic Dentistry-II,1,1,lecture,DENT,,1 lecture hours per week
+DENT103,Prosthetic Dentistry Practice-I,3,3,lab,DENT,,6 lab hours per week
+DENT104,Prosthetic Dentistry Practice-II,3,3,lab,DENT,,6 lab hours per week
+DENT106,Histology and Embryology,2,3,lecture,DENT,,2 lecture hours per week
+DENT201,Prosthetic Dentistry-III,1,1,lecture,DENT,DENT101;DENT102;DENT103;DENT104,1 lecture hours per week
+DENT202,Prosthetic Dentistry-IV,2,2,lecture,DENT,DENT101;DENT102;DENT103;DENT104,2 lecture hours per week
+DENT203,Prosthetic Dentistry Practice-III,3,4,lab,DENT,DENT101;DENT102;DENT103;DENT104,6 lab hours per week
+DENT204,Prosthetic Dentistry Practice-IV,3,4,lab,DENT,DENT101;DENT102;DENT103;DENT104,6 lab hours per week
+DENT205,Material Sciences,1,2,lecture,DENT,,1 lecture hours per week
+DENT207,Restorative Dentistry-I,1,1,lecture,DENT,DENT101;DENT102;DENT103;DENT104,1 lecture hours per week
+DENT208,Restorative Dentistry-II,1,1,lecture,DENT,DENT101;DENT102;DENT103;DENT104,1 lecture hours per week
+DENT209,Restorative Dentistry Practice-I,3,3,lab,DENT,DENT101;DENT102;DENT103;DENT104,6 lab hours per week
+DENT210,Restorative Dentistry Practice-II,3,4,lab,DENT,DENT101;DENT102;DENT103;DENT104,6 lab hours per week
+DENT212,Head and Neck Anatomy,2,4,lecture,DENT,,2 lecture hours per week
+DENT301,Dentomaxillofacial Surgery-I,2,3,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT302,Dentomaxillofacial Surgery-II,2,3,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT303,Oral Diagnosis and Radiology-I,2,2,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT304,Oral Diagnosis and Radiology-II,2,2,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT305,Pediatric Dentistry-I,2,2,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT306,Pediatric Dentistry-II,2,2,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT307,Periodontology-I,2,3,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lecture hours per week
+DENT308,Periodontology-II,1,2,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,1 lecture hours per week
+DENT309,Endodontics-I,1,1,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,1 lecture hours per week
+DENT310,Endodontics-II,1,1,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,1 lecture hours per week
+DENT311,Endodontics Practice-I,2,3,lab,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,4 lab hours per week
+DENT312,Endodontics Practice-II,2,3,lab,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,4 lab hours per week
+DENT313,Dental Anesthesia,1,2,hybrid,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,1 lecture + 1 lab hours per week
+DENT315,Restorative Dentistry-III,1,1,lecture,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,1 lecture hours per week
+DENT317,Restorative Dentistry Practice-III,3,4,lab,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,6 lab hours per week
+DENT319,Oral Diseases,2,2,lecture,DENT,,2 lecture hours per week
+DENT323,Prosthetic Dentistry Practice-V,1,1,lab,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lab hours per week
+DENT324,Prosthetic Dentistry Practice-VI,1,1,lab,DENT,DENT201;DENT202;DENT203;DENT204;DENT207;DENT208;DENT209;DENT210,2 lab hours per week
+DENT325,Ethics and Deontology in Dentistry,2,2,lecture,DENT,,2 lecture hours per week
+DENT333,Introduction to Periodontology,2,4,lecture,DENT,,2 lecture hours per week
+DENT334,Developments in Orthodontics,2,4,lecture,DENT,,2 lecture hours per week
+DENT335,Behavioral Sciences,2,4,lecture,DENT,,2 lecture hours per week
+DENT336,General Anesthesia,2,4,lecture,DENT,,2 lecture hours per week
+DENT337,Deontology and Ethics,2,4,lecture,DENT,,2 lecture hours per week
+DENT338,Literature Following and Presentation Techniques,2,4,lecture,DENT,,2 lecture hours per week
+DENT339,3d Imaging in Dentistry,2,4,lecture,DENT,DENT303;DENT304,2 lecture hours per week
+DENT340,Evidence-Based Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT341,CAD/Cam Applications in Restorative Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT342,The Rational Use of Antibiotics in Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT343,Ethics of Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT344,Responsibilities of the Dentist,2,4,lecture,DENT,,2 lecture hours per week
+DENT345,Dentistry and Aesthetics,2,4,lecture,DENT,,2 lecture hours per week
+DENT346,Introduction to Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT347,Oral Dental Health and Care,2,4,lecture,DENT,,2 lecture hours per week
+DENT348,Dental Maloclusions in Orthodontics,2,4,lecture,DENT,,2 lecture hours per week
+DENT349,Dentistry and Sports Injuries,2,4,lecture,DENT,,2 lecture hours per week
+DENT350,Infection Control in Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT351,Dentistry in Patients Requesting Special Care,2,4,lecture,DENT,,2 lecture hours per week
+DENT352,Dental Records in Endodontis,2,4,lecture,DENT,,2 lecture hours per week
+DENT353,Communication in Dentistry Practice,2,4,lecture,DENT,,2 lecture hours per week
+DENT354,History of Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT355,Dentist Patient Communication and Body Language,2,4,lecture,DENT,,2 lecture hours per week
+DENT356,Clinical Skills Education,2,4,lecture,DENT,,2 lecture hours per week
+DENT357,Prosthodontics Approaches in Implantology,2,4,lecture,DENT,,2 lecture hours per week
+DENT358,Dental Photography,2,4,lecture,DENT,,2 lecture hours per week
+DENT359,Multidisciplinary Approach to Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT360,Research Planning and Implementation,2,4,lecture,DENT,,2 lecture hours per week
+DENT361,Practice Management and Ergonomics,2,4,lecture,DENT,,2 lecture hours per week
+DENT362,Implantology,2,4,lecture,DENT,,2 lecture hours per week
+DENT363,Introduction to Clinics,2,4,lecture,DENT,,2 lecture hours per week
+DENT364,Laminate Veneers in Restorative Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT365,Laser Applications in Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT366,Surgical Approaches in Implantology,2,4,lecture,DENT,,2 lecture hours per week
+DENT367,Current Approaches in Implantology,2,4,lecture,DENT,,2 lecture hours per week
+DENT368,Digital Dentistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT370,Forensic Medicine,2,4,lecture,DENT,,2 lecture hours per week
+DENT371,Psychiatry and Neurology,2,4,lecture,DENT,,2 lecture hours per week
+DENT372,Communication Skills Training,2,4,lecture,DENT,,2 lecture hours per week
+DENT373,Visual Communication,2,4,lecture,DENT,,2 lecture hours per week
+DENT374,Clinical Microbiology,2,4,lecture,DENT,,2 lecture hours per week
+DENT375,Oral Biochemistry,2,4,lecture,DENT,,2 lecture hours per week
+DENT376,Waist and Neck Health,2,4,lecture,DENT,,2 lecture hours per week
+DENT377,Dental Trauma,2,4,lecture,DENT,,2 lecture hours per week
+DENT401,Prosthodontics Clinic-I,3,3,lab,DENT,,6 lab hours per week
+DENT402,Prosthodontics Clinic-II,3,3,lab,DENT,,6 lab hours per week
+DENT403,Oral Diagnosis and Radiology Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT404,Oral Diagnosis and Radiology Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT405,Orthodontics Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT406,Orthodontics Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT407,Pediatric Dentistry Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT408,Pediatric Dentistry Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT409,Surgical Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT410,Surgical Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT411,Restorative Dentistry Clinic-I,1,2,lab,DENT,,3 lab hours per week
+DENT412,Restorative Dentistry Clinic-II,1,2,lab,DENT,,3 lab hours per week
+DENT413,Periodontology Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT414,Periodontology Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT415,Endodontics Clinic-I,1,1,lab,DENT,,3 lab hours per week
+DENT416,Endodontics Clinic-II,1,1,lab,DENT,,3 lab hours per week
+DENT417,Orthodontics-I,2,3,lecture,DENT,,2 lecture hours per week
+DENT418,Orthodontics-II,2,3,lecture,DENT,,2 lecture hours per week
+DENT501,Prosthodontics Clinic-III,3,3,lab,DENT,DENT401;DENT402,6 lab hours per week
+DENT502,Prosthodontics Clinic-IV,3,3,lab,DENT,DENT401;DENT402,6 lab hours per week
+DENT503,Oral Diagnosis and Radiology Clinic-III,1,2,lab,DENT,DENT403;DENT404,3 lab hours per week
+DENT504,Oral Diagnosis and Radiology Clinic-IV,1,2,lab,DENT,DENT403;DENT404,3 lab hours per week
+DENT505,Orthodontics Clinic-III,1,2,lab,DENT,DENT405;DENT406,3 lab hours per week
+DENT506,Orthodontics Clinic-IV,1,2,lab,DENT,DENT405;DENT406,3 lab hours per week
+DENT507,Pediatric Dentistry Clinic-III,1,2,lab,DENT,DENT407;DENT408,3 lab hours per week
+DENT508,Pediatric Dentistry Clinic-IV,1,2,lab,DENT,DENT407;DENT408,3 lab hours per week
+DENT509,Surgical Clinic-III,1,2,lab,DENT,DENT409;DENT410,3 lab hours per week
+DENT510,Surgical Clinic-IV,1,2,lab,DENT,DENT409;DENT410,3 lab hours per week
+DENT511,Restorative Dentistry Clinic-III,1,2,lab,DENT,DENT411;DENT412,3 lab hours per week
+DENT512,Restorative Dentistry Clinic-IV,1,2,lab,DENT,DENT411;DENT412,3 lab hours per week
+DENT513,Periodontology Clinic-III,1,2,lab,DENT,DENT413;DENT414,3 lab hours per week
+DENT514,Periodontology Clinic-IV,1,2,lab,DENT,DENT413;DENT414,3 lab hours per week
+DENT515,Endodontics Clinic-III,1,2,lab,DENT,DENT415;DENT416,3 lab hours per week
+DENT516,Endodontics Clinic-IV,1,2,lab,DENT,DENT415;DENT416,3 lab hours per week
+DENT518,Maxillofacial Prostheses,2,3,lecture,DENT,,2 lecture hours per week
+DENT519,Public Oral and Dental Health Field,2,2,hybrid,DENT,,1 lecture + 2 lab hours per week
+DENT521,Oral and Maxillofacial Surgery,2,3,lecture,DENT,,2 lecture hours per week
+DNTY402,Internal Medicinde,1,1,lecture,DENT,,1 lecture hours per week
+DNTY404,Oral Patology,2,3,lecture,DENT,,2 lecture hours per week
+DNTY502,Ear Nose Throat and Speech Disorders,1,2,lecture,DENT,,1 lecture hours per week
+ECAS201,Introduction to Behavioral Science,3,6,lecture,BFA,,3 lecture hours per week
+ECAS210,Research Methods for Economics and Administrative Sciences,3,6,lecture,BFA,,3 lecture hours per week
+ECH216,Doğal Ürünler,2,3,lecture,PHSV,,2 teori saat/hafta
+ECH217,Temel Hastalık Bilgisi,2,3,lecture,PHSV,,2 teori saat/hafta
+ECH218,İlaç Zehirlenme Bilgisi,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI101,Eczane Teknikerliğine Giriş,2,2,lecture,PHSV,,2 teori saat/hafta
+ECHI102,Eczane Hizmetleri İlkeleri ve Etik,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI103,Mesleki Matematik,2,2,lecture,PHSV,,2 teori saat/hafta
+ECHI104,Eczane Hizmetleri Uygulama Laboratuvarı,2,3,lab,PHSV,,2 laboratuvar saat/hafta
+ECHI109,Mesleki Terminoloji,2,3,lab,PHSV,,2 laboratuvar saat/hafta
+ECHI111,Halk Sağlığına Giriş,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI138,Akılcı İlaç Kullanımı,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI201,Hastane Eczanesi Teknikerliği,2,2,lecture,PHSV,,2 teori saat/hafta
+ECHI203,Eczacılıkta Temel Hesaplamalar,3,4,hybrid,PHSV,,2 teori + 1 laboratuvar saat/hafta
+ECHI204,Eczane Kayıtları ve Stok Yönetimi,2,4,lecture,PHSV,,2 teori saat/hafta
+ECHI205,Pratik İlaç Bilgisi-I,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI206,Pratik İlaç Bilgisi-II,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI208,İlaç Şekilleri,2,4,lecture,PHSV,,2 teori saat/hafta
+ECHI215,Temel Mikrobiyoloji,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI236,İlaç Uygulama Becerileri,2,3,lecture,PHSV,,2 teori saat/hafta
+ECHI238,Reçetesiz İlaç Bilgısi,2,3,lecture,PHSV,,2 teori saat/hafta
+ECON111,Microeconomics,3,5,lecture,ECON,,3 lecture hours per week
+ECON112,Macroeconomics,3,5,lecture,ECON,,3 lecture hours per week
+ECON204,Mathematical Economics,3,6,lecture,ECON,MATH116,3 lecture hours per week
+ECON211,Intermediate Microeconomics,3,6,lecture,ECON,ECON111,3 lecture hours per week
+ECON212,Intermediate Macroeconomics,3,6,lecture,ECON,ECON112,3 lecture hours per week
+ECON304,Business Cycles and Forecasting,3,6,lecture,ECON,STAT212,3 lecture hours per week
+ECON310,International Trade and Economics,3,7,lecture,ECON,,3 lecture hours per week
+ECON311,Econometrics,3,6,lecture,ECON,STAT212,3 lecture hours per week
+ECON404,Economic Development,3,6,lecture,ECON,,3 lecture hours per week
+ECON412,Managerial Economics,3,7,lecture,ECON,,3 lecture hours per week
+ECZA101,Eczacılığa Giriş ve Terminoloji,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA102,Eczacılıkta Araştırma Yöntemleri,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA201,Eczacılık Uygulamalarına Giriş-I,1,3,lab,ANES,,2 laboratuvar saat/hafta
+ECZA202,Eczacılık Uygulamalarına Giriş-II,1,3,lab,ANES,,2 laboratuvar saat/hafta
+ECZA203,Farmasötik Mikrobiyoloji ve İmmünoloji,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA204,Farmasötik Kimya-I,3,3,lecture,ANES,,3 teori saat/hafta
+ECZA205,Farmasötik Mikrobiyoloji ve İmmünoloji Laboratuvarı,1,2,lab,ANES,,2 laboratuvar saat/hafta
+ECZA206,Farmasötik Kimya Laboratuvarı-I,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA208,Farmasötik Teknoloji-I,3,3,lecture,ANES,,3 teori saat/hafta
+ECZA210,Farmasötik Teknoloji Laboratuvarı-I,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA212,Farmakoloji-I,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA214,Farmasötik Botanik,2,4,lecture,ANES,,2 teori saat/hafta
+ECZA216,Farmasötik Botanik Laboratuvarı,1,3,lab,ANES,,3 laboratuvar saat/hafta
+ECZA302,Farmasötik Toksikoloji-I,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA303,Farmasötik Kimya-II,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA304,Farmasötik Kimya-III,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA305,Farmasötik Kimya Laboratuvarı-II,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA306,Farmasötik Kimya Laboratuvarı-III,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA307,Farmasötik Teknoloji-II,3,3,lecture,ANES,,3 teori saat/hafta
+ECZA308,Farmasötik Teknoloji-III,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA309,Farmasötik Teknoloji Laboratuvarı-II,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA310,Farmasötik Teknoloji Laboratuvarı-III,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA311,Farmakognozi-I,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA312,Farmakognozi-II,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA313,Farmakognozi Laboratuvarı-I,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA314,Farmakognozi Laboratuvarı-II,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA315,Farmakoloji-II,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA316,Farmakoloji-III,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA318,Eczacılıkta Deontoloji ve Etik,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA332,Farmakoloji,2,4,lecture,ANES,,2 teori saat/hafta
+ECZA402,Eczacılık Mevzuatı,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA403,Klinik Eczacılık-I,2,2,lecture,ANES,ECZA212,2 teori saat/hafta
+ECZA404,Klinik Eczacılık-II,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA405,Klinik Eczacılık Uygulamaları-I,1,2,lab,ANES,,2 laboratuvar saat/hafta
+ECZA406,Fitoterapi,2,4,lecture,ANES,ECZA214,2 teori saat/hafta
+ECZA407,Farmasötik Toksikoloji-II,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA408,Eczacılık İşletmeciliği,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA409,Farmasötik Toksikoloji Laboratuvarı-II,1,2,lab,ANES,,2 laboratuvar saat/hafta
+ECZA410,Kozmetoloji,2,3,lecture,ANES,,2 teori saat/hafta
+ECZA411,Farmasötik Teknoloji-IV,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA412,Kozmetoloji Laboratuvarı,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA413,Farmasötik Teknoloji Laboratuvarı-IV,1,2,lab,ANES,,3 laboratuvar saat/hafta
+ECZA414,Farmasötiklerin Sınıflandırılması,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA415,Farmasötik Biyoteknoloji,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA416,Reçete Dışı İlaçlar,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA417,Farmakoterapi,2,2,lecture,ANES,,2 teori saat/hafta
+ECZA418,Halk Arasında Kullanılan Tıbbi Bitkiler,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA419,Mesleki Latince,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA420,Hasta Güvenliği ve Tıbbi Hatalar,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA421,Eczacılık Tarihi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA422,İyi Üretim Uygulamaları,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA423,Eczanede Bilgisayar Programı Uygulamaları,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA424,Hastalıkların Biyokimyasal Temelleri,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA425,Doğal İlaçlarla İlgili Kavramlar,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA426,Endüstriyel Eczacılık,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA428,Farmakovijilans,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA430,Rekombinant Dna Teknolojisi ve Aşı Üretimi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA501,Mezuniyet Projesi-I,2,10,lecture,ANES,,2 teori saat/hafta
+ECZA502,Mezuniyet Projesi-II,2,15,lecture,ANES,ECZA501,2 teori saat/hafta
+ECZA504,Nütrasötikler ve Gıda Takviyeleri,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA505,Klinik Biyokimyada Vaka Takdimi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA506,İlaç Metabolizmasının Biyokimyası,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA507,Hücre Kültürü Teknikleri,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA508,İlaç-İlaç Etkileşimleri,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA509,Hasta Eğitimi ve Takibi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA510,Geleneksel ve Alternatif Tedavi Yaklaşımları,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA511,Akılcı İlaç Uygulamaları,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA513,Oksidasyon ve Antioksidasyon,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA515,İlaç Bilgisi ve Klinik Eczacılık Pratikleri,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA516,Metabolik Hastalıklar ve Beslenme İlişkisi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA517,İlaç Araştırmaları,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA519,Sağlık ve İlaç Ekonomisi,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA521,İlaç Analizlerinde Kullanılan Gravimetrik Yöntemler,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA523,Palyatif-Farmasötik Bakım,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA525,Kanser Biyokimyası,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA527,Sosyal Farmakoantropoloji,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA529,Bağışıklık Sistemi Biyokimyası,3,4,lecture,ANES,,3 teori saat/hafta
+ECZA531,Enstrümental Analiz,3,4,lecture,ANES,,3 teori saat/hafta
+EDUC151,Introduction to Education,3,5,lecture,ELT,,3 lecture hours per week
+EDUC251,Principles and Methods of Instruction,3,4,lecture,ELT,,3 lecture hours per week
+EDUC252,Educational Psychology,3,5,lecture,ELT,,3 lecture hours per week
+EDUC254,Research Methods in Education,3,5,lecture,ELT,,3 lecture hours per week
+EDUC351,Instructional Technologies,3,4,lecture,ELT,,3 lecture hours per week
+EDUC352,Classroom Management,3,4,lecture,ELT,,3 lecture hours per week
+EDUC360,Counseling,3,4,lecture,ELT,,3 lecture hours per week
+EDUC361,Comparative Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC362,Turkish Education and School Administration,3,4,lecture,ELT,,3 lecture hours per week
+EDUC363,Sociology of Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC364,Philosophy of Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC365,History of Turkish Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC366,Morals and Ethics in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC367,Open and Distance Learning,3,4,lecture,ELT,,3 lecture hours per week
+EDUC368,Child Psychology,3,4,lecture,ELT,,3 lecture hours per week
+EDUC369,Learning Disabilities,3,4,lecture,ELT,,3 lecture hours per week
+EDUC370,Educational Anthropology,3,4,lecture,ELT,,3 lecture hours per week
+EDUC371,History of Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC372,Drama in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC373,Curriculum Development in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC374,Extra-Curricular Activities in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC375,Project Design in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC376,Critical and Analytical Thinking,3,4,lecture,ELT,,3 lecture hours per week
+EDUC377,Inclusive Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC378,Micro Teaching,3,4,lecture,ELT,,3 lecture hours per week
+EDUC379,Science and Research Ethics,3,4,lecture,ELT,,3 lecture hours per week
+EDUC380,Individualization and Adaptation of Teaching,3,4,lecture,ELT,,3 lecture hours per week
+EDUC381,Educational Law,3,4,lecture,ELT,,3 lecture hours per week
+EDUC382,Sustainable Development and Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC451,Measurement and Evaluation in Education,3,4,lecture,ELT,,3 lecture hours per week
+EDUC453,Special Education and Inclusiveness,2,3,lecture,ELT,,2 lecture hours per week
+EGIT151,Eğitime Giriş,3,5,lecture,PCG,,3 teori saat/hafta
+EGIT152,Eğitim Psikolojisi,3,5,lecture,PCG,,3 teori saat/hafta
+EGIT251,Öğretim Teknolojileri,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT252,Öğretim İlke ve Yöntemleri,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT254,Sınıf Yönetimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT351,Eğitimde Araştırma Yöntemleri,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT352,Eğitimde Ölçme ve Değerlendirme,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT360,Açık ve Uzaktan Öğrenme,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT361,Dikkat Eksikliği ve Hiperaktivite Bozukluğu,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT362,Eğitim Hukuku,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT363,Eğitim Antropolojisi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT364,Eğitim Tarihi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT365,Eğitimde Drama,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT366,Eğitimde Program Dışı Etkinlikler,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT367,Eğitimde Program Geliştirme,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT368,Eğitimde Proje Hazırlama,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT369,Eleştirel ve Analitik Düşünme,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT370,Hastanede Yatan Çocukların Eğitimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT371,Kapsayıcı Eğitim,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT372,Karşılaştırmalı Eğitim,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT373,Mikro Öğretim,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT374,Müze Eğitimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT375,Okul Dışı Öğrenme Ortamları,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT376,Öğrenme Güçlüğü,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT377,Öğretimi Bireyselleştirme ve Uyarlama,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT378,Sürdürebilir Kalkınma ve Eğitim,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT379,Yetişkin Eğitimi ve Hayat Boyu Öğrenme,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT380,Eğitim Felsefesi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT381,Eğitimde Ahlak ve Etik,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT382,Türk Eğitim Tarihi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT383,Türk Eğitim Sistemi ve Okul Yönetimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT384,Çocuk Psikolojisi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT385,Eğitim Sosyolojisi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT386,İnsan Hakları ve Demokrasi Eğitimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT387,Karakter ve Değerler Eğitimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT388,Eğitim Yönetimi,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT389,Bilim ve Araştırma Etiği,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT391,Eğitimde Etkili İletişim,3,4,lecture,PCG,,3 teori saat/hafta
+EGIT451,Özel Eğitim ve Kaynaştırma,2,3,lecture,PCG,,2 teori saat/hafta
+EGIT452,Okullarda Rehberlik,2,3,lecture,PCG,,2 teori saat/hafta
+EKON111,Genel İktisat,3,4,lecture,LAW,,3 teori saat/hafta
+ELLT222,English Literature,4,6,lecture,ELT,,4 lecture hours per week
+ELTE101,Reading and Writing-I,4,6,lecture,ELT,,4 lecture hours per week
+ELTE102,Reading and Writing-II,4,6,lecture,ELT,,4 lecture hours per week
+ELTE103,Listening and Speaking-I,3,5,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE104,Listening and Speaking-II,3,5,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE105,Contextual Grammar-I,2,4,lecture,ELT,,2 lecture hours per week
+ELTE106,Contextual Grammar-II,2,4,lecture,ELT,,2 lecture hours per week
+ELTE107,Vocabulary,3,4,lecture,ELT,,3 lecture hours per week
+ELTE201,Linguistics,4,6,lecture,ELT,,4 lecture hours per week
+ELTE202,Second Language Acquisition,3,6,lecture,ELT,,3 lecture hours per week
+ELTE203,Approaches in English Language Teaching,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE205,Critical Reading and Writing,3,6,lecture,ELT,,3 lecture hours per week
+ELTE301,Teaching Language Skills-I,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE302,Teaching Language Skills-II,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE303,Literature and Language Teaching,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE304,Teaching English to Young Learners,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE306,Special Teaching Methods,3,6,hybrid,ELT,,2 lecture + 2 lab hours per week
+ELTE350,Teaching English Vocabulary,3,5,lecture,ELT,,3 lecture hours per week
+ELTE351,Translation,3,5,lecture,ELT,,3 lecture hours per week
+ELTE352,Effective Communication Skills,3,5,lecture,ELT,,3 lecture hours per week
+ELTE353,Content and Language Integrated Learning,3,5,lecture,ELT,,3 lecture hours per week
+ELTE354,Applied Linguistics,3,5,lecture,ELT,,3 lecture hours per week
+ELTE355,Critical Pedagogy,3,5,lecture,ELT,,3 lecture hours per week
+ELTE356,Professional Development,3,5,lecture,ELT,,3 lecture hours per week
+ELTE357,English for Academic Purposes,3,5,lecture,ELT,,3 lecture hours per week
+ELTE358,Course Content Development in ELT,3,5,lecture,ELT,,3 lecture hours per week
+ELTE359,"Language, Culture and Society",3,5,lecture,ELT,,3 lecture hours per week
+ELTE360,Pragmatics and Language Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE361,Examination of English Course Books,3,5,lecture,ELT,,3 lecture hours per week
+ELTE362,Drama in English Language Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE363,New Approaches in English Language Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE364,Sociolinguistics and Language Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE365,English Language Teaching Programs,3,5,lecture,ELT,,3 lecture hours per week
+ELTE366,Novel: Analysis and Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE367,Short Story: Analysis and Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE368,Drama: Analysis and Teaching,3,5,lecture,ELT,,3 lecture hours per week
+ELTE369,Poetry: Analysis and Teacing,3,5,lecture,ELT,,3 lecture hours per week
+ELTE370,Evaluation of Classroom Learning,3,5,lecture,ELT,,3 lecture hours per week
+ELTE371,Teaching of Integrated Language Skills,3,5,lecture,ELT,,3 lecture hours per week
+ELTE372,Discourse Analysis Proposal,3,5,lecture,ELT,,3 lecture hours per week
+ELTE373,English in Mass Communication,3,5,lecture,ELT,,3 lecture hours per week
+ELTE374,Advanced Grammar,3,5,lecture,ELT,,3 lecture hours per week
+ELTE375,WORLD ENGLISHES and CULTURE,3,5,lecture,ELT,,3 lecture hours per week
+ELTE401,Teaching Practice-I,5,10,hybrid,ELT,,2 lecture + 6 lab hours per week
+ELTE402,Teaching Practice-II,5,10,hybrid,ELT,,2 lecture + 6 lab hours per week
+ELTE404,Test Design in English Language Teaching,2,3,hybrid,ELT,,1 lecture + 2 lab hours per week
+ENGL307,Vocational English for Physiotherapy-I,2,4,lecture,UNIC,,2 lecture hours per week
+ENGL308,Vocational English for Physiotherapy-II,2,4,lecture,UNIC,,2 lecture hours per week
+ENGL309,Vocational English Nursing-I,2,4,lecture,UNIC,,2 lecture hours per week
+ENGL310,Vocational English Nursing-II,2,4,lecture,UNIC,,2 lecture hours per week
+ENGL311,Vocational English for Nutrition and Dietetics-I,2,4,lecture,UNIC,,2 lecture hours per week
+ENGL312,Vocational English for Nutrition and Dietetics-II,2,4,lecture,UNIC,,2 lecture hours per week
+FINA211,Introduction to Banking and Finance,3,6,lecture,BFA,,3 lecture hours per week
+FINA315,Project Management,3,6,lecture,BFA,,3 lecture hours per week
+FINA320,Fundamentals of Corporate Finance,3,6,hybrid,BFA,,3 lecture + 1 lab hours per week
+FINA321,Business Finance,3,6,hybrid,BFA,,3 lecture + 1 lab hours per week
+FINA322,Investments and Portfolio Management,3,6,lecture,BFA,,3 lecture hours per week
+FINA405,Public Finance,3,6,lecture,BFA,,3 lecture hours per week
+FINA407,International Finance,3,6,lecture,BFA,,3 lecture hours per week
+FINA416,Financial Risk Management and Insurance,3,7,lecture,BFA,,3 lecture hours per week
+FIZK111,Fizik,2,4,lecture,PHRM,,2 teori saat/hafta
+FIZY101,Fizyoloji-I,2,4,lecture,ANES,,2 teori saat/hafta
+FIZY102,Fizyoloji-II,2,4,lecture,ANES,,2 teori saat/hafta
+FIZY201,Temel Fizyoloji,3,4,lecture,ANES,,3 teori saat/hafta
+FZTT101,Kinezyoloji ve Biyomekanik,2,3,lecture,PHYT,,2 teori saat/hafta
+FZTT102,Fizyoterapi Uygulamaları ve Yöntemleri-I,3,3,hybrid,PHYT,,2 teori + 2 laboratuvar saat/hafta
+FZTT104,Fizyoterapi Teknikerliğinde Temel Ölçme ve Değerlendirme,3,4,hybrid,PHYT,,2 teori + 2 laboratuvar saat/hafta
+FZTT201,Tıbbi Masaj Yöntemlerine Giriş,3,3,hybrid,PHYT,,2 teori + 2 laboratuvar saat/hafta
+FZTT202,Mesleki Uygulama,10,14,lab,PHYT,,20 laboratuvar saat/hafta
+FZTT203,Fizik Tedavi Uygulamaları ve Yöntemleri-II,3,4,hybrid,PHYT,,2 teori + 2 laboratuvar saat/hafta
+FZTT207,Hidroterapi ve Balneoterapi,2,2,hybrid,PHYT,,2 teori + 1 laboratuvar saat/hafta
+FZTT220,Fizyoterapi Teknikerliğinde Ortopedik Rehabilitasyon,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT221,Fizyoterapi Teknikerliğinde Nörolojik Rehabilitasyon,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT222,Fizyoterapi Teknikerliğinde Romatizmal Hastalıklar,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT223,Fizyoterapi ve Teknikerliğinde Sporcu Rehabilitasyonu,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT224,Akuaterapi,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT225,İleri Elektroterapi Yaklaşımları,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT226,Fizyoterapi Teknikerliğinde Çocuk Hasta Rehabilitasyonu,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT227,Ortez ve Protez,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT228,Fizyoterapide Özel Konular,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT229,Klinik Bilimlere Giriş,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT230,Fizyoterapide Etik Prensipler,2,4,lecture,PHYT,,2 teori saat/hafta
+FZTT231,"Enfeksiyon Hastalıklarına Giriş, Tanı ve Rehabilitasyonu",2,4,lecture,PHYT,,2 teori saat/hafta
+GAMS104,Beslenme ve Ürün Bilgileri,4,6,lecture,CULA,,4 teori saat/hafta
+GAMS202,Yiyecek ve Gıda Süsleme,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS204,Soğuk Gıdalar Mutfağı,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS206,Satın Alma ve Maliyet Kontrolü,3,3,lecture,CULA,,3 teori saat/hafta
+GAMS301,Osmanlı ve Yöresel Türk Mutfağı,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS302,Akdeniz Mutfakları,3,5,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS303,Kıbrıs Mutfağı,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS304,Ekmek Yapımı ve Pastacılık-II,3,5,hybrid,CULA,GAMS305,2 teori + 3 laboratuvar saat/hafta
+GAMS305,Ekmek Yapımı ve Pastacılık-I,3,3,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS321,Dünya Mutfak Kültürleri,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS322,İnsan Kaynakları,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS323,Mutfak Kültürü,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS324,Şarapçılık,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS325,Yiyecek Hizmetleri Teknolojileri,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS326,Amerikan Mutfağı,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS327,Füzyon Mutfağı,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS328,Vejetaryen Mutfağı,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS329,Pasta Sanatları,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS401,Avrupa Mutfakları,3,5,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS402,Mezuniyet Semineri,4,8,hybrid,CULA,,2 teori + 4 laboratuvar saat/hafta
+GAMS405,Asya Mutfakları,3,5,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+GAMS410,Mezuniyet Stajı,6,18,hybrid,CULA,,1 teori + 10 laboratuvar saat/hafta
+GAMS421,Mutfak Tasarımı ve Planlaması,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS422,Girişimcilik,3,4,lecture,CULA,,3 teori saat/hafta
+GAMS423,Temel Çikolatacılık,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+GAMS424,Yemek Fotoğrafçılığı,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+GAMS425,Fransız Mutfağı,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+GAMS426,Kahve Kültürü ve Barista Sanatı,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+GAMS427,Büfe Tasarımı,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+GAMS428,Moleküler Mutfak,3,4,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+HESC107,First Aid,2,3,lecture,DENT,,2 lecture hours per week
+HESC201,Research Methods in Health Sciences,2,3,lecture,DENT,,2 lecture hours per week
+HESC302,Demography and Health,2,3,lecture,DENT,,2 lecture hours per week
+HESC330,Informatics in Health,2,4,lecture,DENT,,2 lecture hours per week
+HESC331,Quality in Health Services,2,4,lecture,DENT,,2 lecture hours per week
+HESC332,Diagnostic Methods,2,4,lecture,DENT,,2 lecture hours per week
+HESC333,Protection Against Radiation,2,4,lecture,DENT,,2 lecture hours per week
+HESC334,Laboratory Techniques and Safety,2,4,lecture,DENT,,2 lecture hours per week
+HESC335,Physical Activity for Health,2,4,hybrid,DENT,,1 lecture + 2 lab hours per week
+HESC336,Functional Neuroanatomy and Neurophysiology,2,4,lecture,DENT,,2 lecture hours per week
+HESC337,Ergonomics,2,4,hybrid,DENT,,2 lecture + 2 lab hours per week
+HESC338,Public Health,2,4,lecture,DENT,,2 lecture hours per week
+HESC339,Demography and Health Relationship,2,4,lecture,DENT,,2 lecture hours per week
+HESC340,Histology,2,4,lecture,DENT,,2 lecture hours per week
+HESC341,Epidemiology,2,4,lecture,DENT,,2 lecture hours per week
+HESC342,Health Education and Development of Health,2,4,lecture,DENT,,2 lecture hours per week
+HESC343,Disability and Life,2,4,lecture,DENT,,2 lecture hours per week
+HESC344,Health Tourism,2,4,lecture,DENT,,2 lecture hours per week
+HESC345,Medical Terminology,2,4,lecture,DENT,,2 lecture hours per week
+HESC346,Health Legislation,2,4,lecture,DENT,,2 lecture hours per week
+HESC347,Preventional Health,2,4,lecture,DENT,,2 lecture hours per week
+HESC348,Professional Ethics and Deontology in Health Sciences,2,4,lecture,DENT,,2 lecture hours per week
+HESC351,Infection Diseases,2,4,lecture,DENT,,2 lecture hours per week
+HESC352,Basic Ecg,2,4,lecture,DENT,,2 lecture hours per week
+HESC353,Introduction to Systemic Diseases,2,4,lecture,DENT,,2 lecture hours per week
+HESC354,Principles of Nutrition,2,4,lecture,DENT,,2 lecture hours per week
+HIST115,Political History-I,3,5,lecture,UNIC,,3 lecture hours per week
+HIST116,Political History-II,3,5,lecture,UNIC,,3 lecture hours per week
+HKUK101,Hukuk Başlangıcı,2,4,lecture,LAW,,2 teori saat/hafta
+HKUK103,Anayasa Hukuku-I,4,6,lecture,LAW,,4 teori saat/hafta
+HKUK104,Anayasa Hukuku-II,4,6,lecture,LAW,,4 teori saat/hafta
+HKUK105,Medeni Hukuk-I,4,5,lecture,LAW,,4 teori saat/hafta
+HKUK106,Medeni Hukuk-II,4,6,lecture,LAW,,4 teori saat/hafta
+HKUK108,Roma Hukuku,2,4,lecture,LAW,,2 teori saat/hafta
+HKUK201,Borçlar Hukuku: Genel Hükümler-I,4,5,lecture,LAW,,4 teori saat/hafta
+HKUK202,Borçlar Hukuku: Genel Hükümler-II,4,5,lecture,LAW,HKUK201,4 teori saat/hafta
+HKUK203,Ceza Hukuku: Genel Hükümler-I,4,5,lecture,LAW,,4 teori saat/hafta
+HKUK204,Ceza Hukuku: Genel Hükümler-II,4,5,lecture,LAW,HKUK203,4 teori saat/hafta
+HKUK205,İdare Hukuku-I,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK206,İdare Hukuku-II,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK207,Uluslararası Hukuk-I,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK208,Uluslararası Hukuk-II,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK250,Avrupa Birliği Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK251,Enerji Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK252,Çocuk Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK253,Kriminoloji,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK254,Sağlık Hukuk,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK255,Rekabet Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK256,Tüketici Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK257,Meslek Etiği,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK258,Spor Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK259,Hukuk Metodolojisi,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK260,Fikri Mülkiyet Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK261,İmar Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK262,Toplumsal Cinsiyet Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK263,Kitle İletişim ve İnternet Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK264,Biyoetik,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK265,Uluslararası Tahkim Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK301,Borçlar Hukuku: Özel Hükümler-I,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK302,Borçlar Hukuku: Özel Hükümler-II,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK303,Ceza Hukuku: Özel Hükümler-I,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK304,Ceza Hukuku: Özel Hükümler-II,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK305,Medeni Usul Hukuku-I,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK306,Medeni Usul Hukuku-II,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK307,Eşya Hukuku-I,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK308,Eşya Hukuku-II,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK309,Ticaret Hukuku-I,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK310,Ticaret Hukuku-II,3,4,lecture,LAW,,3 teori saat/hafta
+HKUK317,Sağlık Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK337,Kişisel Verilerin Korunması Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK350,Hukuk Klinikleri,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK351,"Hukuk, Edebiyat, Sinema",2,3,lecture,LAW,,2 teori saat/hafta
+HKUK352,Avukatlık ve Noterlik Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK353,Arabuluculuk,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK354,Adli Yazışma,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK355,Uluslararası Ceza Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK356,Anayasa Yargısı,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK357,Siyasi Partiler ve Seçim Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK358,Ceza Hukukunda Uzlaştırma,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK359,Kktc Anayasa ve İdare Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK360,Mesleki İngilizce,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK361,Toprak Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK362,Sermaye Piyasa Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK363,Çevre Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK364,Karşılaştırmalı Hukuk,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK365,Kktc Medeni ve Borçlar Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK366,Kktc Hukuk Usulü,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK370,Adli Tıp,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK403,İcra ve İflas Hukuku-I,3,6,lecture,LAW,,3 teori saat/hafta
+HKUK404,İcra ve İflas Hukuku-II,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK405,Ceza Usul Hukuku-I,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK406,Ceza Usul Hukuku-II,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK407,İş Hukuku-I,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK408,İş Hukuku-II,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK409,Ticaret Hukuku-III,3,5,lecture,LAW,,3 teori saat/hafta
+HKUK410,Mezuniyet Projesi,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK417,Bilişim Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK450,Kktc Ceza Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK451,Kktc Ceza Muhakemeleri Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK452,Vergi Yargılama Hukuku Hukuk ve Psikoloji,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK454,Genel Kamu Hukuku-I,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK455,Genel Kamu Hukuku-II,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK456,Hukuk Felsefesi ve Sosyolojisi,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK457,Sosyal Güvenlik Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK458,Vergi Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK459,Miras Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK460,Türk Hukuk Tarihi,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK461,Ticaret Hukuku-IV,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK462,Uluslararası Özel Hukuk,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK463,İdari Yargı,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK464,Kamu Maliyesi,2,3,lecture,LAW,,2 teori saat/hafta
+HKUK465,Kıymetli Evrak Hukuku,2,3,lecture,LAW,,2 teori saat/hafta
+ILAW211,Principles of Law and Ethics,3,6,lecture,BFA,,3 lecture hours per week
+ILAW215,Business Ethics and Law,3,6,lecture,BFA,,3 lecture hours per week
+ILAW351,International Law,3,6,lecture,BFA,,3 lecture hours per week
+ILAY102,Acil Hasta Bakımı-II,3,5,hybrid,FAID,,2 teori + 2 laboratuvar saat/hafta
+ILAY103,Acil Hasta Bakımı-I,3,3,hybrid,FAID,,2 teori + 2 laboratuvar saat/hafta
+ILAY104,Acil Sağlık Hizmetleri-I,2,2,lecture,FAID,,2 teori saat/hafta
+ILAY201,Acil Hasta Bakımı-III,4,4,hybrid,FAID,,2 teori + 4 laboratuvar saat/hafta
+ILAY202,Mesleki Uygulama,10,18,lab,FAID,,20 laboratuvar saat/hafta
+ILAY203,Acil Sağlık Hizmetleri-II,2,2,lecture,FAID,,2 teori saat/hafta
+ILAY205,Travma,3,3,hybrid,FAID,,2 teori + 2 laboratuvar saat/hafta
+ILAY207,Resusitasyon,3,3,hybrid,FAID,,2 teori + 2 laboratuvar saat/hafta
+ILAY232,Acil Yardım Kurtarma Çalışmaları,2,4,hybrid,FAID,,1 teori + 3 laboratuvar saat/hafta
+ILAY234,İleri Sürüş Teknikleri,2,4,hybrid,FAID,,1 teori + 3 laboratuvar saat/hafta
+ILAY235,İleri Yaşam Desteği,2,4,hybrid,FAID,,2 teori + 1 laboratuvar saat/hafta
+ILAY236,Temel Cerrahi Hastalıklar Bilgisi,2,4,lecture,FAID,,2 teori saat/hafta
+INAR221,Interior Architecture Studio-I,4,7,hybrid,INAR,ARCH121;ARCH124,2 lecture + 4 lab hours per week
+INAR222,Interior Architecture Studio-II,4,7,hybrid,INAR,ARCH122;INAR221,2 lecture + 4 lab hours per week
+INAR223,Ergonomics and Universal Design in Architecture,3,6,lecture,INAR,,3 lecture hours per week
+INAR225,Space Information,3,6,lecture,INAR,,3 lecture hours per week
+INAR226,Introduction to Color and Light for Interior Architects,3,6,lecture,INAR,,3 lecture hours per week
+INAR229,Sustainable Design Approaches in Interior Architecture,3,6,lecture,INAR,,3 lecture hours per week
+INAR321,Interior Architecture Studio-III,4,7,hybrid,INAR,INAR222,2 lecture + 4 lab hours per week
+INAR322,Interior Architecture Studio-IV,4,9,hybrid,INAR,INAR321,2 lecture + 4 lab hours per week
+INAR323,Detailing Studio,3,4,lecture,INAR,,3 lecture hours per week
+INAR324,Furniture Design,2,4,hybrid,INAR,,2 lecture + 1 lab hours per week
+INAR325,Turkish Handicrafts,3,6,lecture,INAR,,3 lecture hours per week
+INAR326,Interior Architecture Theory,2,4,hybrid,INAR,,2 lecture + 1 lab hours per week
+INAR327,Product Details,3,4,hybrid,INAR,,3 lecture + 3 lab hours per week
+INAR328,Integrated Systems in Interior Architecture,3,6,lecture,INAR,,3 lecture hours per week
+INAR421,Interior Architecture Studio-V,4,6,hybrid,INAR,INAR322,2 lecture + 4 lab hours per week
+INAR422,Graduation Project,4,14,hybrid,INAR,INAR421,2 lecture + 4 lab hours per week
+INAR423,Protection of Historical Interiors: History and Theory,3,6,lecture,INAR,,3 lecture hours per week
+INAR424,Interior Architecture Design Professional Application,3,4,lecture,INAR,,3 lecture hours per week
+INAR425,Building Economics in Interior Architecture,3,3,lecture,INAR,,3 lecture hours per week
+INGL101,İngilizce-I,3,4,lecture,UNIC,,3 teori saat/hafta
+INGL102,İngilizce-II,3,4,lecture,UNIC,INGL101,3 teori saat/hafta
+INGL313,Sağlık için Mesleki İngilizce-I,2,4,lecture,UNIC,,2 teori saat/hafta
+INGL314,Sağlık için Mesleki İngilizce-II,2,4,lecture,UNIC,,2 teori saat/hafta
+ISTA100,Temel İstatistik,3,6,hybrid,PCG,,2 teori + 2 laboratuvar saat/hafta
+ITEC100,Information Technologies,3,5,hybrid,UNIC,,2 lecture + 2 lab hours per week
+KIMY102,Temel Kimya,3,4,hybrid,PHRM,,2 teori + 2 laboratuvar saat/hafta
+KIMY111,Genel Kimya,3,4,lecture,PHRM,,3 teori saat/hafta
+KIMY112,Organik Kimya,3,4,lecture,PHRM,KIMY111,3 teori saat/hafta
+KIMY116,Analitik Kimya-I,3,4,lecture,PHRM,KIMY111,3 teori saat/hafta
+KIMY118,Analitik Kimya Laboratuvarı-I,1,2,lab,PHRM,,3 laboratuvar saat/hafta
+KIMY209,Analitik Kimya-II,3,4,lecture,PHRM,,3 teori saat/hafta
+KIMY211,Analitik Kimya Laboratuvarı-II,1,3,lab,PHRM,,3 laboratuvar saat/hafta
+MARK201,Introduction to Marketing,3,6,lecture,BUSA,,3 lecture hours per week
+MARK202,Consumer Behavior,3,6,lecture,BUSA,,3 lecture hours per week
+MARK204,Advertising and Promotion,3,6,lecture,BUSA,,3 lecture hours per week
+MARK205,Digital and Social Media Marketing,3,6,lecture,BUSA,,3 lecture hours per week
+MARK303,Marketing Management,3,6,lecture,BUSA,,3 lecture hours per week
+MARK305,Brand Management,3,7,lecture,BUSA,,3 lecture hours per week
+MARK306,Integrated Marketing Communications,3,6,lecture,BUSA,,3 lecture hours per week
+MARK313,Pricing Strategy and Analysis,3,6,lecture,BUSA,,3 lecture hours per week
+MARK402,Digital Campaigns,3,7,lecture,BUSA,,3 lecture hours per week
+MARK404,Marketing Research,3,7,lecture,BUSA,,3 lecture hours per week
+MARK405,Content Creation and Marketing,3,6,lecture,BUSA,,3 lecture hours per week
+MARK445,International Marketing,3,6,lecture,BUSA,,3 lecture hours per week
+MATE135,Temel Matematik,3,3,lecture,PHRM,,3 teori saat/hafta
+MATH115,Mathematics for Management-I,3,5,lecture,ENGB,,3 lecture hours per week
+MATH116,Mathematics for Management-II,3,5,lecture,ENGB,MATH115,3 lecture hours per week
+MATH125,Mathematics and Geometry for Designers,2,3,lecture,ENGB,,2 lecture + 1 tutorial hours per week
+MATH132,Mathematics for Social Sciences,3,5,lecture,ENGB,,3 lecture hours per week
+MBIO101,Microbiology,2,4,lecture,DENT,,2 lecture hours per week
+MHSB223,Muhasebe,3,4,lecture,CULA,,3 teori saat/hafta
+MISY301,Management Information Systems,3,7,lecture,MIS,,3 lecture hours per week
+MISY306,System Analysis and Design,4,6,hybrid,MIS,,3 lecture + 2 lab hours per week
+MISY401,Computer Services Management,3,5,lecture,MIS,,3 lecture hours per week
+MISY402,Information Systems Security,3,6,lecture,MIS,,3 lecture hours per week
+MKRB101,Mikrobiyoloji,2,4,lecture,ANES,,2 teori saat/hafta
+MUOG221,Erken Çocuklukta Müzik Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+NDTD330,Analysis of Scientific Publications,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD331,Cancer and Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD332,Determination of Nutritional Status,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD333,Eating Disorders in Adolescents,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD334,Fluid and Electrolyte Balance,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD335,Food Additives,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD336,Food and Beverage Services,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD337,Food Groups and Technologies,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD338,Food Groups in Healthy Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD339,Food Intolerance and Allergy,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD340,Food Toxicology,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD341,Immune System and Immunonutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD342,Introduction to Food Services,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD343,Introduction to Nutrition Anthropometry,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD344,Kitchen Planning and Equipment,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD345,Macronutrients and Diseases,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD346,Medical Biology and Genetics,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD347,Menu Planning,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD348,Metabolic Disorders,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD349,Methods of Food Consumption Assessment,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD350,Micronutrients and Diseases,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD351,Nutrition and Behaviour,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD352,Nutrition and Dietetics-I,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD353,Nutrition and Dietetics-II,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD354,Nutrition and Genetics,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD355,Nutrition Counseling Practices,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD356,Nutrition on Ageing,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD357,Nutrition Psychology,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD358,Nutrition Support at Home Care Service,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD359,Nutritional Strategies in Disaster,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD360,Nutritional Support Products and Functional Foods,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD361,Nutritional Support Systems,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD362,Occupational Health and Safety,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD363,Preventive Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD364,"Probiotic, Prebiotics and Health Interactions",2,4,lecture,NUTR,,2 lecture hours per week
+NDTD365,Professional Projects-I,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD366,Professional Projects-II,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD367,Psychiatric Diseases and Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD368,Public Nutrition-I,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD369,Public Nutrition-II,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD370,Seminar in Nutrition and Dietetics-I,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD371,Seminar in Nutrition and Dietetics-II,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD372,Sports Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD373,Statistical Analysis Methods in Nutrition and Dietetics,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD374,Surgical Treatment of Obesity,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD375,Sustainable Nutrition,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD376,Use Creative Drama in Nutrition Education,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD377,Weight Management in Children and Adolescents,2,4,lecture,NUTR,,2 lecture hours per week
+NDTD378,World Cuisines,2,4,lecture,NUTR,,2 lecture hours per week
+NTDT101,Professional Orientation and Ethics,2,3,lecture,NUTR,,2 lecture hours per week
+NTDT102,Nutritional Anthropology,2,2,lecture,NUTR,,2 lecture hours per week
+NTDT201,Principles of Nutrition-I,4,6,hybrid,NUTR,,3 lecture + 2 lab hours per week
+NTDT202,Principles of Nutrition-II,4,6,hybrid,NUTR,,3 lecture + 2 lab hours per week
+NTDT203,Food Chemistry-I,3,5,lecture,NUTR,,3 lecture hours per week
+NTDT204,Food Chemistry-II,3,5,lecture,NUTR,,3 lecture hours per week
+NTDT205,Nutritional Biochemistry-I,3,4,lecture,NUTR,,3 lecture hours per week
+NTDT206,Nutritional Biochemistry-II,3,4,lecture,NUTR,,3 lecture hours per week
+NTDT207,Food Microbiology and Food Safety,3,4,lecture,NUTR,,3 lecture hours per week
+NTDT208,Mother and Child Nutrition,3,3,hybrid,NUTR,,2 lecture + 2 lab hours per week
+NTDT301,Medical Nutrition Therapy in Adults-I,4,6,hybrid,NUTR,,3 lecture + 2 lab hours per week
+NTDT302,Medical Nutrition Therapy in Adults-II,4,6,hybrid,NUTR,,3 lecture + 2 lab hours per week
+NTDT303,Pediatric Medical Nutrition Therapy-I,3,5,hybrid,NUTR,,2 lecture + 2 lab hours per week
+NTDT304,Pediatric Medical Nutrition Therapy-II,3,5,hybrid,NUTR,,2 lecture + 2 lab hours per week
+NTDT305,Institutional Nutrition-I,3,5,lecture,NUTR,,3 lecture hours per week
+NTDT306,Institutional Nutrition-II,3,5,lecture,NUTR,,3 lecture hours per week
+NTDT307,Community Nutrition Assessment,2,3,lecture,NUTR,,2 lecture hours per week
+NTDT308,Nutritional Problems and Epidemiology,2,3,lecture,NUTR,,2 lecture hours per week
+NTDT309,Nutrition Education and Counseling,2,3,hybrid,NUTR,,2 lecture + 1 lab hours per week
+NTDT401,Clinical Nutrition Placement in Adults,6,7,lab,NUTR,,12 lab hours per week
+NTDT402,Food Service Placement,6,7,lab,NUTR,,12 lab hours per week
+NTDT403,Clinical Nutrition Placement in Childhood,6,7,lab,NUTR,,12 lab hours per week
+NTDT404,Community Nutrition Placement,6,7,lab,NUTR,,12 lab hours per week
+NTDT405,Food Law Regulations,2,3,lecture,NUTR,,2 lecture hours per week
+NURS101,Introduction to Nursing,2,2,lecture,NURS,,2 lecture hours per week
+NURS102,Fundamentals of Nursing,5,7,hybrid,NURS,,3 lecture + 5 lab hours per week
+NURS201,Medical Nursing,5,10,hybrid,NURS,,3 lecture + 4 lab hours per week
+NURS202,Surgical Nursing,5,10,hybrid,NURS,,3 lecture + 4 lab hours per week
+NURS203,Medical Nursing Practice,4,5,lab,NURS,,8 lab hours per week
+NURS204,Surgical Nursing Practice,4,5,lab,NURS,,8 lab hours per week
+NURS206,Deontology and Ethics,2,3,lecture,NURS,,2 lecture hours per week
+NURS301,Gynecology and Obstetrics Nursing,5,9,hybrid,NURS,,3 lecture + 4 lab hours per week
+NURS302,Child Health and Diseases Nursing,5,10,hybrid,NURS,,3 lecture + 4 lab hours per week
+NURS303,Gynecology and Obstetrics Nursing Practice,4,5,lab,NURS,,8 lab hours per week
+NURS304,Child Health and Diseases Nursing Practice,4,5,lab,NURS,,8 lab hours per week
+NURS306,Management in Nursing,3,3,hybrid,NURS,,2 lecture + 2 lab hours per week
+NURS330,Breastfeeding Counseling,2,4,hybrid,NURS,,2 lecture + 1 lab hours per week
+NURS331,Gender and Reproductive Health,2,4,lecture,NURS,,2 lecture hours per week
+NURS332,Oncology Nursing,2,4,lecture,NURS,,2 lecture hours per week
+NURS333,Infectious Diseases Nursing,2,4,hybrid,NURS,,2 lecture + 2 lab hours per week
+NURS334,Palliative Care,2,4,lecture,NURS,,2 lecture hours per week
+NURS335,Emergency Nursing,2,4,hybrid,NURS,,2 lecture + 1 lab hours per week
+NURS336,Health Care Management at Home,2,4,lecture,NURS,,2 lecture hours per week
+NURS337,Conflict Management and Communication Skills,2,4,lecture,NURS,,2 lecture hours per week
+NURS338,Forensic Nursing,2,4,lecture,NURS,,2 lecture hours per week
+NURS339,Nursing and Art,2,4,lecture,NURS,,2 lecture hours per week
+NURS340,Diabetes Nursing,2,4,hybrid,NURS,,2 lecture + 1 lab hours per week
+NURS341,Intensive Care Nursing,2,4,lecture,NURS,,2 lecture hours per week
+NURS342,Intercultural Nursing,2,4,lecture,NURS,,2 lecture hours per week
+NURS343,Mother's Health,2,4,lecture,NURS,,2 lecture hours per week
+NURS344,Legal Aspects of Nursing,2,4,lecture,NURS,,2 lecture hours per week
+NURS345,Management of Maintenance in Disaster,2,4,lecture,NURS,,2 lecture hours per week
+NURS346,School Nursing,2,4,hybrid,NURS,,2 lecture + 1 lab hours per week
+NURS400,Internship Practice,12,18,hybrid,NURS,,2 lecture + 20 lab hours per week
+NURS401,Mental Health and Diseases Nursing,3,6,lecture,NURS,,3 lecture hours per week
+NURS402,Senior Project,3,4,hybrid,NURS,,2 lecture + 2 lab hours per week
+NURS403,Mental Health and Diseases Nursing Practice,3,5,lab,NURS,,6 lab hours per week
+NURS405,Public Health Nursing,3,6,lecture,NURS,,3 lecture hours per week
+NURS407,Public Health Nursing Practice,3,5,lab,NURS,,6 lab hours per week
+OOOG101,Erken Çocukluk Eğitimine Giriş,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG102,Erken Çocuklukta Yaratıcılık,3,6,lecture,PSTE,,3 teori saat/hafta
+OOOG103,Erken Çocukluk Döneminde Gelişim ve Eğitim,3,6,lecture,PSTE,,3 teori saat/hafta
+OOOG105,Çocuk Sağlığı ve İlkyardım,2,4,lecture,PSTE,,2 teori saat/hafta
+OOOG201,Erken Çocuklukta Oyun Gelişimi ve Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG202,Erken Çocuklukta Fen Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG203,Erken Çocukluk Eğitiminde Drama,2,4,lecture,PSTE,,2 teori saat/hafta
+OOOG204,Erken Çocuklukta Matematik Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG205,Okul Öncesi Eğitim Programları,2,4,lecture,PSTE,,2 teori saat/hafta
+OOOG301,Erken Çocuklukta Sanat Eğitimi,2,4,lecture,PSTE,,2 teori saat/hafta
+OOOG302,Çocuk Ruh Sağlığı,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG303,Çocuğu Tanıma ve Değerlendirme,3,6,lecture,PSTE,,3 teori saat/hafta
+OOOG304,Erken Çocuklukta Öğrenme Yaklaşımları,3,6,lecture,PSTE,,3 teori saat/hafta
+OOOG305,Okul Öncesi Kurumlarında Gözlem,3,7,hybrid,PSTE,,1 teori + 4 laboratuvar saat/hafta
+OOOG350,Aile Eğitimi ve Katılım,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG351,Çocuk ve Medya,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG352,Çocukta Davranış Yönetimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG353,Çocukta Hareket Gelişimi ve Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG354,Çocukta Sosyal Beceri Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG355,E. Ç. Eğitiminde Geleneksel Çocuk Oyunları,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG356,Erken Çocuklukta Dil ve Kavram Gelişimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG357,Erken Çocuklukta Duyu Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG358,"Erken Çocuklukta Ritim, Dans ve Orff Eğitimi",3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG359,Farklı Ülkelerde Erken Çocukluk Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG360,Risk Altındaki Çocuklar ve Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG361,Sınıf İçi Öğrenmelerin Değerlendirilmesi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG362,Türk Kültüründe Aile ve Çocuk,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG363,Çocuk Resimleri Analizi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG364,Erken Çocukluk Dönemi Çevre Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG365,Karakter ve Değer Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG366,Erken Çocukluk Eğitimi Politikaları,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG367,Erken Çocukluk Eğitiminde Materyal Geliştirme,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG368,Çocuk Hakları,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG369,Çokkültürlülük ve Erken Çocukluk Eğitimi,3,5,lecture,PSTE,,3 teori saat/hafta
+OOOG401,Öğretmenlik Uygulaması-I,5,14,hybrid,PSTE,,2 teori + 6 laboratuvar saat/hafta
+OOOG402,Okul Öncesinde Öğretmenlik Uygulaması-II,5,14,hybrid,PSTE,,2 teori + 6 laboratuvar saat/hafta
+OOOG404,Okula Uyum ve Erken Okuryazarlık Eğitimi,2,5,lecture,PSTE,,2 teori saat/hafta
+OZOG101,Özel Eğitim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG102,Öğrenme Güçlüğü,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG103,Zihin Yetersizliği ve Otizm Spektrum Bozukluğu,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG104,İşitme ve Görme Yetersizliği,3,6,lecture,PCG,,3 teori saat/hafta
+OZOG106,Çocuk Gelişimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG201,Erken Çocuklukta Özel Eğitim,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG202,Özel Eğitimde Değerlendirme,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG203,Uygulamalı Davranış Analizi,3,5,hybrid,PCG,,2 teori + 2 laboratuvar saat/hafta
+OZOG204,Özel Eğitimde Dil ve İletişim Becerilerinin Desteklenmesi,3,4,lecture,PCG,,3 teori saat/hafta
+OZOG205,Özel Eğitimde Butünleştirme,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG206,Bireyselleştirilmiş Eğitim ve Geçiş Planının Hazırlanması,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG207,Özel Yetenek,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG301,Özel Eğitimde Fen Bilgisi Öğretimi,2,3,lecture,PCG,,2 teori saat/hafta
+OZOG302,Özel Eğitimde Sosyal Uyum Becerilerinin Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG303,Özel Eğitimde Sosyal Bilgiler Öğretimi,2,3,lecture,PCG,,2 teori saat/hafta
+OZOG304,Özel Eğitimde Okuma-Yazma ve Türkçe Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG305,Özel Eğitimde Matematik Öğretimi,3,4,lecture,PCG,,3 teori saat/hafta
+OZOG306,Özel Eğitimde Oyun ve Müzik,2,2,lecture,PCG,,2 teori saat/hafta
+OZOG307,Özel Eğitimde Sanatsal Becerilerin Öğretimi,2,3,lecture,PCG,,2 teori saat/hafta
+OZOG308,Özel Eğitimde Gözlem ve Kurum Deneyimi,3,5,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+OZOG309,Özel Eğitimde Fiziksel Eğitim ve Spor,2,3,lecture,PCG,,2 teori saat/hafta
+OZOG320,Çoklu Yetersizlik ve Eğitimleri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG321,Ergenlik ve Cinsel Eğitim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG322,Erken Müdahale Programları,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG323,İş ve Meslek Becerilerinin Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG324,Zy’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG325,Zy’de Kavram Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG326,Zy’de Öğretim Uyarlamaları,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG327,Zy’de Sosyal Beceri Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG328,Zy’de Teknoloji Destekli Öğretim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG329,Zy’de Yetişkinliğe Geçiş,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG330,Doğal Öğretim Süreci ve Uygulaması,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG331,Orta ve İleri Düzeyde Osb Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG332,Osb için Alternatif İletişim Yöntemleri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG333,Osb’de Davranış Yönetimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG334,Osb’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG335,Osb’de Sosyal Beceri Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG336,Osb’de Teknoloji Destekli Öğretim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG337,Osb’de Temel Becerilerin Kazandırılması,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG338,Yanlışsız Öğretim Yöntemleri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG339,Yüksek İşlevli Osb Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG340,Dikkat Eksikliği ve Hiperaktivite Bozukluğu,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG341,Matematik Güçlüğü:Tanılama ve Müdahale,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG342,Okuma Güçlüğü:Tanılama ve Müdahale,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG343,Ög için Öğrenme Stratejileri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG344,Ög ve Davranış Bozukluğu,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG345,Ög’de Akademik Olmayan Becerilerin Desteklenmesi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG346,Ög’de Destek Eğitim Programları,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG347,Ög’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG348,Ög’de Erken Müdahale ve Değerlendirme,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG349,Yazma Güçlüğü: Tanılama ve Müdahale,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG350,Eleştirel Düşünme Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG351,Öy Eğitimine Aile Katılımı,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG352,Öy’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG353,Öy’de Duyuşsal Eğitim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG354,Öy’de Erken Çocukluk Döneminde Tanılama ve Eğitim,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG355,Öy’de Öğrenme Problemleri ve Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG356,Öy’de Program Geliştirme,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG357,"Öy’de Sosyal, Duygusal ve Akademik Rehberlik",3,5,lecture,PCG,,3 teori saat/hafta
+OZOG358,Öy’de Tanılama Modelleri ve Testleri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG359,Yaratıcı Düşünme Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG360,Türk İşaret Dili,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG361,İleri Seviye Türk İşaret Dili,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG362,İşitmenin Doğası ve İşitmeye Yardımcı Teknolojiler,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG363,İy Eğitimine Aile Katılımı,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG364,İy ve Dil,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG365,İy’de Ders Planı Geliştirme,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG366,İy’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG367,İy’de Erken Çocukluk Dönemi Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG368,İy’de İletişim Becerilerinin Desteklenmesi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG369,İy’de Özel Öğretim Yöntemleri,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG370,Koklear İmplant ve Dinleme Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG371,Braille Okuma Yazma,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG372,İleri Seviye Braille Okuma Yazma,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG373,Görme Becerilerinin Desteklenmesi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG374,Gy Eğitimine Aile Katılımı,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG375,Gy için Yardımcı Teknolojiler,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG376,Gy Olan Yetişkinlerin Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG377,Gy’de Disiplinler Arası Çalışma ve İşbirliği,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG378,Gy’de Erken Çocukluk Dönemi Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG379,Gy’de Program Geliştirme,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG380,Gy’de Sosyal Beceri Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG381,Yönelim ve Bağımsız Hareket Becerilerinin Öğretimi,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG382,Özel Eğitimde Materyal Tasarımı,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG383,Özel Eğitim Politikaları ve Yasal Düzenlemeler,3,5,lecture,PCG,,3 teori saat/hafta
+OZOG401,Öğretmenlik Uygulaması-I,5,10,hybrid,PCG,,2 teori + 6 laboratuvar saat/hafta
+OZOG402,Öğretmenlik Uygulaması-II,5,10,hybrid,PCG,,2 teori + 6 laboratuvar saat/hafta
+OZOG403,Özel Eğitimde Aile Eğitimi,2,4,lecture,PCG,,2 teori saat/hafta
+OZOG405,Özel Eğitimde Teknoloji Destekli Öğretim,2,4,lecture,PCG,,2 teori saat/hafta
+PATH350,Pathology,2,4,lecture,NURS,,2 lecture hours per week
+PATO350,Patoloji,2,4,lecture,ANES,,2 teori saat/hafta
+PATO351,Temel Patoloji,2,3,lecture,ANES,,2 teori saat/hafta
+PHRM332,Pharmacology,2,4,lecture,PHRM,,2 lecture hours per week
+PHRM406,Phytotherapy,2,4,lecture,PHRM,,2 lecture hours per week
+PHRM423,Food-Drug Interactions,2,4,lecture,PHRM,,2 lecture hours per week
+PHRM451,Oral Pharmacology,2,4,lecture,PHRM,,2 lecture hours per week
+PHTR101,Introduction to Physiotherapy and Rehabilitation and Ethics,2,4,lecture,PTR,,2 lecture hours per week
+PHTR102,Heat-Light and Hydrotherapy,2,3,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR104,Normal Motor Development,2,3,lecture,PTR,,2 lecture hours per week
+PHTR201,Physical Modalities and Electrotherapy-I,3,5,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR202,Physical Modalities and Electrotherapy-II,3,5,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR203,Measurement and Assessment in Physiotherapy,3,5,hybrid,PTR,,2 lecture + 3 lab hours per week
+PHTR204,Therapeutic Exercises,3,5,hybrid,PTR,,2 lecture + 3 lab hours per week
+PHTR205,Manual Therapy-I,3,5,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR206,Manual Therapy-II,3,5,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR207,Clinical Sciences,3,4,lecture,PTR,,3 lecture hours per week
+PHTR209,Kinesiology and Biomechanics,3,4,lecture,PTR,,3 lecture hours per week
+PHTR301,Neurophysiological Approaches-I,3,4,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR302,Neurophysiological Approaches-II,3,4,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR303,Orthopaedical Disorders and Rehabilitation,2,3,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR304,Neurological Disorders and Rehabilitation,2,4,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR305,Pediatric Disorders and Rehabilitation,2,3,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR306,Rheumatological Disorders and Rehabilitation,2,3,lecture,PTR,,2 lecture hours per week
+PHTR307,Pulmonary Disorders and Rehabilitation,2,3,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR308,Orthoses-Prostheses and Rehabilitation,3,4,hybrid,PTR,,2 lecture + 2 lab hours per week
+PHTR310,Cardiac Disorders and Rehabilitation,2,3,lecture,PTR,,2 lecture hours per week
+PHTR330,Athlete Health and Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR331,Occupational Therapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR332,Physiotherapy in Intensive Care,2,4,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR333,Project Application in Physiotherapy,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR334,Physiotherapy and Rehabilitation in Women’s and Men's Health,2,4,lecture,PTR,,2 lecture hours per week
+PHTR335,Auditory-Speech Therapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR336,"Hydrotherapy, Balneology and Medical Climatology",2,4,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR337,Clinical Problem Solving in Physiotherapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR338,Special Topics in Physiotherapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR339,Geriatric Physiotherapy and Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR340,Foot Health,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR341,Vocational Rehabilitation and Physiotherapy and Rehabilitation in Industry,2,4,lecture,PTR,,2 lecture hours per week
+PHTR342,Physiotherapy in Obesity,2,4,lecture,PTR,,2 lecture hours per week
+PHTR343,Home Healthcare Services and Physiotherapy and Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR344,Hand Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR345,Utilization of Latest Technologies in Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR346,Complemantary Medicine Techniques in Physiotherapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR347,Dance Therapy,2,4,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR348,Pain Management and Physiotherapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR349,Pilates,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR350,Yoga,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR351,Tai Chi,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR352,Aquatic Exercise,2,4,lecture,PTR,,2 lecture hours per week
+PHTR353,"Sensory, Perceptual and Motor Integration",2,4,lecture,PTR,,2 lecture hours per week
+PHTR354,Posture and Awareness,2,4,hybrid,PTR,,1 lecture + 2 lab hours per week
+PHTR355,Palliative Care and Physiotherapy,2,4,lecture,PTR,,2 lecture hours per week
+PHTR356,Seminar,2,4,hybrid,PTR,,2 lecture + 1 lab hours per week
+PHTR357,Psychosocial Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR358,Sport Injuries and Rehabilitation,2,4,lecture,PTR,,2 lecture hours per week
+PHTR401,Clinical Practice-I,10,17,lab,PTR,,20 lab hours per week
+PHTR402,Clinical Practice-II,10,18,lab,PTR,,20 lab hours per week
+PHYL101,Physiology-I,2,4,lecture,DENT,,2 lecture hours per week
+PHYL102,Physiology-II,2,4,lecture,DENT,,2 lecture hours per week
+PHYL204,Exercise Physiology,2,3,hybrid,DENT,,2 lecture + 1 lab hours per week
+PHYS111,Physics,2,4,lecture,ENGB,,2 lecture hours per week
+PHYS355,Oral Physiology,2,4,lecture,ENGB,,2 lecture hours per week
+PSIR111,Introduction to Politics and Sociology,3,5,lecture,PSIR,,3 lecture hours per week
+PSIR112,Introduction to International Relations,3,5,lecture,PSIR,,3 lecture hours per week
+PSIR201,History of Political Thought-I,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR202,History of Political Thought-II,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR204,Comparative Politics,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR211,Political Sociology,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR212,Politics of Development and Developing Countries,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR214,Theories of International Relations,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR216,European Integration,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR301,INTERNATIONAL ORGANIZATIONS AND NGOs,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR312,Gender and Politics,3,7,lecture,PSIR,,3 lecture hours per week
+PSIR316,War and Peace Studies,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR318,Foreign Policy Analysis,3,7,lecture,PSIR,,3 lecture hours per week
+PSIR402,International Political Economy,3,6,lecture,PSIR,,3 lecture hours per week
+PSIR407,International Conflict Analysis,3,7,lecture,PSIR,,3 lecture hours per week
+PSIR413,"Identity, Nationalism and Minorities",3,7,lecture,PSIR,,3 lecture hours per week
+PSKL124,Fizyolojik Psikoloji,3,5,lecture,ANES,,3 teori saat/hafta
+PSKL127,Psikolojiye Giriş,3,6,lecture,ANES,,3 teori saat/hafta
+PSKL227,Öğrenme Psikolojisi,3,6,lecture,ANES,,3 teori saat/hafta
+PSKL229,Sosyal Psikoloji,3,5,lecture,ANES,,3 teori saat/hafta
+PSKL230,Sağlıkta İletişim,2,4,lecture,ANES,,2 teori saat/hafta
+PSKL231,Psikoloji,2,4,lecture,ANES,,2 teori saat/hafta
+PSKL232,Temel Sağlık Psikolojisi,2,3,lecture,ANES,,2 teori saat/hafta
+PSKL321,Kişilik Kuramları,3,6,lecture,ANES,,3 teori saat/hafta
+PSKL385,Davranış Bilimi ve İletişim,2,3,lecture,ANES,,2 teori saat/hafta
+PSKL386,İletişim ve Davranış Bilimleri,2,4,lecture,ANES,,2 teori saat/hafta
+PSKL421,Psikolojik Testler,3,5,hybrid,ANES,,2 teori + 2 laboratuvar saat/hafta
+PSYC121,Philosophical History of Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC122,Research Methods in Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC123,Cultural and Cross Cultural Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC124,Physiological Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC125,Introduction to Psychology-I,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC126,Introduction to Psychology-II,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC221,Developmental Psychology-I,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC222,Developmental Psychology-II,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC223,Social Psychology-I,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC224,Social Psychology-II,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC225,Cognitive Psychology,3,4,lecture,PSYC,,3 lecture hours per week
+PSYC226,Clinical Psychology,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC227,Psychology of Learning,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC228,Experimental Psychology,3,6,hybrid,PSYC,,2 lecture + 2 lab hours per week
+PSYC231,Psychology,2,4,lecture,PSYC,,2 lecture hours per week
+PSYC321,Personality Theories,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC322,Industrial and Organizational Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC323,Psychopathology-I,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC324,Psychopathology-II,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC325,Theories of Psychotherapy,3,6,lecture,PSYC,,3 lecture hours per week
+PSYC326,Professional Ethics and Legal Issues,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC327,Observation and Interviewing Skills in Clinical Psychology,3,7,hybrid,PSYC,,1 lecture + 4 lab hours per week
+PSYC351,Educational Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC352,Film Analysis Based on Psychopathology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC353,Motivation,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC354,Stress and Management,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC355,Interpersonal Communication and Body Language,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC356,Evolutionary Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC357,Understanding Suicide and Intervention,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC358,Memory in Cognitive Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC359,Child and Adolescent Delinquency,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC360,Developmental Tests,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC361,Environmental Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC362,Neuropsychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC363,Project Development in Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC364,Clinical Studies with Children and Adolescents,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC365,Marriage and Family Therapy,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC366,Post-Trauma Interventions,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC367,Short-Term Psychological Therapies,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC368,Introduction to Human Sexuality,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC369,Qualitative Analysis,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC370,Battling Addictions,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC371,Psychology of Gender,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC372,Seminar,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC373,Bahcelors Thesis,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC374,Group Psychotherapy,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC375,Sports Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC376,Imigrant and Refugee Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC377,Traffic Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC378,Forensic Psychology,3,5,lecture,PSYC,,3 lecture hours per week
+PSYC386,Communication and Behavioral Sciences,2,4,lecture,PSYC,,2 lecture hours per week
+PSYC421,Psychological Testing,3,5,hybrid,PSYC,,2 lecture + 2 lab hours per week
+PSYC422,Field Work and Supervision,3,11,hybrid,PSYC,,1 lecture + 4 lab hours per week
+PSYC423,Health Psychology,3,6,lecture,PSYC,,3 lecture hours per week
+REPD101,Kaynak Tarama,2,4,lecture,PCG,,1 teori + 2 uygulama saat/hafta
+REPD102,Rehberlik ve Psikolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD201,Psikolojik Danışma Kuramları,3,6,lecture,PCG,,3 teori saat/hafta
+REPD202,Test Dışı Teknikler,3,5,lecture,PCG,,2 teori + 2 uygulama saat/hafta
+REPD301,"Psikolojik Danışma İlke, Teknik ve Becerileri",3,6,lecture,PCG,,2 teori + 2 uygulama saat/hafta
+REPD302,Rehberlikte Meslek Etiği ve Yasal Konular,2,3,lecture,PCG,,2 teori saat/hafta
+REPD303,Davranış Bozuklukları ve Uyum Sorunları,3,5,lecture,PCG,,3 teori saat/hafta
+REPD304,Mesleki Rehberlik,3,5,lecture,PCG,,3 teori saat/hafta
+REPD306,Grupla Psikolojik Danışma,3,5,hybrid,PCG,,2 teori + 2 laboratuvar saat/hafta
+REPD350,Cinsel Sağlık Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD351,Çocuk İstısmarı ve İhmali,3,5,lecture,PCG,,3 teori saat/hafta
+REPD352,Çocuk ve Ergenlerle Psıkolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD353,Duyuşsal Eğitim,3,5,lecture,PCG,,3 teori saat/hafta
+REPD354,Kısa Süreli Psıkolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD355,Krize Müdahale,3,5,lecture,PCG,,3 teori saat/hafta
+REPD356,Kültüre Duyarlı Psikolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD357,Okulda Ruh Sağlığı,3,5,lecture,PCG,,3 teori saat/hafta
+REPD358,Önleyici Rehberlik ve Psikolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD359,Özel Yetenekli Çocuklar ve Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD360,Rpd’de Konsültasyon,3,5,lecture,PCG,,3 teori saat/hafta
+REPD361,Sosyal Becerı Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD362,Uygulamalı Davranış Analizi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD363,Yaratıcı Drama,3,5,lecture,PCG,,3 teori saat/hafta
+REPD364,Yeni Psikolojik Danışma Yaklaşım ve Modelleri,3,5,lecture,PCG,,3 teori saat/hafta
+REPD365,Yetişkın Eğitimi ve Hayat Boyu Öğrenme,3,5,lecture,PCG,,3 teori saat/hafta
+REPD366,Aile Danışmanlığı ve Etik,3,5,lecture,PCG,,3 teori saat/hafta
+REPD367,Aile İçı İlişkıler ve İletışim,3,5,lecture,PCG,,3 teori saat/hafta
+REPD368,Aile İçı Şiddet,3,5,lecture,PCG,,3 teori saat/hafta
+REPD369,Ailede Bağımlılık Eğıtimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD370,Ana-Baba Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD371,Boşanma ve Boşanma Arabuluculuğu,3,5,lecture,PCG,,3 teori saat/hafta
+REPD372,Evlilik Öncesi Psikolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD373,Kültüre Duyarlı Aile Danışmanlığı,3,5,lecture,PCG,,3 teori saat/hafta
+REPD374,Toplumsal Cinsiyet Eşitliği,3,5,lecture,PCG,,3 teori saat/hafta
+REPD375,Türk Kültüründe Aile ve Çocuk,3,5,lecture,PCG,,3 teori saat/hafta
+REPD376,Yakın İlışkıler Psikolojisi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD377,Bilgısayar Desteklı Kariyer Danışmanlığı Sistemleri,3,5,lecture,PCG,,3 teori saat/hafta
+REPD378,Çalışma Sosyolojisi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD379,Dezavantajlı Gruplarla Kariyer Danışmanlığı,3,5,lecture,PCG,,3 teori saat/hafta
+REPD380,Endüstri ve Örgüt Psikolojisi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD381,Endüstride Rehberlik ve Psıkolojik Danışma,3,5,lecture,PCG,,3 teori saat/hafta
+REPD382,İnsan Kaynakları Yönetimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD383,İş Analizi ve Performans Değerlendirmesi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD384,İş ve Meslek Danışmanlığı,3,5,lecture,PCG,,3 teori saat/hafta
+REPD385,Kariyer Bılgı Kaynakları,3,5,lecture,PCG,,3 teori saat/hafta
+REPD386,Kariyer Danışmanlığında Görüşme Becerileri,3,5,lecture,PCG,,3 teori saat/hafta
+REPD387,Okullarda Yaşam Kariyeri Gelişimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD388,Yaşam Boyu Kariyer Gelişimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD389,Karakter ve Değer Eğitimi,3,5,lecture,PCG,,3 teori saat/hafta
+REPD390,Manevi Danışmanlık,3,5,lecture,PCG,,3 teori saat/hafta
+REPD391,Kültürel Antropoloji,3,5,lecture,PCG,,3 teori saat/hafta
+REPD392,Rpd’de Program Geliştirme,3,5,lecture,PCG,,3 teori saat/hafta
+REPD393,Travma Sonrası Psikolojik Destek,3,5,lecture,PCG,,3 teori saat/hafta
+REPD401,Alan Çalışması-I,3,8,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+REPD402,Alan Çalışması-II,3,8,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+REPD403,Mesleki Rehberlik Uygulamaları,3,5,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+REPD404,Rehberlik ve Psikolojik Danışma Semineri,2,3,lecture,PCG,,2 teori saat/hafta
+REPD405,Bireyle Psikolojik Danışma Uygulamaları-I,3,4,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+REPD406,Bireyle Psikolojik Danışma Uygulamaları-II,3,4,hybrid,PCG,,1 teori + 4 laboratuvar saat/hafta
+SABL107,İlk Yardım,2,3,lecture,ANES,,2 teori saat/hafta
+SABL113,Meslek Etiği,2,4,lecture,ANES,,2 teori saat/hafta
+SABL330,Sağlık Bilişimi,2,4,lecture,ANES,,2 teori saat/hafta
+SABL331,Sağlık Hizmetlerinde Kalite,2,4,lecture,ANES,,2 teori saat/hafta
+SABL332,Tanı Yöntemleri,2,4,lecture,ANES,,2 teori saat/hafta
+SABL333,Radyasyondan Korunma,2,4,lecture,ANES,,2 teori saat/hafta
+SABL334,Laboratuvar Teknikleri ve Güvenliği,2,4,lecture,ANES,,2 teori saat/hafta
+SABL335,Sağlık için Fiziksel Aktivite,2,4,hybrid,ANES,,1 teori + 2 laboratuvar saat/hafta
+SABL336,Fonksiyonel Nöroanatomi ve Nörofizyoloji,2,4,lecture,ANES,,2 teori saat/hafta
+SABL337,Ergonomi,2,4,lecture,ANES,,2 teori saat/hafta
+SABL338,Halk Sağlığı,2,4,lecture,ANES,,2 teori saat/hafta
+SABL339,Demografi ve Sağlık İlişkisi,2,4,lecture,ANES,,2 teori saat/hafta
+SABL340,Histoloji,2,4,lecture,ANES,,2 teori saat/hafta
+SABL341,Epidemiyoloji,2,4,lecture,ANES,,2 teori saat/hafta
+SABL342,Sağlık Eğitimi ve Sağlığı Geliştirme,2,4,lecture,ANES,,2 teori saat/hafta
+SABL343,Engellilik ve Yaşam,2,4,lecture,ANES,,2 teori saat/hafta
+SABL344,Sağlık Turizmi,2,4,lecture,ANES,,2 teori saat/hafta
+SABL345,Tıbbi Terminoloji,2,4,lecture,ANES,,2 teori saat/hafta
+SABL346,Sağlık Mevzuatı,2,4,lecture,ANES,,2 teori saat/hafta
+SABL347,Koruyucu Sağlık,2,4,lecture,ANES,,2 teori saat/hafta
+SABL348,Sağlık Bilimlerinde Meslek Etiği ve Deontoloji,2,4,lecture,ANES,,2 teori saat/hafta
+SABL349,Önleyici Sağlık,2,3,lecture,ANES,,2 teori saat/hafta
+SABL350,Temel Halk Sağlığı,2,3,lecture,ANES,,2 teori saat/hafta
+SABL351,Enfeksiyon Hastalıkları,2,4,lecture,ANES,,2 teori saat/hafta
+SABL352,Temel Ekg,2,4,lecture,ANES,,2 teori saat/hafta
+SABL353,Sistem Hastalıkarına Giriş,2,4,lecture,ANES,,2 teori saat/hafta
+SABL354,Beslenme İlkeleri,2,4,lecture,ANES,,2 teori saat/hafta
+SABL355,Beslenmeye Giriş,2,3,lecture,ANES,,2 teori saat/hafta
+SOCI121,Introduction to Sociology,3,5,lecture,PSYC,,3 lecture hours per week
+SOHI100,Topluma Hizmet Uygulamaları,2,3,hybrid,UNIC,,1 teori + 2 laboratuvar saat/hafta
+SOWO100,Community Service Practices,2,3,hybrid,UNIC,,1 lecture + 2 lab hours per week
+STAT211,Business Statistics-I,3,6,hybrid,ENGB,MATH115,3 lecture + 1 lab hours per week
+STAT212,Business Statistics-II,3,6,hybrid,ENGB,STAT211,3 lecture + 1 lab hours per week
+STAT213,Statistics-I,3,6,hybrid,ENGB,,2 lecture + 2 lab hours per week
+STAT214,Statistics-II,3,6,hybrid,ENGB,STAT213,2 lecture + 2 lab hours per week
+TDED121,Edebiyat Bilgi ve Kuramları,3,4,lecture,PSTE,,3 teori saat/hafta
+TDED122,Yeni Türk Edebiyatı,3,5,lecture,PSTE,,3 teori saat/hafta
+TDED221,Türk Halk Edebiyatı,3,6,lecture,PSTE,,3 teori saat/hafta
+TDED222,Çocuk Edebiyatı,3,5,lecture,PSTE,,3 teori saat/hafta
+TDED223,Eski Türk Edebiyatı,3,5,lecture,PSTE,,3 teori saat/hafta
+TDED231,Erken Çocukluk Dönemi Edebiyatı,2,4,lecture,PSTE,,2 teori saat/hafta
+TRCA101,Introduction to Tourism,3,5,lecture,TMGT,,3 lecture hours per week
+TRCA103,Business of Tourism,3,5,lecture,TMGT,,3 lecture hours per week
+TRCA105,Tourism Economics,3,5,lecture,TMGT,,3 lecture hours per week
+TRCA107,Nutrition and Sanitation,3,5,lecture,TMGT,,3 lecture hours per week
+TRCA201,Food and Beverage Production and Service-I,3,5,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRCA202,Food and Beverage Production and Service-II,3,5,hybrid,TMGT,TRCA201,2 lecture + 2 lab hours per week
+TRCA203,Research Methods for Tourism and Culinary Arts,3,5,lecture,TMGT,,3 lecture hours per week
+TRCA205,Customer Relationship,3,4,lecture,TMGT,,3 lecture hours per week
+TRCA302,Marketing Strategies in Tourism,3,6,lecture,TMGT,,3 lecture hours per week
+TRCA304,Cost Analysis and Control in Hospitality,3,6,hybrid,TMGT,,3 lecture + 1 lab hours per week
+TRCA401,Human Resource Management in Hospitality,3,5,lecture,TMGT,,3 lecture hours per week
+TRHM102,World Geography Destinations,3,5,lecture,TMGT,,3 lecture hours per week
+TRHM104,Housekeeping Operations,3,5,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRHM106,Travel Agency and Tour Operating,3,5,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRHM151,International Hotel Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM152,Special Interest Tourism,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM153,E-Tourism,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM154,"Resorts, Spa and Casino Operations Management",3,4,lecture,TMGT,,3 lecture hours per week
+TRHM155,International Cuisines,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM156,Accommodation Industry,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM157,History of Civilization,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM158,Airline Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM159,Aviation Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM160,Events Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM161,Cultural Heritage Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM163,Coffee Culture and the Art of Barista,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM201,Hospitality Accounting,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM202,Sustainable Tourism Management,3,4,lecture,TMGT,,3 lecture hours per week
+TRHM204,Tour Guiding,3,4,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRHM206,Front Office Operations,3,5,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRHM301,Entrepreneurship in Tourism,3,5,lecture,TMGT,,3 lecture hours per week
+TRHM302,Beverage Culture and Restaurant Management,3,6,hybrid,TMGT,,2 lecture + 2 lab hours per week
+TRHM303,Tourism Policy and Planning,3,5,lecture,TMGT,,3 lecture hours per week
+TRHM401,Ethics in Tourism and Hospitality,3,5,lecture,TMGT,,3 lecture hours per week
+TRHM402,Tourism Seminar,3,8,lecture,TMGT,,3 lecture hours per week
+TRHM404,Graduation Internship,9,18,lab,TMGT,,18 lab hours per week
+TRMS101,Temel Mutfak Bilgileri,3,5,hybrid,CULA,,2 teori + 2 laboratuvar saat/hafta
+TRMS102,Mutfak Yönetimi-I,3,5,hybrid,CULA,TRMS101,2 teori + 2 laboratuvar saat/hafta
+TRMS103,Gıda Sağlığı ve Güvenliği,2,3,lecture,CULA,,2 teori saat/hafta
+TRMS201,Mutfak Yönetimi-II,3,5,hybrid,CULA,TRMS102,2 teori + 2 laboratuvar saat/hafta
+TRMS202,Mutfak Yönetimi-III,3,6,hybrid,CULA,TRMS201,2 teori + 2 laboratuvar saat/hafta
+TRMS203,Gastronomi Pazarlama Prensipleri,3,4,lecture,CULA,,3 teori saat/hafta
+TRMS204,Yiyecek ve İçecek Hizmetleri,3,5,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+TRMS205,Menu Planlama ve Geliştirme,3,5,lecture,CULA,,3 teori saat/hafta
+TRMS207,Yiyecek ve İçecek Yönetimi,3,4,hybrid,CULA,,2 teori + 3 laboratuvar saat/hafta
+TUOG103,Türk Dil Bilgisi-I,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG104,Türk Dil Bilgisi-II,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG106,Osmanlı Türkçesi,2,4,lecture,UNIC,,2 teori saat/hafta
+TUOG201,Türkçe Öğretim ve Öğrenim Yaklaşımları,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG202,Dil Bilgisi Öğretimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG301,Türkçenin Yabancı Dil Olarak Öğretimi,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG302,Dilbilimi,2,4,lecture,UNIC,,2 teori saat/hafta
+TUOG303,Dinleme Eğitimi,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG304,Yazma Eğitimi,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG305,Okuma Eğitimi,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG306,Konuşma Eğitimi,3,6,lecture,UNIC,,3 teori saat/hafta
+TUOG350,Anlam Bilimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG351,Dil Edinimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG352,Eleştirel Okuma,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG353,İki Dilli Türk Çocuklarına Türkçe Öğretimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG354,İlk Okuma Yazma Öğretimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG355,Sözcük Öğretimi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG356,Medya Okuryazarlığı,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG357,Ses Eğitimi ve Diksiyon,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG358,Türkçe Ders Kitabı İncelemesi,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG359,Türkçe Öğretiminde Materyal Tasarımı,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG360,Türkçe Öğretiminde Sınav Hazırlama ve Değerlendirme,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG361,Yaratıcı Yazma,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG362,Dil Eğitiminin Temel Kavramları,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG363,Metindilbilim,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG364,Dünya Edebiyatı,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG365,Tiyatro ve Drama Uygulamaları,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG366,Metin İnceleme,3,5,lecture,UNIC,,3 teori saat/hafta
+TUOG401,Öğretmenlik Uygulaması-I,5,10,hybrid,UNIC,,2 teori + 6 laboratuvar saat/hafta
+TUOG402,Öğretmenlik Uygulaması-II,5,10,hybrid,UNIC,,2 teori + 6 laboratuvar saat/hafta
+TUOG403,Türkçe Öğretim Programları,2,4,lecture,UNIC,,2 teori saat/hafta
+FZTT205,Fizyoterapi Teknikerliğinde Özel Tedavi Hareketleri ve Uygulamaları,3,4,hybrid,PHYT,,2 teori + 2 laboratuvar saat/hafta
+HKUK453,Hukuk ve Psikoloji,2,3,lecture,LAW,,2 teori saat/hafta
+GERM101,German-I,3,4,lecture,UNIC,,3 lecture hours per week · foreign-language university elective
+EDUC383,Cooperative Education,3,4,lecture,ELT,,3 lecture hours per week

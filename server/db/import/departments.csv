@@ -1,0 +1,48 @@
+code,name,faculty_code
+LAW,Law,LAWF
+INTL,International Law,LAWF
+PSTE,Pre-School Teaching,EDU
+PCG,Guidance and Psychological Counselling,EDU
+ELT,English Language Teaching,EDU
+TLT,Turkish Language Teaching,EDU
+EMT,Elementary Mathematics Teaching,EDU
+SET,Special Education Teaching,EDU
+CLT,Classroom Teaching,EDU
+ELEE,Electrical and Electronic Engineering,ENGR
+CMPE,Computer Engineering,ENGR
+CVLE,Civil Engineering,ENGR
+SFWE,Software Engineering,ENGR
+AINE,Artificial Intelligence Engineering,ENGR
+ENGB,Engineering Basic Sciences and Common Courses,ENGR
+BFA,"Banking, Finance & Accounting",FEAS
+BUSA,Business Administration,FEAS
+BUSE,Business Administration (Enterprise) with Ulster University,FEAS
+BUSM,Business Administration (Marketing) with Ulster University,FEAS
+ECON,Economics,FEAS
+IFB,International Finance and Banking,FEAS
+ITB,International Trade and Business,FEAS
+MIS,Management Information Systems (MIS),FEAS
+PSIR,Political Science and International Relations,FEAS
+MKTD,Marketing (Digital Media),FEAS
+PSYC,Psychology,ARTS
+ARCH,Architecture,ARCHF
+INAR,Interior Architecture,ARCHF
+NURS,Nursing,HLTH
+NUTR,Nutrition and Dietetics,HLTH
+PTR,Physiotherapy and Rehabilitation,HLTH
+DENT,Dentistry,DENTF
+PHRM,Pharmacy,PHARF
+PEST,Physical Education and Sports Teaching,PESS
+SCE,Sports Coaching Education,PESS
+TMGT,Tourism Management,TOUR
+GAST,Gastronomy and Culinary Arts,TOUR
+THMU,Tourism and Hotel Management with Ulster University,TOUR
+JUST,Justice,JUSTF
+CULA,Culinary Arts,VOC
+CPRG,Computer Programming,VOC
+PHSV,Pharmacy Services,VOC
+ANES,Anaesthesiology,VHS
+FAID,First Aid,VHS
+ORS,Operating Room Services,VHS
+PHYT,Physiotherapy,VHS
+UNIC,University Core Courses,
