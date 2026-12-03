@@ -66,17 +66,22 @@ export const useConfirm = () => useContext(ToastContext).confirm;
 
 // ---- Modal ----
 
+// Open modals, oldest first: Escape closes only the top one, and the page scrolls again after the last.
+const openModals = [];
+
 export function Modal({ title, onClose, children, size = 'medium' }) {
   const closeRef = useRef(onClose);
   closeRef.current = onClose;
 
   useEffect(() => {
-    const onKey = (e) => e.key === 'Escape' && closeRef.current();
+    const onKey = (e) => e.key === 'Escape' && openModals.at(-1) === closeRef && closeRef.current();
+    openModals.push(closeRef);
     document.addEventListener('keydown', onKey);
     document.body.classList.add('modal-open');
     return () => {
+      openModals.splice(openModals.indexOf(closeRef), 1);
       document.removeEventListener('keydown', onKey);
-      document.body.classList.remove('modal-open');
+      if (!openModals.length) document.body.classList.remove('modal-open');
     };
   }, []);
 

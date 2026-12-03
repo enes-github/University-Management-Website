@@ -15,17 +15,11 @@ export default function MySections() {
     <>
       <PageHeader title="My Sections" subtitle="Open a section to enter grades, take attendance or post announcements, and set your office hours" />
       <Loader state={sections}>
-        {(current.length > 0 || hours.slots.length > 0) && (
-          <section className="card">
-            <div className="card-title-row">
-              <h2>My week</h2>
-              <span className="muted small">
-                <span className="legend-swatch legend-office" /> Office hours
-              </span>
-            </div>
-            <WeeklySchedule sections={[...current, ...officeHourBlocks(hours)]} linkTo={(s) => (s.status === 'office' ? null : `/sections/${s.id}`)} />
-          </section>
-        )}
+        {/* Always shown, even when empty, so adding the first office hour doesn't push the form down. */}
+        <section className="card">
+          <h2>My week</h2>
+          <WeeklySchedule sections={[...current, ...officeHourBlocks(hours)]} linkTo={(s) => (s.status === 'office' ? null : `/sections/${s.id}`)} />
+        </section>
         <OfficeHoursEditor hours={hours} />
         <h2 className="group-title">This term</h2>
         {current.length === 0 ? (

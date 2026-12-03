@@ -1,5 +1,6 @@
 import express from 'express';
 import { getPool } from './db.js';
+import { auditTrail } from './lib/audit.js';
 import { HttpError, authenticate } from './lib/http.js';
 import { recordServerError, trackRequests, trackUser } from './lib/monitor.js';
 import authRoutes from './routes/auth.js';
@@ -21,6 +22,7 @@ if (!process.env.JWT_SECRET) {
 const app = express();
 app.use('/api', trackRequests); // traffic and response times for the admin's System Health panel
 app.use(express.json());
+app.use('/api', auditTrail); // permanent record of changes, sign-ins and refused requests (Audit Log page)
 
 app.get('/api/health', async (req, res) => {
   await getPool();

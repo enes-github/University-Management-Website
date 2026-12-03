@@ -1,4 +1,4 @@
-// Recreates all tables, imports the university data in server/db/import/ and adds demo
+// Recreates all tables (except the audit log), imports the university data in server/db/import/ and adds demo
 // accounts, terms, sections and grades on top of the real courses.
 //   npm run db:reset
 import { readFile } from 'node:fs/promises';
@@ -9,6 +9,7 @@ import { splitRoles } from '../src/lib/roles.js';
 import { seedBotStudents } from './bots.js';
 import { seedProgramSections } from './programs.js';
 import { importCsvData } from './import.js';
+import { fillEngineering } from './schedule.js';
 
 const DEMO_PASSWORD = 'Password123!';
 
@@ -60,7 +61,8 @@ async function seed() {
 
   await user('admin@final.edu.tr', 'System', 'Administrator', 'admin');
   const dean = await user('dean@final.edu.tr', 'Hakan', 'Aydin', 'dean', dept.CMPE);
-  await user('coordinator@final.edu.tr', 'Selin', 'Koc', 'coordinator', dept.CMPE);
+  const coordinator = await user('mostafa.mobarhan@final.edu.tr', 'Mostafa', 'Ayoubi Mobarhan', 'coordinator', dept.SFWE);
+  await query("UPDATE dbo.Users SET Title = 'Assist. Prof. Dr.' WHERE UserId = @id", { id: coordinator });
   const advisor = await user('advisor@final.edu.tr', 'Murat', 'Celik', 'advisor', dept.CMPE);
   const ayse = await user('ayse.yilmaz@final.edu.tr', 'Ayse', 'Yilmaz', 'faculty', dept.CMPE);
   const mehmet = await user('mehmet.demir@final.edu.tr', 'Mehmet', 'Demir', 'faculty', dept.ENGB);
@@ -338,6 +340,14 @@ try {
       `${imported.staff} staff, ${imported.courses} courses, ${imported.curriculum} curriculum entries.`,
   );
   await seed();
+  // Engineering's rooms and lecturers' branches, and its full timetable (see schedule.js).
+  const plan = await fillEngineering();
+  console.log(`Scheduled Engineering: ${plan.after.sections} sections, ${plan.unplaced.length} could not be placed.`);
+  // The audit log is kept across resets; note the reset in it.
+  await query(
+    `INSERT INTO dbo.AuditLog (Category, Action, Summary, Outcome)
+     VALUES ('system', 'Database reset', 'The database was rebuilt with npm run db:reset: every record except this log was replaced by the demo data', 'success')`,
+  );
   console.log(`Database reset complete. Every demo account uses the password: ${DEMO_PASSWORD}`);
 } catch (err) {
   console.error('Database reset failed:', err.message);

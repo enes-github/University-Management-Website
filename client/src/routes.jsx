@@ -15,6 +15,7 @@ import ManageSections from './pages/coordinator/ManageSections.jsx';
 import Advisors from './pages/coordinator/Advisors.jsx';
 import Terms from './pages/coordinator/Terms.jsx';
 import Users from './pages/admin/Users.jsx';
+import AuditLog from './pages/admin/AuditLog.jsx';
 import Overview from './pages/dean/Overview.jsx';
 
 // Which roles may open each page. Pages with a label also appear in the sidebar;
@@ -36,6 +37,7 @@ export const PAGES = [
   { path: '/manage/terms', label: 'Terms & Registration', element: <Terms />, roles: ['coordinator', 'dean', 'admin'] },
   { path: '/overview', label: 'Department Overview', element: <Overview />, roles: ['dean', 'admin'] },
   { path: '/users', label: 'Users', element: <Users />, roles: ['admin'] },
+  { path: '/audit', label: 'Audit Log', element: <AuditLog />, roles: ['admin'] },
   { path: '/courses', label: 'Course Catalog', element: <Courses />, roles: 'all' },
 ];
 

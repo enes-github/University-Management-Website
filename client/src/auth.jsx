@@ -22,6 +22,8 @@ export function AuthProvider({ children }) {
   }
 
   function logout() {
+    // Recorded in the audit log; the token is read before it is cleared below.
+    api('/auth/logout', { method: 'POST' }).catch(() => {});
     tokenStore.clear();
     setUser(null);
   }

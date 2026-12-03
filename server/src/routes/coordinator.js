@@ -6,6 +6,7 @@ import { MEETING_TYPES, attachMeetings, meetingTypeProblem, studentSemester, sum
 import { HttpError, parseId, requireRole } from '../lib/http.js';
 import { facultyScope } from '../lib/scope.js';
 import { loadOfficeHours } from '../lib/officeHours.js';
+import { DEFAULT_SETTINGS, SOURCE_LABEL, applyPlanItem, assertNoClashes, buildPlan, loadSettings, normalizeRooms, overlaps, recommendSection, saveMeetings, squeezeRoom } from '../lib/scheduling.js';
 
 const router = Router();
 router.use(requireRole('coordinator', 'dean', 'admin'));
@@ -19,13 +20,14 @@ const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
 // and deans manage their own faculty's sections only; admins, and staff with no faculty, see everything.
 
 // SQL condition on a section (aliased `s`) for the scope above.
-const SECTION_SCOPE_SQL = '(@facultyId IS NULL OR s.FacultyId = @facultyId)';
+// University courses (a department without a faculty, e.g. TARH) are left to the administrators.
+const SECTION_SCOPE_SQL = '(@facultyId IS NULL OR (s.FacultyId = @facultyId AND (d.FacultyId IS NOT NULL OR @withUniversity = 1)))';
 
 // SQL condition on a course (aliased `c`, department `d`): the faculty can open sections of it. That is
-// its own courses, university-wide courses, and other faculties' courses in one of its programs' curricula.
-const OFFERABLE_SQL = `(@facultyId IS NULL OR d.FacultyId IS NULL OR d.FacultyId = @facultyId
+// its own courses and other faculties' courses in one of its programs' curricula, but not university courses.
+const OFFERABLE_SQL = `(@facultyId IS NULL OR (d.FacultyId IS NOT NULL AND (d.FacultyId = @facultyId
   OR EXISTS (SELECT 1 FROM dbo.ProgramCourses pc JOIN dbo.Departments p ON p.DepartmentId = pc.DepartmentId
-             WHERE pc.CourseId = c.CourseId AND p.FacultyId = @facultyId))`;
+             WHERE pc.CourseId = c.CourseId AND p.FacultyId = @facultyId))))`;
 
 /** Loads a course a new section is opened for, refusing courses the faculty doesn't teach. */
 async function assertCourseOfferable(courseId, facultyId, tx) {
@@ -42,7 +44,10 @@ async function assertCourseOfferable(courseId, facultyId, tx) {
 
 /** Refuses a section another faculty manages. */
 async function assertSectionInScope(section, facultyId, tx) {
-  if (facultyId == null || section.facultyId === facultyId) return;
+  if (facultyId == null) return;
+  const [course] = await query('SELECT d.FacultyId AS facultyId FROM dbo.Courses c JOIN dbo.Departments d ON d.DepartmentId = c.DepartmentId WHERE c.CourseId = @id', { id: section.courseId }, tx);
+  if (course && course.facultyId == null) throw new HttpError(403, `${section.code} is a university course, managed by the administrators`);
+  if (section.facultyId === facultyId) return;
   const [owner] = await query('SELECT Name AS name FROM dbo.Faculties WHERE FacultyId = @id', { id: section.facultyId ?? 0 }, tx);
   throw new HttpError(403, `${section.code} section ${section.sectionNumber} is managed by ${owner?.name ?? 'the administrators'}`);
 }
@@ -97,8 +102,11 @@ router.get('/instructors', async (req, res) => {
 router.get('/sections', async (req, res) => {
   const termId = parseId(req.query.termId);
   const facultyId = await facultyScope(req);
+  // ?rooms=true is for a room's week: university courses are included there, without saying which, so a
+  // room they use doesn't look free.
+  const roomView = req.query.rooms === 'true';
   const sections = await query(
-    `SELECT s.SectionId AS id, s.CourseId AS courseId, c.Code AS code, c.Title AS title, c.Credits AS credits, c.Ects AS ects, c.Kind AS kind,
+    `SELECT s.SectionId AS id, s.CourseId AS courseId, IIF(d.FacultyId IS NULL, 1, 0) AS university, c.Code AS code, c.Title AS title, c.Credits AS credits, c.Ects AS ects, c.Kind AS kind,
             d.Code AS department, s.SectionNumber AS sectionNumber, s.Capacity AS capacity, s.Room AS room,
             s.FacultyId AS facultyId, (SELECT sf.Code FROM dbo.Faculties sf WHERE sf.FacultyId = s.FacultyId) AS faculty,
             s.InstructorId AS instructorId, i.FirstName + ' ' + i.LastName AS instructor,
@@ -111,9 +119,10 @@ router.get('/sections', async (req, res) => {
      LEFT JOIN dbo.Users i ON i.UserId = s.InstructorId
      WHERE s.TermId = @termId AND ${SECTION_SCOPE_SQL}
      ORDER BY c.Code, s.SectionNumber`,
-    { termId, facultyId },
+    { termId, facultyId, withUniversity: roomView ? 1 : 0 },
   );
-  res.json(await attachMeetings(sections));
+  const shown = facultyId != null && roomView ? sections.map((s) => (s.university ? { ...s, code: 'University course', title: '' } : s)) : sections;
+  res.json(await attachMeetings(shown));
 });
 
 function parseMeetings(raw) {
@@ -138,8 +147,6 @@ function parseMeetings(raw) {
   return meetings;
 }
 
-const overlaps = (a, b) => a.day === b.day && a.startTime < b.endTime && b.startTime < a.endTime;
-
 function parseSection(body) {
   const capacity = Number(body.capacity);
   if (!Number.isInteger(capacity) || capacity < 1 || capacity > 500) {
@@ -154,63 +161,6 @@ function parseSection(body) {
   };
 }
 
-/**
- * Refuses the change if the instructor, or the room a meeting is held in (its own room, else the
- * section's), is already busy at one of the meeting times.
- */
-async function assertNoClashes({ termId, sectionId, instructorId, room, meetings }, tx) {
-  const roomOf = (m) => m.room ?? room;
-  const rooms = [...new Set(meetings.map(roomOf).filter(Boolean))];
-  if (!instructorId && !rooms.length) return;
-  const others = await query(
-    `SELECT c.Code AS code, s.SectionNumber AS sectionNumber, s.InstructorId AS instructorId, ISNULL(m.Room, s.Room) AS room,
-            m.DayOfWeek AS day, CONVERT(char(5), m.StartTime, 108) AS startTime, CONVERT(char(5), m.EndTime, 108) AS endTime
-     FROM dbo.Sections s
-     JOIN dbo.Courses c ON c.CourseId = s.CourseId
-     JOIN dbo.SectionMeetings m ON m.SectionId = s.SectionId
-     WHERE s.TermId = @termId AND s.SectionId <> @sectionId
-       AND (s.InstructorId = @instructorId OR ISNULL(m.Room, s.Room) IN (SELECT value FROM STRING_SPLIT(@rooms, '|')))`,
-    { termId, sectionId: sectionId ?? 0, instructorId, rooms: rooms.join('|') },
-    tx,
-  );
-  if (instructorId) {
-    const hours = (await loadOfficeHours([instructorId], tx)).get(instructorId);
-    for (const meeting of meetings) {
-      const busy = hours.find((h) => overlaps(h, meeting));
-      if (busy) {
-        throw new HttpError(
-          409,
-          `The instructor holds office hours on ${DAY_NAMES[meeting.day - 1]} ${busy.startTime}–${busy.endTime}; choose another time or ask them to move their office hours`,
-        );
-      }
-    }
-  }
-  for (const meeting of meetings) {
-    const where = roomOf(meeting);
-    const clash = others.find(
-      (o) => overlaps(o, meeting) && ((instructorId && o.instructorId === instructorId) || (where && o.room === where)),
-    );
-    if (!clash) continue;
-    const what = instructorId && clash.instructorId === instructorId ? 'The instructor' : `Room ${where}`;
-    throw new HttpError(
-      409,
-      `${what} is already busy on ${DAY_NAMES[meeting.day - 1]} ${clash.startTime}–${clash.endTime} (${clash.code} section ${clash.sectionNumber})`,
-    );
-  }
-}
-
-async function saveMeetings(sectionId, meetings, tx) {
-  await query('DELETE FROM dbo.SectionMeetings WHERE SectionId = @sectionId', { sectionId }, tx);
-  for (const m of meetings) {
-    await query(
-      `INSERT INTO dbo.SectionMeetings (SectionId, DayOfWeek, StartTime, EndTime, Type, Room)
-       VALUES (@sectionId, @day, @startTime, @endTime, @type, @room)`,
-      { sectionId, ...m },
-      tx,
-    );
-  }
-}
-
 router.post('/sections', async (req, res) => {
   const body = req.body ?? {};
   const courseId = parseId(body.courseId);
@@ -223,6 +173,7 @@ router.post('/sections', async (req, res) => {
     assertMeetingTypes(course, section.meetings);
     // Held for the creator's faculty; an admin may name one, else it goes to the course's faculty.
     const sectionFacultyId = facultyId ?? (body.facultyId ? parseId(body.facultyId) : course.facultyId);
+    await normalizeRooms(section, tx);
     await assertNoClashes({ termId, ...section }, tx);
     let sectionNumber = body.sectionNumber ? Number(body.sectionNumber) : null;
     if (sectionNumber === null) {
@@ -270,6 +221,7 @@ router.put('/sections/:id', async (req, res) => {
     if (section.capacity < existing.enrolled) {
       throw new HttpError(400, `Capacity cannot be lower than the ${existing.enrolled} students already registered`);
     }
+    await normalizeRooms(section, tx);
     await assertNoClashes({ termId: existing.termId, sectionId, ...section }, tx);
     await query(
       `UPDATE dbo.Sections SET InstructorId = @instructorId, Capacity = @capacity, Room = @room
@@ -287,7 +239,7 @@ router.delete('/sections/:id', async (req, res) => {
   const facultyId = await facultyScope(req);
   await withTransaction(async (tx) => {
     const [target] = await query(
-      `SELECT s.FacultyId AS facultyId, s.SectionNumber AS sectionNumber, c.Code AS code
+      `SELECT s.FacultyId AS facultyId, s.CourseId AS courseId, s.SectionNumber AS sectionNumber, c.Code AS code
        FROM dbo.Sections s JOIN dbo.Courses c ON c.CourseId = s.CourseId WHERE s.SectionId = @sectionId`,
       { sectionId },
       tx,
@@ -311,6 +263,224 @@ router.delete('/sections/:id', async (req, res) => {
     if (!deleted) throw new HttpError(404, 'Section not found');
   });
   res.json({ ok: true });
+});
+
+// ---- Recommended scheduling: settings, rooms, lecturers' branches and recommendations (see lib/scheduling.js) ----
+
+/** The faculty being scheduled: the user's own, or the one an admin chose. */
+async function scheduleFaculty(req) {
+  const own = await facultyScope(req);
+  if (own != null) return own;
+  const chosen = req.query.facultyId ?? req.body?.facultyId;
+  if (!chosen) throw new HttpError(400, 'Choose a faculty');
+  return parseId(chosen);
+}
+
+function parseRoom(body) {
+  const code = typeof body.code === 'string' ? body.code.trim().toUpperCase().slice(0, 20) : '';
+  const seats = Number(body.seats);
+  if (!code) throw new HttpError(400, 'Room code is required');
+  if (!Number.isInteger(seats) || seats < 1 || seats > 1000) throw new HttpError(400, 'Seats must be a whole number between 1 and 1000');
+  if (!['classroom', 'lab'].includes(body.kind)) throw new HttpError(400, 'A room is a classroom or a lab');
+  return { code, seats, kind: body.kind, isActive: body.isActive !== false };
+}
+
+router.get('/schedule/rooms', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  res.json(await query('SELECT RoomId AS id, Code AS code, Kind AS kind, Seats AS seats, IsActive AS isActive FROM dbo.Rooms WHERE FacultyId = @facultyId ORDER BY Kind, Code', { facultyId }));
+});
+
+router.post('/schedule/rooms', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const room = parseRoom(req.body ?? {});
+  const [{ id }] = await query(
+    'INSERT INTO dbo.Rooms (Code, FacultyId, Kind, Seats, IsActive) OUTPUT INSERTED.RoomId AS id VALUES (@code, @facultyId, @kind, @seats, @isActive)',
+    { ...room, facultyId },
+  );
+  res.status(201).json({ id });
+});
+
+router.put('/schedule/rooms/:id', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const id = parseId(req.params.id);
+  const room = parseRoom(req.body ?? {});
+  await withTransaction(async (tx) => {
+    const [current] = await query('SELECT Code AS code FROM dbo.Rooms WITH (UPDLOCK) WHERE RoomId = @id AND FacultyId = @facultyId', { id, facultyId }, tx);
+    if (!current) throw new HttpError(404, 'Room not found');
+    if (squeezeRoom(current.code) !== squeezeRoom(room.code)) {
+      const all = await query('SELECT Code AS code FROM dbo.Rooms WHERE RoomId <> @id', { id }, tx);
+      if (all.some((r) => squeezeRoom(r.code) === squeezeRoom(room.code))) throw new HttpError(409, `There is already a room ${room.code}`);
+    }
+    await query('UPDATE dbo.Rooms SET Code = @code, Kind = @kind, Seats = @seats, IsActive = @isActive WHERE RoomId = @id', { ...room, id }, tx);
+    // Sections keep the room's code as text, so a new name has to follow to them.
+    if (current.code !== room.code) {
+      const same = (column) => `REPLACE(REPLACE(UPPER(${column}), ' ', ''), '-', '') = @old`;
+      const names = { old: squeezeRoom(current.code), code: room.code };
+      await query(`UPDATE dbo.Sections SET Room = @code WHERE ${same('Room')}`, names, tx);
+      await query(`UPDATE dbo.SectionMeetings SET Room = @code WHERE ${same('Room')}`, names, tx);
+    }
+  });
+  res.json({ ok: true });
+});
+
+// The faculty's lecturers with their branches and this term's teaching hours.
+router.get('/schedule/instructors', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const termId = parseId(req.query.termId);
+  const people = await query(
+    `SELECT u.UserId AS id, ISNULL(u.Title + ' ', '') + u.FirstName + ' ' + u.LastName AS name, u.LastName AS lastName, d.Code AS department,
+            (SELECT COUNT(*) FROM dbo.Sections s WHERE s.InstructorId = u.UserId AND s.TermId = @termId) AS sections,
+            (SELECT ISNULL(SUM(CASE WHEN DATEDIFF(MINUTE, m.StartTime, m.EndTime) < 40 THEN 1 ELSE (DATEDIFF(MINUTE, m.StartTime, m.EndTime) + 10) / 50 END), 0) FROM dbo.Sections s
+             JOIN dbo.SectionMeetings m ON m.SectionId = s.SectionId WHERE s.InstructorId = u.UserId AND s.TermId = @termId) AS hours
+     FROM dbo.Users u LEFT JOIN dbo.Departments d ON d.DepartmentId = u.DepartmentId
+     WHERE u.Role = 'faculty' AND u.IsActive = 1 AND ISNULL(u.FacultyId, d.FacultyId) = @facultyId
+     ORDER BY u.LastName, u.FirstName`,
+    { facultyId, termId },
+  );
+  const branches = await query(
+    'SELECT b.UserId AS userId, d.Code AS code, b.Source AS source FROM dbo.InstructorBranches b JOIN dbo.Departments d ON d.DepartmentId = b.DepartmentId WHERE d.FacultyId IS NOT NULL',
+  );
+  res.json(
+    people.map((p) => {
+      const list = branches.filter((b) => b.userId === p.id && b.code !== p.department).map((b) => ({ code: b.code, source: b.source, label: SOURCE_LABEL[b.source] }));
+      if (p.department) list.unshift({ code: p.department, source: 'listed', label: 'their department', own: true });
+      return { ...p, hours: Math.round(Number(p.hours)), branches: list };
+    }),
+  );
+});
+
+// Sets a lecturer's extra branches. Ones already there keep their source unless named in `confirm`, which
+// makes them the coordinator's decision, like any newly added one. University courses aren't branches here.
+router.put('/schedule/instructors/:id/branches', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const userId = parseId(req.params.id);
+  const codes = [...new Set((req.body?.branches ?? []).map((c) => String(c).toUpperCase()))];
+  const confirmed = new Set((req.body?.confirm ?? []).map((c) => String(c).toUpperCase()));
+  const [person] = await query(
+    `SELECT d.Code AS department FROM dbo.Users u LEFT JOIN dbo.Departments d ON d.DepartmentId = u.DepartmentId
+     WHERE u.UserId = @userId AND u.Role = 'faculty' AND ISNULL(u.FacultyId, d.FacultyId) = @facultyId`,
+    { userId, facultyId },
+  );
+  if (!person) throw new HttpError(404, 'Lecturer not found in this faculty');
+  await withTransaction(async (tx) => {
+    const before = await query('SELECT d.Code AS code, b.Source AS source FROM dbo.InstructorBranches b JOIN dbo.Departments d ON d.DepartmentId = b.DepartmentId WHERE b.UserId = @userId', { userId }, tx);
+    await query(
+      `DELETE b FROM dbo.InstructorBranches b JOIN dbo.Departments d ON d.DepartmentId = b.DepartmentId
+       WHERE b.UserId = @userId AND d.FacultyId IS NOT NULL`,
+      { userId },
+      tx,
+    );
+    for (const code of codes.filter((c) => c !== person.department)) {
+      const [department] = await query('SELECT DepartmentId AS id, FacultyId AS facultyId FROM dbo.Departments WHERE Code = @code', { code }, tx);
+      if (!department) throw new HttpError(400, `Unknown department ${code}`);
+      if (department.facultyId == null) throw new HttpError(403, `${code} is run by the administrators, so it can't be a branch here`);
+      const kept = before.find((b) => b.code === code)?.source;
+      const source = !kept || confirmed.has(code) ? 'coordinator' : kept;
+      await query('INSERT INTO dbo.InstructorBranches (UserId, DepartmentId, Source) VALUES (@userId, @id, @source)', { userId, id: department.id, source }, tx);
+    }
+  });
+  res.json({ ok: true });
+});
+
+// The rules a faculty's recommendations follow.
+router.get('/schedule/settings', async (req, res) => {
+  res.json({ ...(await loadSettings(await scheduleFaculty(req))), defaults: DEFAULT_SETTINGS });
+});
+
+router.put('/schedule/settings', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const body = req.body ?? {};
+  const whole = (field, label, min, max) => {
+    const value = Number(body[field]);
+    if (!Number.isInteger(value) || value < min || value > max) throw new HttpError(400, `${label} must be a whole number between ${min} and ${max}`);
+    return value;
+  };
+  const time = (field, label) => {
+    if (!TIME.test(body[field] ?? '')) throw new HttpError(400, `${label} must look like 08:30`);
+    return body[field];
+  };
+  const settings = {
+    maxHours: whole('maxHours', 'The weekly limit', 1, 40),
+    assistantMaxHours: whole('assistantMaxHours', "A research assistant's limit", 1, 40),
+    deanMaxHours: whole('deanMaxHours', "A dean's limit", 1, 40),
+    dayStart: time('dayStart', 'The first class'),
+    dayEnd: time('dayEnd', 'The last class'),
+    classMinutes: whole('classMinutes', 'A class', 20, 240),
+    breakMinutes: whole('breakMinutes', 'A break', 0, 60),
+    eveningFrom: time('eveningFrom', 'The start of late hours'),
+  };
+  if (settings.dayEnd <= settings.dayStart) throw new HttpError(400, 'The last class has to finish after the first one starts');
+  if (settings.eveningFrom < settings.dayStart || settings.eveningFrom > settings.dayEnd) throw new HttpError(400, 'Late hours have to start within the teaching day');
+  await query(
+    `MERGE dbo.SchedulingSettings AS t USING (SELECT @facultyId AS FacultyId) AS s ON t.FacultyId = s.FacultyId
+     WHEN MATCHED THEN UPDATE SET MaxHours = @maxHours, AssistantMaxHours = @assistantMaxHours, DeanMaxHours = @deanMaxHours,
+       DayStart = @dayStart, DayEnd = @dayEnd, ClassMinutes = @classMinutes, BreakMinutes = @breakMinutes, EveningFrom = @eveningFrom
+     WHEN NOT MATCHED THEN INSERT (FacultyId, MaxHours, AssistantMaxHours, DeanMaxHours, DayStart, DayEnd, ClassMinutes, BreakMinutes, EveningFrom)
+       VALUES (@facultyId, @maxHours, @assistantMaxHours, @deanMaxHours, @dayStart, @dayEnd, @classMinutes, @breakMinutes, @eveningFrom);`,
+    { facultyId, ...settings },
+  );
+  res.json(settings);
+});
+
+// Ranked time, room and lecturer options for one section. Changes nothing.
+router.get('/schedule/recommend', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  res.json(
+    await recommendSection({
+      termId: parseId(req.query.termId),
+      facultyId,
+      courseId: req.query.courseId ? parseId(req.query.courseId) : null,
+      sectionId: req.query.sectionId ? parseId(req.query.sectionId) : null,
+      capacity: Number(req.query.capacity) || null,
+      instructorId: req.query.instructorId ? parseId(req.query.instructorId) : null,
+      keepTimes: req.query.keepTimes === 'true',
+    }),
+  );
+});
+
+// What is unfinished in the term and a proposal to finish it. Changes nothing.
+router.get('/schedule/plan', async (req, res) => {
+  res.json(await buildPlan(parseId(req.query.termId), await scheduleFaculty(req)));
+});
+
+// Applies the chosen recommendations: all of them or, if anything has changed since, none.
+router.post('/schedule/apply', async (req, res) => {
+  const facultyId = await scheduleFaculty(req);
+  const termId = parseId(req.body?.termId);
+  const items = req.body?.items;
+  if (!Array.isArray(items) || !items.length) throw new HttpError(400, 'Choose at least one recommendation');
+  if (items.length > 300) throw new HttpError(400, 'Too many recommendations at once');
+  const checked = items.map((raw) => {
+    const capacity = Number(raw.capacity);
+    if (!Number.isInteger(capacity) || capacity < 1 || capacity > 500) throw new HttpError(400, 'Capacity must be a whole number between 1 and 500');
+    const meetings = parseMeetings(raw.meetings);
+    if (meetings.some((m) => !m.room)) throw new HttpError(400, 'Every meeting needs a room');
+    return {
+      action: ['update', 'move'].includes(raw.action) ? raw.action : 'create',
+      sectionId: ['update', 'move'].includes(raw.action) ? parseId(raw.sectionId) : null,
+      previousInstructorId: raw.previousInstructorId ? parseId(raw.previousInstructorId) : null,
+      courseId: parseId(raw.courseId),
+      code: String(raw.code ?? ''),
+      sectionNumber: Number(raw.sectionNumber) || null,
+      instructorId: raw.instructorId ? parseId(raw.instructorId) : null,
+      capacity,
+      room: meetings.find((m) => m.type !== 'lab')?.room ?? meetings[0].room,
+      meetings,
+    };
+  });
+  const result = await withTransaction(async (tx) => {
+    let created = 0;
+    for (const item of checked) {
+      if (item.action === 'create') {
+        const course = await assertCourseOfferable(item.courseId, facultyId, tx);
+        assertMeetingTypes(course, item.meetings);
+        created++;
+      }
+      await applyPlanItem(item, { termId, facultyId }, tx);
+    }
+    return { created, updated: checked.length - created };
+  });
+  res.json(result);
 });
 
 // ---- Students of a section, and moving them to another section of the same course ----

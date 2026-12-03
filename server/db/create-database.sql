@@ -6,6 +6,10 @@ IF DB_ID('UniversityPortal') IS NULL
     CREATE DATABASE UniversityPortal;
 GO
 
+-- SQL Server Express turns this on by default: the database shuts down whenever nothing is connected.
+ALTER DATABASE UniversityPortal SET AUTO_CLOSE OFF;
+GO
+
 IF SUSER_ID('ump_app') IS NULL
     CREATE LOGIN ump_app WITH PASSWORD = '$(AppPassword)', CHECK_POLICY = OFF;
 GO

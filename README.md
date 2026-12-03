@@ -17,7 +17,7 @@ Roles add up on the academic side. Every account is a **student**, **academic st
 | Advisor | One expandable list of advisees (pending ones first): profile, a Courses / Schedule switch to add or remove courses, and semester-wide approval |
 | Coordinator | Assign students to their faculty's advisors (Advisors page); create, edit and delete sections; assign instructors and rooms; set weekly class times with live instructor/room clash checks; open a section's students (program, semester, CGPA, advisor, this term's courses) and move the chosen ones to another section of the course; see terms and registration status (read-only) |
 | Dean | Overview of their own faculty; everything the coordinator does for its sections (including moving students); adding courses and university electives for it, creating and editing terms (name and dates) and choosing the current one, opening and closing registration for their faculty, university-wide announcements |
-| IT Admin | A System Health panel on the dashboard (online users, requests per minute, response times, server errors, database latency, network traffic, memory, CPU, and warnings and faults); create and edit users (name, title, email, department, password; a student's number, entry year and advisor), activate/deactivate accounts, plus everything the coordinator and dean can see |
+| IT Admin | An Audit Log of every change, sign-in and refused request, with search, filters and CSV export; a System Health panel on the dashboard (online users, requests per minute, response times, server errors, database latency, network traffic, memory, CPU, and warnings and faults); create and edit users (name, title, email, department, password; a student's number, entry year and advisor), activate/deactivate accounts, plus everything the coordinator and dean can see |
 
 Registration rules are enforced on the server: prerequisites must be passed (DD or better), sections cannot exceed capacity, timetable clashes are refused, and a course can only be taken once per term. Sections cannot double-book an instructor or a room.
 
@@ -45,6 +45,20 @@ The API keeps its own measurements in memory (`server/src/lib/monitor.js`), and 
 
 Restarting the API starts the numbers again.
 
+### Audit Log (admin)
+
+Every change made through the portal is stored for good in `dbo.AuditLog`: who did it (with their roles at the time), what they did in plain words, which record it was about, whether it worked (and the message they saw if not), the request's IP address, browser and response time, and the data sent (passwords and tokens removed). Sign-ins, failed sign-ins, sign-outs and refused requests (no permission) are recorded too. Opening pages is not, so the log stays readable.
+
+Summaries name the records and show what changed, for example *"Edited ARCH121-1 (Fall 2026): instructor Deniz Aksoy → Emre Zengin; capacity 40 → 45"* or *"Moved 3 students from CMPE215-1 to CMPE215-2: …"*. The descriptions live in `ROUTES` in `server/src/lib/audit.js`. A new endpoint without one is still recorded, with its method and path.
+
+The **Audit Log** page has:
+- the last 24 hours at a glance, and a warning when one email has 3 or more failed sign-ins;
+- search (summaries, people, emails, IPs, the data sent) and filters for time range, category, outcome, role and person;
+- a details panel on each entry, with links to *all activity by this person* and *the history of this record*;
+- a CSV export of up to 5,000 entries.
+
+`npm run db:reset` keeps the audit log, and adds an entry saying the database was reset.
+
 ## Project structure
 
 ```
@@ -55,7 +69,7 @@ server/              Express REST API
   src/routes/        auth, common, student, faculty, advisor, admin, dean
   src/lib/           Auth helpers and GPA rules
   db/schema.sql      Database tables
-  db/reset.js        Recreates tables and loads demo data
+  db/reset.js        Recreates tables (except the audit log) and loads demo data
 ```
 
 ## Setup
@@ -140,6 +154,25 @@ Each weekly meeting can also have its own room, so a lab can be held in a lab wh
 
 The dean decides a course's type when creating it. The coordinator then marks each weekly meeting of a section as a lecture or a lab, and the portal refuses meetings that don't fit: no labs on a lecture-only course, no lectures on a lab-only course, and at least one of each on a hybrid course.
 
+## Recommended scheduling
+
+In **Sections & Timetable**, coordinators, deans and the admin press **Recommended** to open an overlay with these tabs. It recommends; nothing changes until someone applies it.
+
+- **Recommendations:** gives existing sections a listed room and, if they have none, an instructor, keeping their days and times. Opens sections for courses this term's program semesters need, and gives lecturers without classes a second section of a widely shared course or an elective of their branch. A full timetable still gets optional improvements, which start unticked: a lecturer of the course's branch instead of one outside it, a section handed from a busy lecturer to a much lighter one, a section's lectures in one room, sections without students moved onto the school's class periods or out of late hours, and a second section where one is nearly full. Tick what you want and apply. If anything has changed in the meantime, nothing is applied.
+- **Room & instructor weeks:** one room's or one lecturer's week.
+- **Rooms:** a faculty's classrooms and labs with their seats, each with an **Edit** button. A new room code also follows to the sections held there. Engineering lists CR120, CR124, CR125 and CR126 plus six labs (`server/db/import/rooms.csv`). The 40 seats per room and the lab names are placeholders to correct.
+- **Instructors:** each lecturer's branches. A lecturer's department is always one; `server/db/import/staff_branches.csv` adds the rest. `guess` rows are placeholders shown as *Unconfirmed*, to confirm or deny.
+- **Settings:** a faculty's teaching day and class periods (by default 08:30 to 17:35, 45-minute classes with 5-minute breaks), late hours and weekly teaching limits.
+- The section form's **Recommend** button lists the best time, room and instructor options for that section, ready to fill in.
+
+**Rules** (`server/src/lib/scheduling.js`). Never: an instructor in two places or during their office hours, a room used twice, too few seats, a lab outside a lab room, a clash within one semester of a program, or a clash with the other courses of a section's registered students. Weekly hours come from each course's published lecture, tutorial and lab hours. Preferred: a lecturer of the course's branch with the lightest load, daytime hours, and an even week. Default load limits: 16 hours a week, 8 for research assistants, 6 for deans.
+
+Saving any section also checks the room's seats, and treats `cr 120`, `CR-120` and `CR120` as the same room.
+
+`npm run db:schedule -w server` loads the two files and applies the plan's required items (not the optional improvements) to the current term's Engineering timetable, keeping accounts, grades and attendance (`-- --dry` previews it). `db:reset` runs it too.
+
+University courses (the `UNIC` department, e.g. TARH and TUOG) are run by the administrators. Coordinators and deans don't see or manage them, and they can't be a lecturer's branch; a room's week shows them only as "University course", so the room doesn't look free.
+
 ## Demo accounts
 
 All demo accounts use the password `Password123!`.
@@ -149,7 +182,7 @@ All demo accounts use the password `Password123!`.
 | Student | student@final.edu.tr (also zeynep.arslan@, can.ozturk@) |
 | Faculty | ayse.yilmaz@final.edu.tr, mehmet.demir@final.edu.tr |
 | Advisor | advisor@final.edu.tr |
-| Coordinator | coordinator@final.edu.tr |
+| Coordinator | mostafa.mobarhan@final.edu.tr |
 | Dean | dean@final.edu.tr |
 | IT Admin | admin@final.edu.tr |
 

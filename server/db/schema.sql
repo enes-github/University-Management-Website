@@ -1,6 +1,9 @@
 -- University Management Portal schema (Microsoft SQL Server).
 -- Re-running this file drops and recreates every table.
 
+DROP TABLE IF EXISTS dbo.InstructorBranches;
+DROP TABLE IF EXISTS dbo.Rooms;
+DROP TABLE IF EXISTS dbo.SchedulingSettings;
 DROP TABLE IF EXISTS dbo.FacultyRegistration;
 DROP TABLE IF EXISTS dbo.UniversityElectives;
 DROP TABLE IF EXISTS dbo.ProgramElectiveSlots;
@@ -70,6 +73,39 @@ CREATE TABLE dbo.OfficeHours (
     EndTime      TIME(0) NOT NULL,
     Location     NVARCHAR(60) NULL, -- e.g. an office number, or "Online (Teams)"
     CHECK (EndTime > StartTime)
+);
+
+-- Rooms a faculty schedules its classes in, used by recommendations and to check seats.
+-- Sections keep the room's code as text, so other faculties can still type a room that isn't listed.
+CREATE TABLE dbo.Rooms (
+    RoomId    INT IDENTITY PRIMARY KEY,
+    Code      NVARCHAR(20) NOT NULL UNIQUE,
+    FacultyId INT NOT NULL REFERENCES dbo.Faculties (FacultyId),
+    Kind      NVARCHAR(10) NOT NULL DEFAULT 'classroom' CHECK (Kind IN ('classroom', 'lab')),
+    Seats     SMALLINT NOT NULL CHECK (Seats BETWEEN 1 AND 1000),
+    IsActive  BIT NOT NULL DEFAULT 1
+);
+
+-- A faculty's rules for recommendations. A faculty without a row uses the defaults in lib/scheduling.js.
+CREATE TABLE dbo.SchedulingSettings (
+    FacultyId         INT PRIMARY KEY REFERENCES dbo.Faculties (FacultyId),
+    MaxHours          TINYINT NOT NULL,
+    AssistantMaxHours TINYINT NOT NULL,
+    DeanMaxHours      TINYINT NOT NULL,
+    DayStart          CHAR(5) NOT NULL,
+    DayEnd            CHAR(5) NOT NULL,
+    ClassMinutes      SMALLINT NOT NULL,
+    BreakMinutes      SMALLINT NOT NULL,
+    EveningFrom       CHAR(5) NOT NULL
+);
+
+-- The departments a lecturer can teach for, besides their own (Users.DepartmentId).
+CREATE TABLE dbo.InstructorBranches (
+    UserId       INT NOT NULL REFERENCES dbo.Users (UserId),
+    DepartmentId INT NOT NULL REFERENCES dbo.Departments (DepartmentId),
+    -- listed: on FIU's staff pages; guess: a placeholder to confirm; coordinator: set in the portal.
+    Source       NVARCHAR(12) NOT NULL DEFAULT 'guess' CHECK (Source IN ('listed', 'guess', 'coordinator')),
+    PRIMARY KEY (UserId, DepartmentId)
 );
 
 -- Extra data for users whose role is 'student'.
@@ -242,4 +278,38 @@ CREATE TABLE dbo.ProgramRequirements (
     Required     TINYINT NOT NULL,
     PRIMARY KEY (DepartmentId, Category)
 );
+GO
+
+-- Audit log: every change made through the portal, every sign-in attempt and every refused request.
+-- Unlike the other tables it is kept when this file runs again (db:reset), so the history survives;
+-- it has no foreign keys and copies the user's name, since accounts can be recreated with new ids.
+IF OBJECT_ID('dbo.AuditLog') IS NULL
+CREATE TABLE dbo.AuditLog (
+    AuditId    BIGINT IDENTITY PRIMARY KEY,
+    At         DATETIME2(3) NOT NULL DEFAULT SYSUTCDATETIME(),
+    UserId     INT NULL,            -- who did it; NULL for a failed sign-in or the system
+    UserName   NVARCHAR(120) NULL,  -- their name at the time
+    UserRoles  NVARCHAR(80) NULL,   -- e.g. 'faculty,advisor'
+    Category   NVARCHAR(20) NOT NULL, -- e.g. 'sections', 'grades', 'auth' (see server/src/lib/audit.js)
+    Action     NVARCHAR(60) NOT NULL, -- short label, e.g. 'Moved students'
+    Summary    NVARCHAR(1000) NOT NULL, -- the whole story in one sentence
+    Outcome    VARCHAR(10) NOT NULL CHECK (Outcome IN ('success', 'failed', 'denied', 'error')),
+    Error      NVARCHAR(500) NULL,  -- the message the user saw when it did not work
+    EntityType NVARCHAR(20) NULL,   -- the record it was about, e.g. 'section' 42
+    EntityId   INT NULL,
+    Method     VARCHAR(7) NULL,
+    Path       NVARCHAR(300) NULL,
+    Status     SMALLINT NULL,
+    DurationMs INT NULL,
+    Ip         VARCHAR(64) NULL,
+    UserAgent  NVARCHAR(300) NULL,
+    Details    NVARCHAR(MAX) NULL   -- JSON: the request (passwords removed), changes, the response id
+);
+GO
+IF NOT EXISTS (SELECT 1 FROM sys.indexes WHERE name = 'IX_AuditLog_At')
+BEGIN
+    CREATE INDEX IX_AuditLog_At ON dbo.AuditLog (At DESC);
+    CREATE INDEX IX_AuditLog_User ON dbo.AuditLog (UserId, At DESC);
+    CREATE INDEX IX_AuditLog_Entity ON dbo.AuditLog (EntityType, EntityId, At DESC);
+END
 GO

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../../api.js';
 import { useAction, useApi, useUnsavedWarning } from '../../hooks.js';
 import { DAY_NAMES, FULL_DAY_NAMES, Loader, SaveBar } from '../../components/ui.jsx';
@@ -57,49 +57,60 @@ export const officeHourBlocks = ({ slots, problems }) =>
 export default function OfficeHoursEditor({ hours }) {
   const { saved, slots, setSlots, original, changed, problems, save, busy } = hours;
   const issues = problems.filter(Boolean);
+  const rows = useRef(null);
+  const added = useRef(false);
+  // Bring a newly added slot into view and put the cursor on its day.
+  useEffect(() => {
+    if (!added.current) return;
+    added.current = false;
+    const select = rows.current?.querySelector('.meeting-row:last-child select');
+    select?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    select?.focus({ preventScroll: true });
+  }, [slots.length]);
+  const addSlot = () => {
+    added.current = true;
+    setSlots((list) => [...list, { ...NEW_SLOT, day: Math.min((list.at(-1)?.day ?? 0) + 1, 5) }]);
+  };
   const set = (index, field, value) =>
     setSlots((list) => list.map((s, i) => (i === index ? { ...s, [field]: field === 'day' ? Number(value) : value } : s)));
 
   return (
-    <section className="card">
+    <section className="card office-hours-card">
       <div className="card-title-row">
         <h2>Office hours</h2>
         <span className="muted small">Shown on your timetable above, to your advisees and on your course pages</span>
       </div>
       <Loader state={saved} rows={2}>
-        {slots.length === 0 && <p className="muted">You have no office hours yet. Add a slot below.</p>}
-        {slots.map((s, i) => (
-          <div className={`meeting-row ${problems[i] ? 'has-problem' : ''}`} key={i}>
-            <select value={s.day} onChange={(e) => set(i, 'day', e.target.value)} aria-label="Day">
-              {FULL_DAY_NAMES.slice(0, 5).map((d, index) => (
-                <option key={d} value={index + 1}>
-                  {d}
-                </option>
-              ))}
-            </select>
-            <input type="time" step={600} value={s.startTime} onChange={(e) => set(i, 'startTime', e.target.value)} aria-label="Start" />
-            <span className="muted">to</span>
-            <input type="time" step={600} value={s.endTime} onChange={(e) => set(i, 'endTime', e.target.value)} aria-label="End" />
-            <input
-              className="grow"
-              value={s.location}
-              onChange={(e) => set(i, 'location', e.target.value)}
-              placeholder="Where, e.g. office A-214 or Online (Teams)"
-              maxLength={60}
-              aria-label="Location"
-            />
-            <button type="button" className="icon-button" onClick={() => setSlots((list) => list.filter((_, j) => j !== i))} aria-label="Remove slot">
-              ×
-            </button>
-          </div>
-        ))}
-        <button
-          type="button"
-          className="text-button"
-          disabled={slots.length >= MAX_SLOTS}
-          onClick={() => setSlots((list) => [...list, { ...NEW_SLOT, day: Math.min((list.at(-1)?.day ?? 0) + 1, 5) }])}
-        >
-          + Add slot
+        {slots.length === 0 && <p className="muted">You have no office hours yet. Add one to choose its day, time and place.</p>}
+        <div className="office-hour-rows" ref={rows}>
+          {slots.map((s, i) => (
+            <div className={`meeting-row ${problems[i] ? 'has-problem' : ''}`} key={i}>
+              <select value={s.day} onChange={(e) => set(i, 'day', e.target.value)} aria-label="Day">
+                {FULL_DAY_NAMES.slice(0, 5).map((d, index) => (
+                  <option key={d} value={index + 1}>
+                    {d}
+                  </option>
+                ))}
+              </select>
+              <input type="time" step={60} value={s.startTime} onChange={(e) => set(i, 'startTime', e.target.value)} aria-label="Start" />
+              <span className="muted">to</span>
+              <input type="time" step={60} value={s.endTime} onChange={(e) => set(i, 'endTime', e.target.value)} aria-label="End" />
+              <input
+                className="grow"
+                value={s.location}
+                onChange={(e) => set(i, 'location', e.target.value)}
+                placeholder="Where, e.g. office A-214 or Online (Teams)"
+                maxLength={60}
+                aria-label="Location"
+              />
+              <button type="button" className="icon-button" onClick={() => setSlots((list) => list.filter((_, j) => j !== i))} aria-label="Remove slot">
+                ×
+              </button>
+            </div>
+          ))}
+        </div>
+        <button type="button" className={`button small office-hour-add ${slots.length === 0 ? 'primary' : ''}`} disabled={slots.length >= MAX_SLOTS} onClick={addSlot}>
+          {slots.length === 0 ? '+ Add office hours' : '+ Add another slot'}
         </button>
         {issues.length > 0 ? (
           <div className="alert alert-error">

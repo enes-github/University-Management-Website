@@ -6,7 +6,8 @@
     "dev": "node --env-file=.env --watch src/index.js",
     "start": "node --env-file=.env src/index.js",
     "db:reset": "node --env-file=.env db/reset.js",
-    "db:import": "node --env-file=.env db/import.js"
+    "db:import": "node --env-file=.env db/import.js",
+    "db:schedule": "node --env-file=.env db/schedule.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

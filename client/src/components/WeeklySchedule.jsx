@@ -4,7 +4,7 @@ import { DAY_NAMES, todayNumber } from './ui.jsx';
 
 const FIRST_HOUR = 8;
 const LAST_HOUR = 19;
-const HOUR_HEIGHT = 76; // px: tall enough for a 50-minute class to show its code, time and room
+const HOUR_HEIGHT = 88; // px: tall enough for a 45-minute class to show its code, time and room
 
 const toMinutes = (time) => {
   const [h, m] = time.split(':').map(Number);

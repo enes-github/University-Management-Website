@@ -2,6 +2,7 @@ import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import { query, withTransaction } from '../db.js';
 import { HttpError, parseId, requireRole, requireText } from '../lib/http.js';
+import { CATEGORIES } from '../lib/audit.js';
 import { systemSnapshot } from '../lib/monitor.js';
 import { BASE_ROLES, DUTIES, DUTIES_SQL, HAS_ROLE_SQL, primaryRole, rolesOf, saveDuties } from '../lib/roles.js';
 
@@ -170,6 +171,104 @@ router.get('/system', async (req, res) => {
       return new Map(rows.map((r) => [r.id, r.name]));
     }),
   );
+});
+
+// ---- Audit log ----
+
+const OUTCOMES = ['success', 'failed', 'denied', 'error'];
+const AUDIT_FILTER = `
+  WHERE (@search IS NULL OR a.Summary LIKE @search OR a.Action LIKE @search OR a.UserName LIKE @search
+         OR a.Path LIKE @search OR a.Error LIKE @search OR a.Ip LIKE @search OR a.Details LIKE @search)
+    AND (@category IS NULL OR a.Category = @category)
+    AND (@outcome IS NULL OR a.Outcome = @outcome)
+    AND (@userId IS NULL OR a.UserId = @userId)
+    AND (@role IS NULL OR ',' + a.UserRoles + ',' LIKE '%,' + @role + ',%')
+    AND (@entityType IS NULL OR (a.EntityType = @entityType AND a.EntityId = @entityId))
+    AND (@from IS NULL OR a.At >= @from)
+    AND (@to IS NULL OR a.At < @to)`;
+
+/** The audit filters in the query string. from/to are ISO times; to is exclusive. */
+function auditFilters(q) {
+  const time = (value) => (typeof value === 'string' && !Number.isNaN(Date.parse(value)) ? new Date(value) : null);
+  const search = typeof q.search === 'string' ? q.search.trim().slice(0, 100) : '';
+  const entityType = typeof q.entityType === 'string' && /^[a-z-]{1,20}$/.test(q.entityType) && q.entityId ? q.entityType : null;
+  return {
+    search: search ? `%${search.replace(/[[%_]/g, '[$&]')}%` : null, // LIKE wildcards in the text are literal
+    category: Object.hasOwn(CATEGORIES, q.category) ? q.category : null,
+    outcome: OUTCOMES.includes(q.outcome) ? q.outcome : null,
+    userId: q.userId ? parseId(q.userId) : null,
+    role: ROLES.includes(q.role) ? q.role : null,
+    entityType,
+    entityId: entityType ? parseId(q.entityId) : null,
+    from: time(q.from),
+    to: time(q.to),
+  };
+}
+
+// ?search=&category=&outcome=&userId=&role=&entityType=&entityId=&from=&to=&page=&pageSize= (up to 5000, for exports)
+router.get('/audit', async (req, res) => {
+  const filters = auditFilters(req.query);
+  const pageSize = Math.min(Math.max(Number.parseInt(req.query.pageSize, 10) || 50, 1), 5000);
+  const page = Math.max(Number.parseInt(req.query.page, 10) || 1, 1);
+  const [[{ total }], rows] = await Promise.all([
+    query(`SELECT COUNT(*) AS total FROM dbo.AuditLog a ${AUDIT_FILTER}`, filters),
+    query(
+      `SELECT a.AuditId AS id, a.At AS at, a.UserId AS userId, a.UserName AS userName, a.UserRoles AS roles,
+              a.Category AS category, a.Action AS action, a.Summary AS summary, a.Outcome AS outcome, a.Error AS error,
+              a.EntityType AS entityType, a.EntityId AS entityId, a.Method AS method, a.Path AS path, a.Status AS status,
+              a.DurationMs AS durationMs, a.Ip AS ip, a.UserAgent AS userAgent, a.Details AS details
+       FROM dbo.AuditLog a ${AUDIT_FILTER}
+       ORDER BY a.At DESC, a.AuditId DESC
+       OFFSET @offset ROWS FETCH NEXT @pageSize ROWS ONLY`,
+      { ...filters, offset: (page - 1) * pageSize, pageSize },
+    ),
+  ]);
+  res.json({
+    total,
+    page,
+    pageSize,
+    rows: rows.map((r) => ({ ...r, roles: r.roles ? r.roles.split(',') : [], details: r.details ? JSON.parse(r.details) : null })),
+  });
+});
+
+// Totals for the cards above the log, the categories and the people who appear in it (for the filters).
+router.get('/audit/summary', async (req, res) => {
+  const since = new Date(Date.now() - 24 * 3600 * 1000);
+  const [[last24h], categories, people, [range]] = await Promise.all([
+    query(
+      `SELECT COUNT(*) AS total,
+              SUM(CASE WHEN Category NOT IN ('auth', 'security') AND Outcome = 'success' THEN 1 ELSE 0 END) AS changes,
+              SUM(CASE WHEN Category = 'auth' AND Action = 'Signed in' AND Outcome = 'success' THEN 1 ELSE 0 END) AS signIns,
+              SUM(CASE WHEN Category = 'auth' AND Outcome <> 'success' THEN 1 ELSE 0 END) AS failedSignIns,
+              SUM(CASE WHEN Outcome = 'denied' THEN 1 ELSE 0 END) AS denied,
+              SUM(CASE WHEN Outcome = 'error' THEN 1 ELSE 0 END) AS errors,
+              COUNT(DISTINCT UserId) AS people
+       FROM dbo.AuditLog WHERE At >= @since`,
+      { since },
+    ),
+    query('SELECT Category AS category, COUNT(*) AS count FROM dbo.AuditLog GROUP BY Category'),
+    query(
+      `SELECT TOP 500 UserId AS id, MAX(UserName) AS name, MAX(UserRoles) AS roles, COUNT(*) AS count, MAX(At) AS lastAt
+       FROM dbo.AuditLog WHERE UserId IS NOT NULL GROUP BY UserId ORDER BY MAX(At) DESC`,
+    ),
+    query('SELECT COUNT(*) AS total, MIN(At) AS firstAt FROM dbo.AuditLog'),
+  ]);
+  // Failed sign-ins per email in the last 24 hours: several in a row may be someone guessing a password.
+  const suspicious = await query(
+    `SELECT TOP 5 JSON_VALUE(Details, '$.request.email') AS email, COUNT(*) AS attempts, MAX(At) AS lastAt
+     FROM dbo.AuditLog
+     WHERE Category = 'auth' AND Outcome <> 'success' AND At >= @since AND ISJSON(Details) = 1
+     GROUP BY JSON_VALUE(Details, '$.request.email') HAVING COUNT(*) >= 3 ORDER BY COUNT(*) DESC`,
+    { since },
+  );
+  res.json({
+    last24h: Object.fromEntries(Object.entries(last24h).map(([k, v]) => [k, v ?? 0])),
+    total: range.total,
+    firstAt: range.firstAt,
+    categories: Object.entries(CATEGORIES).map(([key, label]) => ({ key, label, count: categories.find((c) => c.category === key)?.count ?? 0 })),
+    people: people.map((p) => ({ ...p, roles: p.roles ? p.roles.split(',') : [] })),
+    suspicious,
+  });
 });
 
 export default router;

@@ -7,6 +7,7 @@ const config = {
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   options: { encrypt: false, trustServerCertificate: true },
+  pool: { max: 10, min: 1, idleTimeoutMillis: 30000 }, // keep one connection open between requests
 };
 
 let poolPromise;

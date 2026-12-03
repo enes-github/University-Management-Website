@@ -55,6 +55,9 @@ router.post('/login', async (req, res) => {
   res.json({ token, user: withRoles(user) });
 });
 
+// Nothing to undo on the server (tokens expire by themselves); recorded in the audit log.
+router.post('/logout', authenticate, (req, res) => res.json({ ok: true }));
+
 router.get('/me', authenticate, async (req, res) => {
   const [user] = await query(
     `SELECT ${USER_COLUMNS} FROM dbo.Users u ${USER_JOINS} WHERE u.UserId = @id AND u.IsActive = 1`,

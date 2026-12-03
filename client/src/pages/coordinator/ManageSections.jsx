@@ -6,6 +6,7 @@ import { useAction, useApi, useSort } from '../../hooks.js';
 import SearchSelect from '../../components/SearchSelect.jsx';
 import WeeklySchedule from '../../components/WeeklySchedule.jsx';
 import SectionStudents from './SectionStudents.jsx';
+import SchedulingOverlay, { RecommendPanel } from './Scheduling.jsx';
 import { COURSE_KINDS, meetingTypeProblem } from '../../grading.js';
 import {
   DAY_NAMES,
@@ -21,6 +22,8 @@ import {
 } from '../../components/ui.jsx';
 
 const overlaps = (a, b) => a.day === b.day && a.startTime < b.endTime && b.startTime < a.endTime;
+// "cr 120", "CR-120" and "CR120" are one room.
+const squeeze = (room) => (room ?? '').replace(/[\s-]/g, '').toUpperCase();
 
 export default function ManageSections() {
   const terms = useApi('/terms');
@@ -40,6 +43,7 @@ export default function ManageSections() {
   const [attentionOnly, setAttentionOnly] = useState(false);
   const [editing, setEditing] = useState(null); // null | 'new' | section
   const [studentsOf, setStudentsOf] = useState(null); // section whose students are open
+  const [recommending, setRecommending] = useState(false);
 
   const list = sections.data ?? [];
   const q = search.trim().toLowerCase();
@@ -87,6 +91,9 @@ export default function ManageSections() {
             </option>
           ))}
         </select>
+        <button className="button" onClick={() => setRecommending(true)} disabled={!activeTermId}>
+          ✨ Recommended
+        </button>
         <button className="button primary" onClick={() => setEditing('new')} disabled={!activeTermId}>
           + New section
         </button>
@@ -189,6 +196,15 @@ export default function ManageSections() {
         </Loader>
       </section>
 
+      {recommending && (
+        <SchedulingOverlay
+          termId={activeTermId}
+          termName={terms.data?.find((t) => t.id === activeTermId)?.name}
+          onClose={() => setRecommending(false)}
+          onChanged={sections.reload}
+        />
+      )}
+
       {studentsOf && <SectionStudents sectionId={studentsOf.id} onClose={() => setStudentsOf(null)} onMoved={sections.reload} />}
 
       {editing && (
@@ -213,7 +229,7 @@ export default function ManageSections() {
   );
 }
 
-const EMPTY_MEETING = { day: 1, startTime: '09:00', endTime: '10:50', type: 'lecture', room: '' };
+const EMPTY_MEETING = { day: 1, startTime: '08:30', endTime: '10:05', type: 'lecture', room: '' };
 
 /** Adds lecturers already teaching one of `sections` who aren't in `instructors` (e.g. from another faculty). */
 function withSectionInstructors(instructors, sections) {
@@ -251,6 +267,30 @@ function SectionForm({ section, termId, courses, isAdmin, termSections, onClose,
       : [{ ...EMPTY_MEETING }],
   );
   const update = (field) => (e) => setForm({ ...form, [field]: e.target.value });
+  // The faculty whose rooms and lecturers are used: an admin's choice, else the signed-in person's own.
+  const scheduleFaculty = isAdmin ? (form.facultyId || section?.facultyId || null) : null;
+  const facultyParam = scheduleFaculty ? `&facultyId=${scheduleFaculty}` : '';
+  const listedRooms = useApi(!isAdmin || scheduleFaculty ? `/coordinator/schedule/rooms?x=1${facultyParam}` : null);
+  const [advice, setAdvice] = useState({ data: null, error: null, loading: false });
+  const [keepTimes, setKeepTimes] = useState(Boolean(section?.enrolled));
+
+  async function recommend() {
+    setAdvice({ data: null, error: null, loading: true });
+    try {
+      const target = section ? `sectionId=${section.id}` : `courseId=${form.courseId}`;
+      const lecturer = form.instructorId && keepTimes ? `&instructorId=${form.instructorId}` : '';
+      const data = await api(`/coordinator/schedule/recommend?termId=${termId}&${target}&capacity=${form.capacity}&keepTimes=${keepTimes}${lecturer}${facultyParam}`);
+      setAdvice({ data, error: null, loading: false });
+    } catch (err) {
+      setAdvice({ data: null, error: err.message, loading: false });
+    }
+  }
+
+  function useOption(option) {
+    setForm((f) => ({ ...f, instructorId: option.instructorId ?? '', room: option.room, capacity: option.capacity }));
+    setMeetings(option.meetings.map((m) => ({ ...m })));
+    setAdvice({ data: null, error: null, loading: false });
+  }
 
   // Suggest the next free section number for the chosen course.
   const nextNumber = useMemo(() => {
@@ -291,11 +331,17 @@ function SectionForm({ section, termId, courses, isAdmin, termSections, onClose,
         problems.push(`Instructor is teaching ${o.code}-${o.sectionNumber} on ${DAY_NAMES[m.day - 1]} ${clash.startTime}–${clash.endTime}`);
       }
       const where = m.room.trim().toUpperCase() || room; // the meeting's own room, else the section's
-      if (where && (clash.room ?? o.room) === where) {
+      if (where && squeeze(clash.room ?? o.room) === squeeze(where)) {
         problems.push(`Room ${where} is used by ${o.code}-${o.sectionNumber} on ${DAY_NAMES[m.day - 1]} ${clash.startTime}–${clash.endTime}`);
       }
     }
   });
+
+  // Seats: a listed room can't hold more than it has.
+  for (const where of new Set([room, ...meetings.map((m) => m.room.trim().toUpperCase() || room)])) {
+    const listed = listedRooms.data?.find((r) => squeeze(r.code) === squeeze(where));
+    if (where && listed && listed.seats < Number(form.capacity)) problems.push(`Room ${listed.code} has ${listed.seats} seats, but the capacity is ${form.capacity}`);
+  }
 
   // Timetable preview: the instructor's other sections plus this one.
   const preview = [
@@ -396,12 +442,35 @@ function SectionForm({ section, termId, courses, isAdmin, termSections, onClose,
           </label>
           <label>
             Room
-            <input value={form.room} onChange={update('room')} placeholder="A101" maxLength={20} />
+            <input value={form.room} onChange={update('room')} list="listed-rooms" placeholder={listedRooms.data?.[0]?.code ?? 'A101'} maxLength={20} />
+            <datalist id="listed-rooms">
+              {listedRooms.data?.filter((r) => r.isActive).map((r) => (
+                <option key={r.id} value={r.code}>
+                  {r.kind === 'lab' ? 'Lab' : 'Classroom'}, {r.seats} seats
+                </option>
+              ))}
+            </datalist>
           </label>
           <label>
             Capacity
             <input type="number" min={Math.max(1, section?.enrolled ?? 1)} max={500} value={form.capacity} onChange={update('capacity')} required />
           </label>
+        </div>
+
+        <div className="recommend-box">
+          <div className="recommend-actions">
+            <button type="button" className="button" disabled={advice.loading || !courseId} onClick={recommend}>
+              ✨ Recommend time, room and instructor
+            </button>
+            {section?.meetings.length > 0 && (
+              <label className="switch">
+                <input type="checkbox" checked={keepTimes} onChange={(e) => setKeepTimes(e.target.checked)} />
+                <span className="switch-track" />
+                Keep its current times and instructor
+              </label>
+            )}
+          </div>
+          <RecommendPanel state={advice} onUse={useOption} kind={kind} />
         </div>
 
         <fieldset>
@@ -421,13 +490,14 @@ function SectionForm({ section, termId, courses, isAdmin, termSections, onClose,
                   </option>
                 ))}
               </select>
-              <input type="time" step={600} value={m.startTime} onChange={(e) => setMeeting(i, 'startTime', e.target.value)} aria-label="Start" />
+              <input type="time" step={60} value={m.startTime} onChange={(e) => setMeeting(i, 'startTime', e.target.value)} aria-label="Start" />
               <span className="muted">to</span>
-              <input type="time" step={600} value={m.endTime} onChange={(e) => setMeeting(i, 'endTime', e.target.value)} aria-label="End" />
+              <input type="time" step={60} value={m.endTime} onChange={(e) => setMeeting(i, 'endTime', e.target.value)} aria-label="End" />
               <input
                 className="meeting-room"
                 value={m.room}
                 onChange={(e) => setMeeting(i, 'room', e.target.value)}
+                list="listed-rooms"
                 placeholder={m.type === 'lab' ? 'Lab room' : room ? `${room} (section)` : 'Room'}
                 maxLength={20}
                 aria-label="Room for this meeting"

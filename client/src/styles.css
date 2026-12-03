@@ -421,6 +421,7 @@ tbody tr:last-child td { border-bottom: none; }
 .modal-small { max-width: 440px; }
 .modal-medium { max-width: 620px; }
 .modal-large { max-width: 860px; }
+.modal-xlarge { max-width: 1120px; }
 .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
 .modal-header h2 { margin: 0; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 1.2rem; }
@@ -867,8 +868,6 @@ tbody.attendance-course + tbody.attendance-course tr:first-child td { border-top
 @media (max-width: 700px) { .contact-card { grid-template-columns: auto 1fr; } .contact-hours { grid-column: 1 / -1; } }
 .timetable-block.is-office { background: repeating-linear-gradient(135deg, #f1f4f9, #f1f4f9 6px, #e6eaf1 6px, #e6eaf1 12px); border-left: 3px solid #8a94a8; color: #3c4658; }
 .timetable-block.is-office.is-clash { border-left-color: var(--danger); color: var(--danger); background: var(--danger-bg); }
-.legend-swatch { display: inline-block; width: 0.9rem; height: 0.9rem; border-radius: 3px; vertical-align: -2px; margin-right: 0.25rem; }
-.legend-office { background: repeating-linear-gradient(135deg, #f1f4f9, #f1f4f9 3px, #d9dee8 3px, #d9dee8 6px); border-left: 3px solid #8a94a8; }
 .meeting-row.has-problem select, .meeting-row.has-problem input[type='time'] { border-color: var(--danger); }
 
 /* ---- Advisors page ---- */
@@ -884,3 +883,53 @@ tbody.attendance-course + tbody.attendance-course tr:first-child td { border-top
 .advisor-detail .compact-table tbody tr { cursor: pointer; }
 @media (max-width: 900px) { .advisor-layout { grid-template-columns: 1fr; } .advisor-list { position: static; max-height: none; } }
 .meeting-room { width: 7.5rem; }
+
+/* Audit log */
+.inline-field { display: inline-flex; flex-direction: row; align-items: center; gap: 0.4rem; color: var(--muted); }
+.inline-field input { width: auto; }
+.chip-remove { color: inherit; padding: 0 0.2rem; margin-left: 0.2rem; font-size: 1rem; line-height: 1; }
+.audit-table td { vertical-align: top; }
+.audit-row { cursor: pointer; }
+.audit-row:hover > td { background: var(--bg); }
+.audit-row.audit-denied > td:first-child, .audit-row.audit-error > td:first-child { box-shadow: inset 3px 0 0 var(--danger); }
+.audit-row.audit-failed > td:first-child { box-shadow: inset 3px 0 0 var(--warning); }
+.audit-summary { max-width: 560px; overflow-wrap: anywhere; }
+.audit-details { display: flex; flex-direction: column; gap: 0.8rem; padding: 0.3rem 0.2rem; }
+.audit-details .form-actions { justify-content: flex-start; }
+.audit-details h4 { margin: 0; }
+.audit-json { margin: 0; max-height: 320px; overflow: auto; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: 8px; background: var(--surface, #fff); font-size: 0.78rem; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.pager { display: flex; align-items: center; justify-content: flex-end; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+.pager > .muted { margin-right: auto; }
+/* Office hours: an even gap between every part, so nothing touches whichever parts are showing */
+.office-hours-card { display: flex; flex-direction: column; gap: 1.25rem; }
+.office-hours-card > .alert, .office-hours-card > p, .office-hours-card .card-title-row h2 { margin: 0; }
+.office-hour-rows { display: flex; flex-direction: column; gap: 0.5rem; }
+.office-hour-rows:empty { display: none; }
+.office-hour-add { align-self: flex-start; }
+
+/* ---- Recommended scheduling ---- */
+.schedule-overlay-head { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; margin-bottom: 0.75rem; }
+.schedule-overlay-head p { margin: 0; }
+.schedule-overlay-head select { width: auto; }
+.schedule-settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.schedule-badge { margin-left: 0.4rem; }
+.schedule-alert { margin-bottom: 1.25rem; }
+.schedule-rejected { opacity: 0.5; }
+.schedule-seats { width: 5.5rem; }
+.schedule-add-room { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; align-items: center; }
+.schedule-add-room input[type='number'] { width: 6rem; }
+.schedule-add-branch { width: auto; padding: 0.3rem 0.7rem; font-size: 0.85rem; border-radius: 999px; }
+.schedule-room-code { width: 9rem; }
+.schedule-row-actions { text-align: right; white-space: nowrap; }
+.branch-chip { display: inline-flex; align-items: stretch; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); font-size: 0.85rem; overflow: hidden; }
+.branch-chip-code { padding: 0.3rem 0.8rem; font-weight: 600; }
+.branch-chip.is-unconfirmed { background: var(--warning-bg); }
+.branch-chip.is-unconfirmed .branch-chip-code { color: var(--warning); }
+.branch-chip-action { border: none; border-left: 1px solid var(--border); background: var(--surface); color: var(--muted); padding: 0.3rem 0.7rem; font: inherit; cursor: pointer; transition: all 0.15s; }
+.branch-chip-action:hover:not(:disabled) { background: var(--accent-soft); color: var(--accent-dark); }
+.branch-chip-action:disabled { cursor: default; opacity: 0.6; }
+.recommend-box { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1rem; }
+.recommend-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
+.recommend-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.recommend-list > p { margin: 0; }
+.recommend-option { display: flex; gap: 0.8rem; align-items: center; padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: 8px; }
